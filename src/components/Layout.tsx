@@ -23,6 +23,10 @@ export default function Layout() {
               href: "#pricing"
             },
             {
+              name: "Partner Network",
+              href: "#partners"
+            },
+            {
               name: "Contact Team",
               href: "#contact"
             }
@@ -69,6 +73,10 @@ export default function Layout() {
                 {
                   text: "23+ Authorized Brands",
                   href: "#pricing"
+                },
+                {
+                  text: "Global Partner Network",
+                  href: "#partners"
                 },
                 {
                   text: "Footwear Industry FAQ",
