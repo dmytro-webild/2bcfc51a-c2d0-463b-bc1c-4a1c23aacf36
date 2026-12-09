@@ -22,8 +22,8 @@ type HeroParticleTruckProps = {
 const EXPO_OUT = [0.19, 1, 0.22, 1] as const;
 
 const HeroParticleTruck = ({
-  label = "Operating system",
-  title = "Every moving part, finally in sync",
+  label = "",
+  title = "",
   description,
   primaryButton,
   secondaryButton,

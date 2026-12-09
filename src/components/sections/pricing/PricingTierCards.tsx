@@ -50,7 +50,7 @@ const PricingTierCards = ({ title, items, ariaLabel, className }: PricingTierCar
               key={`${index}-${tier.title}`}
               initial={reduce ? false : { opacity: 0, y: distance }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+              viewport={{ once: true, margin: "" }}
               transition={{ duration: slow, ease, delay: index * 0.1 }}
               className="min-w-0"
             >

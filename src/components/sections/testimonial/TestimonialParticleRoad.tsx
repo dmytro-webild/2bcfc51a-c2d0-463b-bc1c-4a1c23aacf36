@@ -21,8 +21,8 @@ type TestimonialParticleRoadProps = {
 
 const TestimonialParticleRoad = ({
   label,
-  quote = "Turnaround went from twelve minutes to under two in the first month.",
-  name = "Dana Whitfield",
+  quote = "",
+  name = "",
   role,
   company,
   avatarSrc,
@@ -45,7 +45,7 @@ const TestimonialParticleRoad = ({
             <TerminalTitleSweep
               tag="p"
               text={`“${text}”`}
-              from="color-mix(in srgb, var(--deep-foreground) 22%, var(--deep))"
+              from=""
               final="var(--deep-foreground)"
               className="text-balance leading-[1.1] tracking-[-0.03em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
             />

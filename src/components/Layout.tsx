@@ -7,22 +7,23 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="lime" data-card="filled" data-pattern="grid">
       <header data-webild-section="Header">
         <NavbarGlassPlate
-          brand="AS Polychem"
+          brand="AS Polychem India LLP"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835037741-fergmha8.webp"
           navItems={[
             {
-              name: "About",
+              name: "About Us",
               href: "#about"
             },
             {
-              name: "Solutions",
+              name: "Raw Materials",
               href: "#platform"
             },
             {
-              name: "350+ Products",
+              name: "Authorized Brands",
               href: "#pricing"
             },
             {
-              name: "Contact",
+              name: "Contact Team",
               href: "#contact"
             }
           ]}
@@ -31,7 +32,7 @@ export default function Layout() {
             href: "#contact"
           }}
           secondaryButton={{
-            text: "Browse 350+ Products",
+            text: "Browse Products",
             href: "#pricing"
           }}
         />
@@ -42,22 +43,22 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
           brand="A S POLYCHEM (INDIA) LLP"
-          logoSrc="https://aspolychem.com/wp-content/uploads/2025/11/AS-Polychem-Logo.fw_-copy-1024x1024.png"
-          note="Your trusted partner in raw materials for shoe sole manufacturers. Over 27 years of excellence serving the footwear industry across India. Khasra No. 131 & 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra, UP - 282007. Phone: +91 97593 32700 / +91 97593 22700. Email: info@aspolychem.com"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835037741-fergmha8.webp"
+          note="Leading Supplier of Chemicals, Polymers & Raw Materials for Shoe Sole Manufacturers. Founded in 1998 in Agra, India. 27+ years of industry expertise. Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh. Phones: +91-97593-22700 / +91-97593-32700. Email: info@aspolychem.com"
           columns={[
             {
               title: "Company",
               links: [
                 {
-                  text: "About Us",
+                  text: "Who We Are & Why Us",
                   href: "#about"
                 },
                 {
-                  text: "Footwear Solutions",
+                  text: "Shoe Sole Raw Materials",
                   href: "#platform"
                 },
                 {
-                  text: "Client Feedback",
+                  text: "Our Core Vision",
                   href: "#testimonial-particle-road-1"
                 }
               ]
@@ -66,21 +67,25 @@ export default function Layout() {
               title: "Products & Support",
               links: [
                 {
-                  text: "350+ Products Catalog",
+                  text: "23+ Authorized Brands",
                   href: "#pricing"
                 },
                 {
-                  text: "FAQ & Support",
+                  text: "Footwear Industry FAQ",
                   href: "#faq-lime-accordion-1"
                 },
                 {
-                  text: "Contact Sales",
+                  text: "Contact Agra Sales Desk",
                   href: "#contact"
                 }
               ]
             }
           ]}
           socials={[
+            {
+              text: "+91 97593 22700",
+              href: "tel:+919759322700"
+            },
             {
               text: "+91 97593 32700",
               href: "tel:+919759332700"
@@ -91,9 +96,10 @@ export default function Layout() {
             }
           ]}
           copyright="© 2026 A S POLYCHEM (INDIA) LLP. All rights reserved."
-          legal="Agra, Uttar Pradesh, India"
+          legal="Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007"
         />
       </footer>
     </div>
   );
 }
+
