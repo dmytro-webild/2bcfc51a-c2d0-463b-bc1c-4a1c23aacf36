@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -155,12 +156,30 @@ const HeroParticleTruck = ({
         </div>
         <div
           data-particle-anchor
-          aria-hidden="true"
+          aria-label="A.S. POLYCHEM Agra Head Office Facility"
           className={cn(
-            "min-h-[12rem] flex-1",
-            layout === "split" ? "mt-[clamp(1rem,3svh,2rem)] lg:mt-0 lg:h-[min(34rem,62svh)] lg:flex-none" : "order-first mb-[clamp(1.25rem,3.5svh,2.5rem)]",
+            "relative flex-1 overflow-hidden rounded-[var(--radius-card)] border border-border/40 bg-card/60 shadow-2xl backdrop-blur-md group transition-all duration-500 hover:border-accent/50",
+            layout === "split" ? "mt-[clamp(1.5rem,3svh,2.5rem)] lg:mt-0 lg:h-[min(34rem,62svh)] lg:flex-none w-full" : "order-first mb-[clamp(1.25rem,3.5svh,2.5rem)] w-full h-[22rem]",
           )}
-        />
+        >
+          <Media
+            src="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png"
+            alt="A.S. POLYCHEM (INDIA) LLP Head Office & Manufacturing Facility in Agra"
+            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+            loading="eager"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent pointer-events-none" />
+
+          <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2.5 pointer-events-none">
+            <div className="flex items-center gap-2 rounded-full bg-background/80 backdrop-blur-md px-3.5 py-1.5 border border-border/60 text-xs font-mono text-foreground shadow-lg">
+              <span className="size-2 rounded-full bg-accent animate-pulse" />
+              <span className="font-semibold">Agra Head Office Facility</span>
+            </div>
+            <div className="rounded-full bg-background/80 backdrop-blur-md px-3.5 py-1.5 border border-border/60 text-xs font-mono text-muted-foreground shadow-lg">
+              Est. 1998
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

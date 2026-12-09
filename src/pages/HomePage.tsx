@@ -43,6 +43,10 @@ export default function HomePage() {
           label="Who We Are & Why Us"
           title="AS POLYCHEM — Architects of What's Possible"
           description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a trusted name among shoe sole manufacturers across India. Headquartered in Agra, Uttar Pradesh, we specialize in supplying high-quality chemicals, polymers, and raw materials for the footwear industry with complete Pan India supply capabilities.\n\nWith over 350 chemicals available under one roof, we serve as a one-stop solution for manufacturers seeking consistency, innovation, and performance in their raw materials. Our success is built on honesty, strong customer relations, and timely delivery.`}
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png"
+          imageAlt="A.S. POLYCHEM (INDIA) LLP Head Office & Manufacturing Facility in Agra"
+          facilityBadge="Agra Head Office Facility & Distribution Center"
+          facilityAddress="Khasra No. 131 & 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP"
           items={[
             {
               name: "Agra Head Office"
