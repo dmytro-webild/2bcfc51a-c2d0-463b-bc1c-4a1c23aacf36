@@ -11,7 +11,7 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 type Card = {
   label?: string;
   title: string;
-  description: string;
+  description?: string;
   imageSrc?: string;
   imageAlt?: string;
   cta?: { text: string; href: string };
@@ -140,9 +140,11 @@ const FeaturesExpandCards = ({ label, title, description, items, ariaLabel, clas
                     >
                       {card.title}
                     </h3>
-                    <p style={rise(open, 2)} className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere] xl:text-[length:var(--text-body-lg)] xl:leading-[1.35]">
-                      {card.description}
-                    </p>
+                    {card.description && (
+                      <p style={rise(open, 2)} className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere] xl:text-[length:var(--text-body-lg)] xl:leading-[1.35]">
+                        {card.description}
+                      </p>
+                    )}
                     {card.cta && (
                       <div style={rise(open, 3)} className="mt-auto flex justify-end pt-[clamp(1.75rem,3vw,2.5rem)]">
                         <a
