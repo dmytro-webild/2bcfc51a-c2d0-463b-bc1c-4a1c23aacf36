@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import TerminalTitleSweep from "@/components/kit/TerminalTitleSweep";
 import { useKitMotion } from "@/components/kit/kitMotion";
+import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -11,7 +12,8 @@ type Partner = {
   name: string;
   category: string;
   website?: string;
-  logo: React.ReactNode;
+  imageSrc?: string;
+  logo?: React.ReactNode;
 };
 
 // All 23 Authorized Global Partner Brand Logos & Category Subtext Matching Official PDF Sheet
@@ -20,46 +22,19 @@ const PARTNERS: Partner[] = [
     name: "KLJ Group",
     category: "TPR, EVA AND PLASTICIZERS",
     website: "https://www.kljgroup.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <svg viewBox="0 0 100 55" className="h-10 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="50,5 88,24 88,44 50,52 12,44 12,24" stroke="#0072bc" strokeWidth="4.5" fill="none" />
-          <text x="50" y="37" textAnchor="middle" fill="#0072bc" fontSize="22" fontWeight="900" fontFamily="sans-serif">KLJ</text>
-        </svg>
-        <span className="font-sans font-extrabold text-[0.8rem] tracking-wider text-[#0072bc]">KLJ GROUP</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846058265-ltq4qpfs.png"
   },
   {
     name: "Rymbal",
     category: "POLYURETHANE SYSTEMS",
     website: "https://rymbal.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <svg viewBox="0 0 120 38" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M12 28 L35 8 L48 16 L25 36 Z" fill="#e30613" />
-          <path d="M30 8 L98 28 L86 34 L20 14 Z" fill="#2d3748" />
-          <circle cx="106" cy="10" r="3" stroke="#2d3748" strokeWidth="0.8" fill="none" />
-          <text x="106" y="12" textAnchor="middle" fill="#2d3748" fontSize="4" fontWeight="bold">R</text>
-        </svg>
-        <span className="font-sans font-extrabold text-[0.85rem] tracking-[0.22em] text-[#2d3748]">RYMBAL</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846058265-ngjs33q7.png"
   },
   {
     name: "Pass Microns",
     category: "CALCIUM CARBONATE & ANTI-MOISTURE POWDER",
     website: "https://www.passmicrons.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center text-center">
-        <svg viewBox="0 0 100 48" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="50,4 86,44 14,44" stroke="#009bda" strokeWidth="3.5" fill="none" />
-          <line x1="26" y1="28" x2="74" y2="28" stroke="#009bda" strokeWidth="2.5" />
-          <text x="50" y="24" textAnchor="middle" fill="#64748b" fontSize="7" fontWeight="bold" letterSpacing="1.5">MICRONS</text>
-        </svg>
-        <span className="font-sans font-extrabold text-[0.78rem] tracking-wider text-[#009bda]">PASS MICRONS</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846058265-4yy6bq3t.png"
   },
   {
     name: "APAR Industries",
@@ -81,31 +56,13 @@ const PARTNERS: Partner[] = [
     name: "Ajanta Group – Ajanta Polymers Ltd.",
     category: "BLOWING AGENTS",
     website: "https://www.ajantagroup.in/ajanta-polymers-limited.html",
-    logo: (
-      <div className="flex flex-col items-center justify-center text-center">
-        <svg viewBox="0 0 50 34" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M25 4 C 12 4, 6 18, 16 30 C 26 40, 42 32, 42 18 C 42 8, 32 4, 25 4 Z" fill="#00a896" />
-          <circle cx="34" cy="12" r="4.5" fill="#0284c7" />
-        </svg>
-        <span className="font-sans font-extrabold text-[0.85rem] tracking-wider text-[#0072bc] leading-none">AJANTA</span>
-        <span className="font-sans font-bold text-[0.45rem] tracking-widest text-[#0284c7] uppercase leading-tight">GROUP</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846058264-fj18tfno.png"
   },
   {
     name: "Microlite",
     category: "CALCIUM CARBONATE",
     website: "https://www.microlite.in",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <svg viewBox="0 0 80 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <ellipse cx="40" cy="20" rx="36" ry="16" stroke="#c59b27" strokeWidth="3" fill="none" />
-          <polygon points="40,8 54,20 40,32 26,20" fill="#c59b27" />
-          <circle cx="40" cy="20" r="3.5" fill="#ffffff" />
-        </svg>
-        <span className="font-sans font-bold text-[0.85rem] tracking-widest text-[#c59b27]">MICROLITE</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846058263-jvaoejmr.png"
   },
   {
     name: "Chopra’s",
@@ -413,7 +370,16 @@ export default function PartnerLogos({
           className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-[var(--gap)]"
         >
           {PARTNERS.map((partner, index) => {
-            const cardContent = (
+            const cardContent = partner.imageSrc ? (
+              <div className="flex flex-col h-full w-full items-center justify-center p-2">
+                <Media
+                  src={partner.imageSrc}
+                  alt={`${partner.name} logo - ${partner.category}`}
+                  className="max-h-full max-w-full object-contain rounded"
+                  loading="lazy"
+                />
+              </div>
+            ) : (
               <div className="flex flex-col h-full w-full items-center justify-between p-3 gap-2">
                 <div className="flex flex-1 items-center justify-center w-full min-h-[5rem]">
                   {partner.logo}
