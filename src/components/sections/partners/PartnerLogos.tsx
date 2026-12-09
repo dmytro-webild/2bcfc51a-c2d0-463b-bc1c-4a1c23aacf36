@@ -82,15 +82,7 @@ const PARTNERS: Partner[] = [
     name: "Apcotex",
     category: "SYNTHETIC RUBBER",
     website: "https://apcotex.com/",
-    logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 44 44" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="22,4 40,38 4,38" fill="#009bda" />
-          <path d="M10 26 Q 22 14, 38 22" stroke="#00a896" strokeWidth="4.5" strokeLinecap="round" fill="none" />
-        </svg>
-        <span className="font-serif font-black text-[1.35rem] lowercase tracking-tight text-[#d9232a]">apcotex</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847328741-gqtkvhqz.png"
   },
   {
     name: "Himadri Speciality Chemical",
@@ -166,31 +158,13 @@ const PARTNERS: Partner[] = [
     name: "Godrej Industries",
     category: "STEARIC ACID",
     website: "https://www.godrejindustries.com/",
-    logo: (
-      <div className="flex items-center justify-center">
-        <span className="font-serif italic font-black text-[1.5rem] text-[#d81b60] tracking-tight">Godrej</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847328749-zbvkiwag.png"
   },
   {
     name: "Nimbasia Stabilizers",
     category: "STABILIZERS",
     website: "https://www.nimbasia.com/",
-    logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 40 32" className="h-8 w-auto shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="12" cy="18" r="6" fill="#0072bc" />
-          <circle cx="28" cy="10" r="4.5" fill="#60a5fa" />
-          <circle cx="28" cy="24" r="3.5" fill="#0072bc" />
-          <line x1="12" y1="18" x2="28" y2="10" stroke="#0072bc" strokeWidth="2" />
-          <line x1="12" y1="18" x2="28" y2="24" stroke="#0072bc" strokeWidth="2" />
-        </svg>
-        <div className="flex flex-col">
-          <span className="font-sans font-bold text-[0.8rem] leading-none text-[#0072bc]">NIMBASIA</span>
-          <span className="font-mono text-[0.48rem] tracking-widest text-[#6b7280]">STABILIZERS</span>
-        </div>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847328745-dth05glj.png"
   }
 ];
 
@@ -249,12 +223,11 @@ export default function PartnerLogos({
         >
           {PARTNERS.map((partner, index) => {
             const cardContent = partner.imageSrc ? (
-              <div className="flex flex-col h-full w-full items-center justify-center p-1.5 overflow-hidden rounded-[calc(var(--radius-card)*0.75)]">
+              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-1">
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
-                  className="max-h-full max-w-full object-contain scale-[1.12]"
-                  style={{ clipPath: "inset(7px)" }}
+                  className="h-full w-full object-cover scale-[1.18] origin-center transition-transform duration-300 group-hover:scale-[1.22]"
                   loading="lazy"
                 />
               </div>
