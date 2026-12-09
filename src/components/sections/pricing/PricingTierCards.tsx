@@ -114,7 +114,7 @@ type PricingTierCardsProps = {
 };
 
 const CATEGORIES = [
-  "All 60 Products",
+  "All Products",
   "Rubbers & Elastomers",
   "Thermoplastic Polymers",
   "PU Systems & Mold Care",
@@ -128,16 +128,16 @@ const pad = (value: number) => String(value).padStart(2, "0");
 const PricingTierCards = ({ title, items, ariaLabel, className }: PricingTierCardsProps) => {
   const reduce = useReducedMotion();
   const { slow, ease, distance } = useKitMotion();
-  const [selectedCategory, setSelectedCategory] = useState<string>("All 60 Products");
+  const [selectedCategory, setSelectedCategory] = useState<string>("All Products");
   const [searchQuery, setSearchQuery] = useState<string>("");
 
   const filteredProducts = PRODUCT_CATALOGUE_60.filter((item) => {
-    const matchesCategory = selectedCategory === "All 60 Products" || item.category === selectedCategory;
+    const matchesCategory = selectedCategory === "All Products" || item.category === selectedCategory;
     const matchesSearch =
       searchQuery === "" ||
       item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       item.brand.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      item.description.toLowerCase().includes(searchQuery.toLowerCase());
+      (item.grade && item.grade.toLowerCase().includes(searchQuery.toLowerCase()));
     return matchesCategory && matchesSearch;
   });
 
@@ -214,18 +214,18 @@ const PricingTierCards = ({ title, items, ariaLabel, className }: PricingTierCar
           ))}
         </ul>
 
-        {/* 60-Item Interactive Product Catalogue Directory */}
+        {/* Product Catalogue Directory */}
         <div className="mt-[clamp(4rem,7vw,6rem)] border-t border-border/80 pt-[clamp(3rem,5vw,4rem)]">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div>
               <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">
-                AS Polychem Complete Catalogue
+                AS Polychem Product Directory
               </span>
               <h2 className="text-[length:var(--text-h2)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] tracking-[-0.035em] text-foreground mt-1">
-                Full 60-Product Chemical & Polymer Inventory
+                Chemical & Polymer Product Catalogue
               </h2>
               <p className="text-[length:var(--text-body)] text-muted-foreground mt-2 max-w-2xl [font-family:var(--font-body)] leading-[1.45]">
-                Accurate, detailed specification listing of all 60 footwear raw materials supplied directly from our Agra hub.
+                Concise index of footwear raw materials, polymers, and specialty compounds supplied directly from our Agra hub.
               </p>
             </div>
 
@@ -233,7 +233,7 @@ const PricingTierCards = ({ title, items, ariaLabel, className }: PricingTierCar
             <div className="relative w-full md:w-72">
               <input
                 type="text"
-                placeholder="Search 60 products or brands..."
+                placeholder="Search products or brands..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full rounded-[var(--radius-button)] border border-border bg-card/80 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent font-sans transition-colors"
@@ -262,23 +262,23 @@ const PricingTierCards = ({ title, items, ariaLabel, className }: PricingTierCar
                     : "bg-card/60 text-muted-foreground hover:bg-card hover:text-foreground border border-border/60"
                 )}
               >
-                {cat} {cat === "All 60 Products" ? `(60)` : `(10)`}
+                {cat}
               </button>
             ))}
           </div>
 
           {/* Results Counter */}
           <div className="flex items-center justify-between mb-4 text-[length:var(--text-label)] font-mono text-muted-foreground tracking-[var(--label-tracking)] uppercase">
-            <span>Showing {filteredProducts.length} of 60 Catalogue Products</span>
-            {selectedCategory !== "All 60 Products" && <span>Filter: {selectedCategory}</span>}
+            <span>Showing {filteredProducts.length} Catalogue Products</span>
+            {selectedCategory !== "All Products" && <span>Filter: {selectedCategory}</span>}
           </div>
 
-          {/* 60 Product Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[var(--gap)]">
+          {/* Product Grid - Concise Product Names */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             {filteredProducts.map((product) => (
               <div
                 key={product.id}
-                className="group relative flex flex-col justify-between p-5 border border-border/80 rounded-[calc(var(--radius-card)*0.7)] bg-card/50 hover:bg-card/90 hover:border-accent/40 transition-all duration-300"
+                className="group relative flex flex-col justify-between p-4 border border-border/80 rounded-[calc(var(--radius-card)*0.7)] bg-card/50 hover:bg-card/90 hover:border-accent/40 transition-all duration-300"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2">
@@ -289,28 +289,25 @@ const PricingTierCards = ({ title, items, ariaLabel, className }: PricingTierCar
                       {product.brand}
                     </span>
                   </div>
-                  <h4 className="[font-family:var(--font-heading)] font-bold text-base text-foreground group-hover:text-accent transition-colors mt-1">
+                  <h4 className="[font-family:var(--font-heading)] font-bold text-sm text-foreground group-hover:text-accent transition-colors mt-1 leading-snug">
                     {product.name}
                   </h4>
                   {product.grade && (
-                    <span className="inline-block mt-1 text-xs font-mono text-accent/90 font-medium">
+                    <span className="inline-block mt-1 text-[0.75rem] font-mono text-accent/90 font-medium">
                       Spec: {product.grade}
                     </span>
                   )}
-                  <p className="mt-2 text-xs leading-relaxed text-muted-foreground [font-family:var(--font-body)]">
-                    {product.description}
-                  </p>
                 </div>
 
-                <div className="mt-4 pt-3 border-t border-border/50 flex items-center justify-between text-xs">
-                  <span className="font-mono text-[0.6875rem] text-muted-foreground/80 uppercase tracking-wider">
+                <div className="mt-3 pt-2.5 border-t border-border/50 flex items-center justify-between text-xs">
+                  <span className="font-mono text-[0.6875rem] text-muted-foreground/80 uppercase tracking-wider truncate">
                     {product.category}
                   </span>
                   <a
                     href="#contact"
-                    className="font-mono font-bold text-accent hover:underline flex items-center gap-1"
+                    className="font-mono font-bold text-accent hover:underline flex items-center gap-1 shrink-0 ml-2"
                   >
-                    Inquire Item &rarr;
+                    Inquire &rarr;
                   </a>
                 </div>
               </div>
