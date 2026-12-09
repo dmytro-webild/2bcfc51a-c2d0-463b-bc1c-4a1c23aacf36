@@ -211,7 +211,7 @@ export default function PartnerLogos({
       id="partners"
       aria-label={ariaLabel ?? title}
       className={cn(
-        "relative py-[var(--section-space)] text-foreground border-t border-border bg-background",
+        "relative py-[var(--section-space)] text-foreground bg-background border-0",
         className
       )}
     >
@@ -241,7 +241,7 @@ export default function PartnerLogos({
         >
           {PARTNERS.map((partner, index) => {
             const cardContent = partner.imageSrc ? (
-              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-3">
+              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-3 border-0 outline-none">
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
@@ -250,7 +250,7 @@ export default function PartnerLogos({
                 />
               </div>
             ) : (
-              <div className="flex flex-col h-full w-full items-center justify-between p-3 gap-2">
+              <div className="flex flex-col h-full w-full items-center justify-between p-3 gap-2 border-0 outline-none">
                 <div className="flex flex-1 items-center justify-center w-full min-h-[5rem]">
                   {partner.logo}
                 </div>
@@ -272,7 +272,7 @@ export default function PartnerLogos({
                   ease,
                   delay: reduce ? 0 : (index % 12) * 0.03
                 }}
-                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] shadow-sm overflow-hidden transition-all duration-300 hover:bg-white hover:shadow-md hover:scale-[1.02]"
+                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] shadow-sm border-0 outline-none overflow-hidden transition-all duration-300 hover:bg-white hover:shadow-md hover:scale-[1.02]"
               >
                 {partner.website && partner.website !== "Not verified" ? (
                   <a
@@ -280,7 +280,7 @@ export default function PartnerLogos({
                     target="_blank"
                     rel="noopener noreferrer"
                     title={`Visit ${partner.name} Official Website`}
-                    className="flex h-full w-full flex-col items-center justify-between"
+                    className="flex h-full w-full flex-col items-center justify-between border-0 outline-none"
                   >
                     {cardContent}
                   </a>
@@ -297,7 +297,7 @@ export default function PartnerLogos({
           initial={reduce ? false : { opacity: 0, y: 12 }}
           animate={reduce || inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
           transition={{ duration: slow, ease, delay: 0.3 }}
-          className="mt-[var(--gap)] p-4 text-center rounded-[calc(var(--radius-card)*0.75)] bg-slate-900 text-white border border-slate-700 shadow-md"
+          className="mt-[var(--gap)] p-4 text-center rounded-[calc(var(--radius-card)*0.75)] bg-slate-900 text-white border-0 shadow-md"
         >
           <span className="font-extrabold text-[0.85rem] sm:text-[0.95rem] md:text-[1rem] tracking-wide text-sky-400">
             Also Deals In :-{" "}
