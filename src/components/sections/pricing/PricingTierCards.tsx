@@ -145,8 +145,7 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
       { id: "75", name: "DPTT" },
       { id: "76", name: "EVA Softener" },
       { id: "77", name: "EVA Bouncer" },
-      { id: "78", name: "EVA Abrasive" },
-      { id: "79", name: "EVA AND Shrinkage" }
+      { id: "78", name: "EVA Abrasive" }
     ]
   }
 ];
