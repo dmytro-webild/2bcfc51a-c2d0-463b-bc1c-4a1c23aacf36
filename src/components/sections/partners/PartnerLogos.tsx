@@ -9,25 +9,28 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type Partner = {
   name: string;
+  website?: string;
   logo: React.ReactNode;
 };
 
-// All 23 Authorized Partner Brand Logos + AS Polychem Logo exactly as shown in the provided PDF document
+// All 23 Reliable Partner Brand Logos & Official Brand Font Styles
 const PARTNERS: Partner[] = [
   {
-    name: "KLJ GROUP",
+    name: "KLJ Group",
+    website: "https://www.kljgroup.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1.5 text-center">
         <svg viewBox="0 0 100 60" className="h-10 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
           <polygon points="50,4 92,25 92,52 50,73 8,52 8,25" stroke="#0072bc" strokeWidth="6" fill="none" />
           <text x="50" y="44" textAnchor="middle" fill="#0072bc" fontSize="26" fontWeight="900" fontFamily="sans-serif">KLJ</text>
         </svg>
-        <span className="font-extrabold text-[0.8rem] tracking-wider text-[#0072bc]">KLJ GROUP</span>
+        <span className="font-sans font-extrabold text-[0.8rem] tracking-wider text-[#0072bc]">KLJ GROUP</span>
       </div>
     )
   },
   {
-    name: "RYMBAL",
+    name: "Rymbal",
+    website: "https://rymbal.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1.5 text-center">
         <svg viewBox="0 0 120 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -36,12 +39,13 @@ const PARTNERS: Partner[] = [
           <circle cx="102" cy="10" r="3" stroke="#2d3748" strokeWidth="0.8" fill="none" />
           <text x="102" y="12" textAnchor="middle" fill="#2d3748" fontSize="4" fontWeight="bold">R</text>
         </svg>
-        <span className="font-extrabold text-[0.85rem] tracking-[0.22em] text-[#2d3748]">RYMBAL</span>
+        <span className="font-sans font-extrabold text-[0.85rem] tracking-[0.22em] text-[#2d3748]">RYMBAL</span>
       </div>
     )
   },
   {
-    name: "PASS MICRONS",
+    name: "Pass Microns",
+    website: "https://www.passmicrons.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1 text-center">
         <svg viewBox="0 0 100 50" className="h-10 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -49,7 +53,7 @@ const PARTNERS: Partner[] = [
           <line x1="22" y1="30" x2="78" y2="30" stroke="#009bda" strokeWidth="3" />
           <text x="50" y="26" textAnchor="middle" fill="#009bda" fontSize="8" fontWeight="bold" letterSpacing="1">MICRONS</text>
         </svg>
-        <div className="flex items-center justify-center gap-1 font-extrabold text-[0.78rem] tracking-wider text-[#009bda]">
+        <div className="flex items-center justify-center gap-1 font-sans font-extrabold text-[0.78rem] tracking-wider text-[#009bda]">
           <span>PASS</span>
           <span>MICRONS</span>
         </div>
@@ -57,7 +61,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "APAR",
+    name: "APAR Industries",
+    website: "https://apar.com/",
     logo: (
       <div className="flex items-center justify-center gap-2.5">
         <svg viewBox="0 0 44 44" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -71,20 +76,22 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "AJANTA GROUP",
+    name: "Ajanta Group – Ajanta Polymers Ltd.",
+    website: "https://www.ajantagroup.in/ajanta-polymers-limited.html",
     logo: (
       <div className="flex flex-col items-center justify-center gap-0.5 text-center">
         <svg viewBox="0 0 50 36" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M25 4 C 12 4, 8 18, 18 30 C 28 40, 42 32, 42 18 C 42 8, 32 4, 25 4 Z" fill="#00a896" />
           <circle cx="34" cy="12" r="4.5" fill="#0284c7" />
         </svg>
-        <span className="font-extrabold text-[0.85rem] tracking-wider text-[#0072bc] leading-none">AJANTA</span>
-        <span className="font-semibold text-[0.42rem] tracking-widest text-[#0072bc] uppercase leading-tight">ADVANCING PERFORMANCE GROUP</span>
+        <span className="font-sans font-extrabold text-[0.85rem] tracking-wider text-[#0072bc] leading-none">AJANTA</span>
+        <span className="font-sans font-semibold text-[0.42rem] tracking-widest text-[#0072bc] uppercase leading-tight">POLYMERS LIMITED</span>
       </div>
     )
   },
   {
-    name: "MICROLITE",
+    name: "Microlite",
+    website: "https://www.microlite.in",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1.5 text-center">
         <svg viewBox="0 0 80 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -92,12 +99,13 @@ const PARTNERS: Partner[] = [
           <polygon points="40,8 54,20 40,32 26,20" fill="#c59b27" />
           <circle cx="40" cy="20" r="3.5" fill="#ffffff" />
         </svg>
-        <span className="font-bold text-[0.85rem] tracking-widest text-[#c59b27]">MICROLITE</span>
+        <span className="font-sans font-bold text-[0.85rem] tracking-widest text-[#c59b27]">MICROLITE</span>
       </div>
     )
   },
   {
-    name: "Chopra's",
+    name: "Chopra’s",
+    website: "Not verified",
     logo: (
       <div className="flex items-center justify-center">
         <div className="rounded-full border-2 border-[#d9232a] px-4 py-1.5 text-center bg-[#d9232a]/5">
@@ -107,19 +115,21 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "WITMANS INDUSTRIES PVT. LTD.",
+    name: "Witmans Industries Pvt. Ltd.",
+    website: "https://www.witmansind.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1.5 text-center">
         <svg viewBox="0 0 50 36" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M25 3 C14 14, 8 24, 25 36 C42 24, 36 14, 25 3 Z" fill="#005ba3" />
           <path d="M25 12 C20 18, 17 23, 25 31 C33 23, 30 18, 25 12 Z" fill="#60a5fa" />
         </svg>
-        <span className="font-bold text-[0.52rem] tracking-wider text-[#005ba3] uppercase">WITMANS INDUSTRIES PVT. LTD.</span>
+        <span className="font-sans font-bold text-[0.52rem] tracking-wider text-[#005ba3] uppercase">WITMANS INDUSTRIES PVT. LTD.</span>
       </div>
     )
   },
   {
     name: "LG Chem",
+    website: "https://www.lgchem.com/",
     logo: (
       <div className="flex items-center justify-center gap-2.5">
         <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#c61654] text-white shrink-0">
@@ -128,23 +138,28 @@ const PARTNERS: Partner[] = [
             <path d="M10 15 V22 H21" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <span className="font-bold text-[1.25rem] text-[#374151]">LG Chem</span>
+        <span className="font-sans font-bold text-[1.25rem] text-[#374151]">LG Chem</span>
       </div>
     )
   },
   {
-    name: "LOTTE",
+    name: "LOTTE Chemical",
+    website: "https://www.lottechem.com/en/index.do",
     logo: (
       <div className="flex items-center justify-center gap-2.5">
         <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e30613] text-white shrink-0">
           <span className="font-serif italic font-bold text-[1.25rem] leading-none">l</span>
         </div>
-        <span className="font-extrabold tracking-widest text-[1.25rem] text-[#e30613]">LOTTE</span>
+        <div className="flex flex-col">
+          <span className="font-sans font-extrabold tracking-widest text-[1.1rem] text-[#e30613] leading-none">LOTTE</span>
+          <span className="font-sans font-bold tracking-wider text-[0.45rem] text-[#374151] uppercase">CHEMICAL</span>
+        </div>
       </div>
     )
   },
   {
-    name: "apcotex",
+    name: "Apcotex",
+    website: "https://apcotex.com/",
     logo: (
       <div className="flex items-center justify-center gap-2.5">
         <svg viewBox="0 0 44 44" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -156,7 +171,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "Himadri",
+    name: "Himadri Speciality Chemical",
+    website: "https://www.himadri.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1 text-center">
         <svg viewBox="0 0 60 38" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -170,7 +186,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "PCBL",
+    name: "PCBL Chemical",
+    website: "https://pcblltd.com/",
     logo: (
       <div className="flex items-center justify-center gap-2.5">
         <svg viewBox="0 0 45 40" className="h-9 w-auto shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -178,12 +195,13 @@ const PARTNERS: Partner[] = [
           <path d="M6 20 C2 24, 6 28, 10 26" stroke="#92278f" strokeWidth="2.5" fill="none" />
           <circle cx="38" cy="10" r="3.5" stroke="#84cc16" strokeWidth="2" fill="#84cc16" />
         </svg>
-        <span className="font-black text-[1.35rem] tracking-wider text-[#92278f]">PCBL</span>
+        <span className="font-sans font-black text-[1.35rem] tracking-wider text-[#92278f]">PCBL</span>
       </div>
     )
   },
   {
-    name: "SUDARSHAN",
+    name: "Sudarshan Chemical Industries",
+    website: "https://www.sudarshan.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1 text-center">
         <svg viewBox="0 0 60 30" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -197,12 +215,13 @@ const PARTNERS: Partner[] = [
             </linearGradient>
           </defs>
         </svg>
-        <span className="font-extrabold text-[0.85rem] tracking-widest text-[#e30613]">SUDARSHAN</span>
+        <span className="font-sans font-extrabold text-[0.85rem] tracking-widest text-[#e30613]">SUDARSHAN</span>
       </div>
     )
   },
   {
-    name: "Pidilite",
+    name: "Pidilite Industries",
+    website: "https://www.pidilite.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1 text-center">
         <svg viewBox="0 0 80 30" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -214,7 +233,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "Reliance Industries Limited",
+    name: "Reliance Industries",
+    website: "https://www.ril.com/",
     logo: (
       <div className="flex flex-col items-center justify-center text-center">
         <svg viewBox="0 0 40 28" className="h-7 w-auto mb-0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -228,17 +248,19 @@ const PARTNERS: Partner[] = [
   },
   {
     name: "FINERCHEM",
+    website: "https://finorchem.com",
     logo: (
       <div className="flex flex-col items-center justify-center gap-0.5 text-center">
         <div className="border-l-4 border-t-4 border-[#e44825] pl-2 pt-0.5">
-          <span className="font-extrabold text-[1rem] tracking-wider text-[#e44825]">FINERCHEM</span>
+          <span className="font-sans font-extrabold text-[1rem] tracking-wider text-[#e44825]">FINERCHEM</span>
         </div>
         <span className="font-mono text-[0.42rem] tracking-widest text-[#e44825] uppercase">BREATHING CHEMISTRY</span>
       </div>
     )
   },
   {
-    name: "NOCIL LIMITED",
+    name: "NOCIL Limited",
+    website: "https://www.nocil.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1.5 text-center">
         <div className="flex items-center justify-center rounded border-2 border-[#0072bc] px-3 py-0.5 bg-[#0072bc]/10">
@@ -249,7 +271,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "Relflex STYLAMER SBR",
+    name: "Relflex",
+    website: "https://relflex.in/",
     logo: (
       <div className="flex items-center justify-center gap-2">
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#b89737] text-white shrink-0">
@@ -263,19 +286,21 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "MADHU SILICA",
+    name: "Madhu Silica",
+    website: "https://www.madhusilica.com/",
     logo: (
       <div className="flex flex-col items-center justify-center gap-1 text-center">
         <svg viewBox="0 0 50 34" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
           <polygon points="25,3 47,31 3,31" stroke="#008fd5" strokeWidth="4" fill="none" />
           <circle cx="25" cy="21" r="5" fill="#008fd5" />
         </svg>
-        <span className="font-bold text-[0.8rem] tracking-wider text-[#111827]">MADHU SILICA</span>
+        <span className="font-sans font-bold text-[0.8rem] tracking-wider text-[#111827]">MADHU SILICA</span>
       </div>
     )
   },
   {
-    name: "WACKER",
+    name: "Wacker",
+    website: "https://www.wacker.com/",
     logo: (
       <div className="border-2 border-[#18181b] bg-white px-3.5 py-1 text-center rounded-sm">
         <span className="font-serif font-extrabold text-[1.1rem] tracking-widest text-[#18181b]">WACKER</span>
@@ -283,7 +308,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "Godrej",
+    name: "Godrej Industries",
+    website: "https://www.godrejindustries.com/",
     logo: (
       <div className="flex items-center justify-center">
         <span className="font-serif italic font-black text-[1.5rem] text-[#a4238e] tracking-tight">Godrej</span>
@@ -291,7 +317,8 @@ const PARTNERS: Partner[] = [
     )
   },
   {
-    name: "NIMBASIA STABILIZERS",
+    name: "Nimbasia Stabilizers",
+    website: "https://www.nimbasia.com/",
     logo: (
       <div className="flex items-center justify-center gap-2">
         <svg viewBox="0 0 40 32" className="h-8 w-auto shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -302,21 +329,9 @@ const PARTNERS: Partner[] = [
           <line x1="12" y1="18" x2="28" y2="24" stroke="#0072bc" strokeWidth="2" />
         </svg>
         <div className="flex flex-col">
-          <span className="font-bold text-[0.8rem] leading-none text-[#0072bc]">NIMBASIA</span>
+          <span className="font-sans font-bold text-[0.8rem] leading-none text-[#0072bc]">NIMBASIA</span>
           <span className="font-mono text-[0.48rem] tracking-widest text-[#6b7280]">STABILIZERS</span>
         </div>
-      </div>
-    )
-  },
-  {
-    name: "A S POLYCHEM",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <svg viewBox="0 0 60 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M20 35 L30 5 L40 35 Z" fill="none" stroke="#0072bc" strokeWidth="4" />
-          <path d="M15 25 C25 15, 35 30, 45 20" fill="none" stroke="#111827" strokeWidth="4" />
-        </svg>
-        <span className="font-extrabold text-[0.75rem] tracking-wider text-[#111827]">A S POLYCHEM</span>
       </div>
     )
   }
@@ -331,8 +346,8 @@ type PartnerLogosProps = {
 };
 
 export default function PartnerLogos({
-  label = "Global Supply Chain Network",
-  title = "Our Authorized Partners & Brand Portfolio",
+  label = "Authorized Global Supply Network",
+  title = "Our Reliable Partners",
   description = "AS Polychem (India) LLP collaborates directly with leading national and international chemical, polymer, and synthetic rubber manufacturers.",
   ariaLabel,
   className
@@ -370,28 +385,46 @@ export default function PartnerLogos({
           )}
         </div>
 
-        {/* 24 Brand Logos Grid (Matching PDF Document Layout) */}
+        {/* 23 Reliable Companies Brand Logos Grid */}
         <div
           ref={containerRef}
           className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-[var(--gap)]"
         >
-          {PARTNERS.map((partner, index) => (
-            <motion.div
-              key={partner.name}
-              initial={reduce ? false : { opacity: 0, y: 12 }}
-              animate={reduce || inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
-              transition={{
-                duration: slow,
-                ease,
-                delay: reduce ? 0 : (index % 12) * 0.03
-              }}
-              className="group relative flex h-28 lg:h-32 w-full items-center justify-center p-3 bg-white/95 border border-slate-200/90 rounded-[calc(var(--radius-card)*0.75)] shadow-sm transition-all duration-300 hover:bg-white hover:border-sky-400 hover:shadow-md hover:scale-[1.02]"
-            >
+          {PARTNERS.map((partner, index) => {
+            const cardContent = (
               <div className="flex h-full w-full items-center justify-center transition-transform duration-300 group-hover:scale-105">
                 {partner.logo}
               </div>
-            </motion.div>
-          ))}
+            );
+
+            return (
+              <motion.div
+                key={partner.name}
+                initial={reduce ? false : { opacity: 0, y: 12 }}
+                animate={reduce || inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
+                transition={{
+                  duration: slow,
+                  ease,
+                  delay: reduce ? 0 : (index % 12) * 0.03
+                }}
+                className="group relative flex h-28 lg:h-32 w-full items-center justify-center p-3 bg-white/95 border border-slate-200/90 rounded-[calc(var(--radius-card)*0.75)] shadow-sm transition-all duration-300 hover:bg-white hover:border-sky-400 hover:shadow-md hover:scale-[1.02]"
+              >
+                {partner.website && partner.website !== "Not verified" ? (
+                  <a
+                    href={partner.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`Visit ${partner.name} Official Website`}
+                    className="flex h-full w-full items-center justify-center"
+                  >
+                    {cardContent}
+                  </a>
+                ) : (
+                  cardContent
+                )}
+              </motion.div>
+            );
+          })}
         </div>
 
         {/* PDF Bottom Banner: Also Deals In */}
