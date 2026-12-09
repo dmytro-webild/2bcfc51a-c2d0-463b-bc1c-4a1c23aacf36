@@ -57,7 +57,7 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
           <motion.p
             initial={reduce ? false : { opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -15% 0px" }}
+            viewport={{ once: true, margin: "" }}
             transition={{ duration: 0.9, ease: EXPO_OUT, delay: 0.2 }}
             className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-[length:var(--text-body)] leading-[1.45] tracking-[0.02em] text-muted-foreground text-pretty"
           >

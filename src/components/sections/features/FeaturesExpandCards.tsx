@@ -91,7 +91,7 @@ const FeaturesExpandCards = ({ label, title, description, items, ariaLabel, clas
                 key={`${index}-${card.title}`}
                 initial={reduce ? false : { opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+                viewport={{ once: true, margin: "" }}
                 transition={{ duration: slow, ease: [0.19, 1, 0.22, 1], delay: index * 0.08 }}
                 onPointerEnter={desktop ? () => hoverOpen(index) : undefined}
                 style={{ flexGrow: desktop ? (open ? grow : 1) : undefined }}

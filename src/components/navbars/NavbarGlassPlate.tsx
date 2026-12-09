@@ -19,7 +19,7 @@ type NavbarGlassPlateProps = {
 
 const EXPO_OUT = [0.19, 1, 0.22, 1] as const;
 
-const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryButton, menuText = "Menu", closeText = "Close" }: NavbarGlassPlateProps) => {
+const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryButton, menuText = "", closeText = "" }: NavbarGlassPlateProps) => {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -69,7 +69,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             <button
               type="button"
               aria-expanded={open}
-              aria-label={open ? closeText : menuText}
+              aria-label={open ? (closeText || "Close") : (menuText || "Menu")}
               onClick={() => setOpen((value) => !value)}
               className={`flex size-[3rem] flex-col items-center justify-center gap-[0.3rem] rounded-[var(--radius)] bg-deep/30 min-[94.5rem]:hidden ${primaryButton ? "sm:size-[2.625rem]" : ""}`}
             >
@@ -98,7 +98,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             ref={panelRef}
             role="dialog"
             aria-modal="true"
-            aria-label={menuText}
+            aria-label={menuText || "Menu"}
             initial={reduce ? { opacity: 0 } : { x: "100%" }}
             animate={reduce ? { opacity: 1 } : { x: "0%" }}
             exit={reduce ? { opacity: 0 } : { x: "100%" }}
@@ -106,7 +106,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             className="fixed inset-y-0 right-0 z-[70] flex w-[min(100%,26rem)] flex-col bg-deep/30 p-[var(--gutter)] pt-[1.5625rem] text-deep-foreground backdrop-blur-[30px] min-[94.5rem]:hidden"
           >
             <div className="flex justify-end">
-              <button type="button" onClick={() => setOpen(false)} aria-label={closeText} className={`flex size-[3rem] items-center justify-center rounded-[var(--radius)] bg-deep/30 ${primaryButton ? "sm:size-[2.625rem]" : ""}`}>
+              <button type="button" onClick={() => setOpen(false)} aria-label={closeText || "Close"} className={`flex size-[3rem] items-center justify-center rounded-[var(--radius)] bg-deep/30 ${primaryButton ? "sm:size-[2.625rem]" : ""}`}>
                 <div aria-hidden="true" className="relative size-[1.1rem]">
                   <div className="absolute left-0 top-1/2 h-px w-full rotate-45 bg-current" />
                   <div className="absolute left-0 top-1/2 h-px w-full -rotate-45 bg-current" />

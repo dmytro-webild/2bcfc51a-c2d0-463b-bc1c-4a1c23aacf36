@@ -57,7 +57,7 @@ const defaultHints: Record<FieldKey, string> = {
 const fieldMotion = (reduce: boolean | null, index: number) => ({
   initial: reduce ? false : { opacity: 0, y: 12 },
   whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, margin: "0px 0px -15% 0px" },
+  viewport: { once: true, margin: "" },
   transition: { duration: 0.5, ease: [0.33, 1, 0.68, 1] as [number, number, number, number], delay: 0.3 + index * 0.06 },
 });
 
@@ -71,12 +71,12 @@ const ContactDarkFormCardTerminal = ({
   logosTitle,
   logos = [],
   topics = [],
-  labels = { name: "Full name", role: "Role or position", phone: "Phone number", email: "Email", company: "Company name", topic: "How can we help?" },
-  placeholders = { name: "Your name", role: "Your role", phone: "Your phone number", email: "you@email.com", company: "Your company", topic: "Tell us what you need" },
-  submitText = "Submit",
-  successText = "Thank you, we will be in touch the same day.",
-  sendingText = "Sending...",
-  errorText = "Not sent, please try again",
+  labels = { name: "", role: "", phone: "", email: "", company: "", topic: "" },
+  placeholders = { name: "", role: "", phone: "", email: "you@email.com", company: "", topic: "" },
+  submitText = "",
+  successText = "",
+  sendingText = "",
+  errorText = "",
   onSubmit,
   ariaLabel,
   className,
@@ -109,7 +109,7 @@ const ContactDarkFormCardTerminal = ({
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "0px 0px -15% 0px" }}
+              viewport={{ once: true, margin: "" }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
               className="flex min-w-0 flex-col gap-[clamp(1.75rem,4vw,3rem)] lg:pt-[1.75rem]"
             >
@@ -151,7 +151,7 @@ const ContactDarkFormCardTerminal = ({
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "0px 0px -15% 0px" }}
+            viewport={{ once: true, margin: "" }}
             transition={{ duration: 0.7, ease: [0.215, 0.61, 0.355, 1] }}
             className="relative mt-[0.875rem] min-w-0 rounded-[calc(var(--radius-card)*0.7)] bg-deep px-[clamp(1.25rem,3.4vw,3rem)] py-[clamp(1.75rem,3.4vw,3rem)] text-deep-foreground shadow-[0_2.5rem_6rem_-1.5rem_color-mix(in_srgb,var(--foreground)_30%,transparent)]"
           >
@@ -226,7 +226,7 @@ const ContactDarkFormCardTerminal = ({
               </motion.div>
               <motion.div {...fieldMotion(reduce, 6)} className="mt-[clamp(0.25rem,1vw,0.75rem)] flex flex-col gap-3">
                 <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary min-h-[3.6875rem] w-full tracking-[0.12375rem] before:bg-deep-foreground hover:text-deep focus-visible:text-deep disabled:cursor-default disabled:opacity-60">
-                  <p className="btn-label">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
+                  <p className="btn-label">{form.sending ? (sendingText || "Sending...") : form.failed ? (errorText || "Not sent, please try again") : (submitText || "Submit")}</p>
                 </button>
                 <AnimatePresence>
                   {form.sent && (
@@ -237,7 +237,7 @@ const ContactDarkFormCardTerminal = ({
                       transition={{ duration: 0.5, ease: [0.33, 1, 0.68, 1] }}
                       className="text-center text-[length:var(--text-body)] leading-[1.4] text-deep-foreground/80 [overflow-wrap:anywhere]"
                     >
-                      {successText}
+                      {successText || "Thank you, we will be in touch the same day."}
                     </motion.p>
                   )}
                 </AnimatePresence>

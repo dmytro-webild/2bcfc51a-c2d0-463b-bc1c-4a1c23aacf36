@@ -22,15 +22,15 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Established 1998 • Agra, India"
+          label="Est. 1998 • Agra, India • 27+ Years Industry Expertise"
           title="Footwear Chemical & Polymer Raw Materials"
-          description="AS Polychem is India's premier single-source supplier offering 350+ raw materials, rubbers, polymers, PU systems, and compounding solutions for shoe sole manufacturers."
+          description="AS Polychem India LLP is Agra's leading supplier of high-quality polymers, rubbers, PU systems, and specialty chemical compounds powering durable, comfortable, and high-performance shoe soles."
           primaryButton={{
-            text: "Explore product range",
+            text: "Explore 350+ Raw Materials",
             href: "#pricing"
           }}
           secondaryButton={{
-            text: "Contact sales",
+            text: "Contact Sales & Technical Team",
             href: "#contact"
           }}
           introDelay={2.1}
@@ -39,24 +39,24 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
         <AboutCentredStatementLogos
-          label="Over 27 Years of Excellence"
-          title="Architects of What's Possible in Footwear & Polymer Engineering"
-          description="Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP serves as a one-stop raw material partner for footwear manufacturers across India with unmatched technical expertise."
+          label="Who We Are & Why Us"
+          title="AS POLYCHEM — Architects of What's Possible"
+          description="Founded in 1998 in Agra — one of India's key footwear manufacturing hubs — AS Polychem has grown into a trusted supplier of polymers, rubber materials, additives, and specialty compounds. Built on Customer Gratification and system-powered teamwork, our strength lies in deep industry understanding, long-standing supplier relationships, consistent product quality, and transparent business practices."
           items={[
             {
-              name: "350+ Products"
+              name: "Est. 1998 in Agra"
             },
             {
-              name: "Est. 1998"
+              name: "27+ Years Expertise"
             },
             {
-              name: "Authorized Dealer"
+              name: "350+ Raw Materials"
             },
             {
-              name: "3 Generations"
+              name: "Customer Gratification"
             },
             {
-              name: "Agra Hub"
+              name: "23+ Major Brands"
             }
           ]}
         />
@@ -64,51 +64,51 @@ export default function HomePage() {
 
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
-          label="Footwear Solutions"
-          title="Comprehensive footwear raw materials under one roof"
-          description="From custom elastomer compounding to technical support and nationwide distribution, we empower shoe sole manufacturers with quality and reliability."
+          label="Comprehensive Raw Material Solutions"
+          title="Complete shoe sole raw materials under one roof"
+          description="We work closely with footwear manufacturers to ensure uninterrupted supply, consistent quality, and technical clarity across all polymer and chemical categories."
           items={[
             {
               label: "Rubbers & Polymers",
-              title: "Natural & Synthetic Rubbers",
-              description: "High-purity natural rubbers, SBR, NBR, EVA resins, and specialized elastomers providing maximum sole durability, flex resistance, and tensile strength.",
+              title: "Natural & Synthetic Rubbers & Polymers",
+              description: "High-grade Natural Rubber, SBR, PBR, NBR, EVA Resins, POE, SBS, LDPE, HDPE, LLDPE, TPU, HIPS, GPPS, Resin, and ABS engineered for maximum sole durability and high tensile strength.",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
-              imageAlt: "Close up on perforated fabric",
+              imageAlt: "Rubbers and polymers raw material processing",
               cta: {
-                text: "View Products",
+                text: "View Polymers",
                 href: "#pricing"
               }
             },
             {
-              label: "PU Systems",
-              title: "Polyurethane Sole Systems",
-              description: "High-resilience polyols, isocyanates, and specialized PU systems engineered for lightweight, high-performance shoe sole casting and molding.",
+              label: "PU Systems & Care",
+              title: "Polyurethane Systems & Specialty Care",
+              description: "High-resilience PU Systems engineered for shoe sole casting, alongside Speciality Chemicals, Processing Aids, Special Waxes, Silicone Emulsions, Mold Release Agents, and Mold Cleaners.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
-              imageAlt: "Front view male chemist in white special suit holding flasks with solutions on the cream wall science lab experiment che",
+              imageAlt: "Polyurethane systems and specialty chemicals lab",
               cta: {
                 text: "Inquire PU Systems",
                 href: "#contact"
               }
             },
             {
-              label: "Processing & Care",
-              title: "Mold Release & Silicone Care",
-              description: "Silicone emulsions, mold release agents, and specialized mold cleaners guaranteeing flawless production cycles and residue-free sole release.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
-              imageAlt: "Front view man spraying powder paint from a gun",
+              label: "Compounding & Fillers",
+              title: "Fillers, Colorants, Activators & Curatives",
+              description: "Premium Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Titanium Dioxide, Zinc Oxides, Sulphur Curative Systems, Accelerators, Zinc Stearates, and Stearic Acid.",
+              imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
+              imageAlt: "Pigments colorants and mineral fillers for footwear compounding",
               cta: {
-                text: "Technical Specs",
-                href: "#contact"
+                text: "Explore Additives",
+                href: "#pricing"
               }
             },
             {
-              label: "Compounding",
-              title: "Fillers, Colorants & Curatives",
-              description: "Peroxide and sulfur curing systems, blowing agents, plasticizers, tackifying agents, cork granules, and vibrant pigments for full compounding versatility.",
-              imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
-              imageAlt: "Colorful holi powder in bowls",
+              label: "Blowing & Cork",
+              title: "Blowing Agents, Plasticizers & Cork Granules",
+              description: "Ajanta Group blowing agents, specialty oils, RPO, plasticizers, tackifying agents, and Cork Powder/Granules for high-efficiency sole expansion, density control, and lightweight cushioning.",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
+              imageAlt: "Blowing agents and cork powder processing",
               cta: {
-                text: "Get Quote",
+                text: "Get Quotation",
                 href: "#contact"
               }
             }
@@ -118,59 +118,62 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingTierCards" data-webild-section-id="PricingTierCards-1" data-section="pricing" data-gallery>
         <PricingTierCards
-          title="350+ Footwear chemical & polymer categories"
+          title="Authorized dealer for 23+ national & international brands"
           items={[
             {
-              label: "Rubbers & Resins",
-              title: "Polymers & Elastomers",
-              description: "Natural & synthetic rubbers, EVA resins, and high-tensile polymer bases engineered for footwear outer and midsoles.",
-              price: "350+ Products",
-              period: "bulk & batch supply",
+              label: "Polymers & Rubbers",
+              title: "Rubbers, Resins & Elastomers",
+              description: "Natural Rubber, SBR, PBR, NBR, EVA, POE, SBS, LDPE, HDPE, LLDPE, TPU, HIPS, GPPS, ABS for outer and midsoles.",
+              price: "350+ Items",
+              period: "natural & synthetic compounds",
               features: [
-                "Natural & Synthetic Rubbers (SBR, NBR, EVA)",
-                "High tear strength & flex resistance",
-                "Custom viscosity & hardness grades"
+                "LG Chem (EVA, POE, SBS) & Lotte (EVA)",
+                "Reliance Industries (LDPE, HDPE, LLDPE)",
+                "Apcotex Synthetic Rubber & Relflex Stylamer SBR",
+                "KLJ Group (TPR, EVA & Plasticizers)"
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/two-women-medical-suits-working-conveyor_645730-101.jpg",
-              imageAlt: "Two women in medical suits working on conveyor",
+              imageAlt: "Synthetic rubbers and polymer manufacturing",
               cta: {
-                text: "Request quote",
+                text: "Request Quote",
                 href: "#contact"
               }
             },
             {
-              label: "Chemical Systems",
-              title: "PU Systems & Curatives",
-              description: "Polyurethane systems, sulfur & peroxide curing systems, blowing agents, and dry bonding systems for sole molding.",
-              price: "Authorized Dealer",
-              period: "top national & intl brands",
+              label: "PU Systems & Care",
+              title: "PU Systems & Mold Care",
+              description: "Polyurethane systems, specialty oils, processing aids, special waxes, silicone emulsions, mold release agents & cleaners.",
+              price: "Agra Hub",
+              period: "uninterrupted supply",
               features: [
-                "Polyurethane systems for soles",
-                "Sulfur & peroxide vulcanizing systems",
-                "Blowing agents & cork granules"
+                "Rymbal Polyurethane Systems",
+                "Apar Specialty Oils & Witmans RPO",
+                "Wacker Silicon Emulsion & Mold Cleaners",
+                "Ajanta Group Blowing Agents"
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/scientist-researcher-doctor-with-ppe-equipment-holding-test-tubes-analyzing-blood-sample-working-vaccine-development-microbiology-experiment-hospital-laboratory-medicine-concept_482257-28677.jpg",
-              imageAlt: "Scientist researcher doctor with ppe equipment holding test tubes analyzing blood sample working at vaccine development ",
+              imageAlt: "Polyurethane systems and specialized mold care",
               cta: {
-                text: "Request quote",
+                text: "Request Quote",
                 href: "#contact"
               }
             },
             {
-              label: "Additives & Care",
-              title: "Processing Aids & Mold Care",
-              description: "Plasticizers, tackifiers, silicone emulsions, mold release agents, and specialized mold cleaners for footwear plants.",
-              price: "Agra Hub",
-              period: "nationwide delivery",
+              label: "Fillers & Additives",
+              title: "Fillers, Pigments & Curatives",
+              description: "Calcium Carbonate, anti-moisture powder, carbon black, silica, pigments, sulfur curatives, stearates & stabilizers.",
+              price: "Since 1998",
+              period: "27+ years expertise",
               features: [
-                "Silicone emulsions & mold release sprays",
-                "Plasticizers & tackifying agents",
-                "Full technical support & compliance"
+                "Pass Microns & Microlite Calcium Carbonate",
+                "Himadri & PCBL Carbon, Madhu Silica",
+                "Sudarshan & Pidilite Pigments",
+                "Finerchem & NOCIL Accelerators, Godrej Stearic Acid"
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/male-workers-working-cold-drink-factory_107420-96512.jpg",
-              imageAlt: "Male workers working in cold drink factory",
+              imageAlt: "Chemical fillers and compounding additives",
               cta: {
-                text: "Request quote",
+                text: "Request Quote",
                 href: "#contact"
               }
             }
@@ -180,42 +183,43 @@ export default function HomePage() {
 
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
-          label="Footwear industry trust"
-          quote="AS Polychem has been our trusted raw material partner for years. Their technical knowledge, product consistency across 350+ items, and prompt delivery keep our shoe sole manufacturing lines running seamlessly."
-          name="Leading Footwear Manufacturer"
-          role="Managing Director"
-          company="Agra Footwear Industrial Cluster"
-          avatarSrc="https://img.b2bpic.net/free-photo/stylish-beard-indian-man-with-bindi-forehead-wear-blue-suit-posed-outdoor-against-door-building-show-namaste-hands-sign_627829-13649.jpg"
+          label="Core Business Vision"
+          quote="At the heart of everything we do lies one core belief — Customer Gratification. Every decision, every innovation, and every solution is designed to create real value and long-term satisfaction for our footwear manufacturing partners."
+          name="A S POLYCHEM (INDIA) LLP"
+          role="Agra Headquarters"
+          company="Architects of What's Possible"
+          avatarSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835037741-fergmha8.webp"
+          avatarAlt="AS Polychem India LLP Logo"
         />
       </div>
 
       <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
         <FaqLimeAccordion
-          label="Client Assistance"
+          label="Footwear Industry Assistance"
           title="Frequently asked questions"
-          description="Key details regarding AS Polychem's footwear raw materials, compounding support, and delivery."
-          contactLabel="Need assistance?"
-          contactTitle="Connect directly with our chemical compounding experts in Agra."
+          description="Essential details regarding AS Polychem's raw material range, Agra hub distribution, brand partnerships, and technical compounding support."
+          contactLabel="Need Technical Support?"
+          contactTitle="Connect directly with our chemical compounding specialists in Agra for datasheets and sample dispatches."
           contactButton={{
-            text: "Contact sales",
+            text: "Contact Agra Sales Team",
             href: "#contact"
           }}
           items={[
             {
-              title: "What footwear raw materials does AS Polychem supply?",
-              description: "We offer over 350+ products under one roof, including Natural & Synthetic Rubbers, PU Systems, Polymers, Fillers, Colorants, Curatives, Blowing Agents, Mold Release Agents, and Processing Waxes."
+              title: "What raw materials does AS Polychem supply for footwear manufacturing?",
+              description: "We supply over 350+ raw materials for footwear soles, including Natural & Synthetic Rubbers (SBR, PBR, NBR), EVA, POE, SBS, PU Systems, Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Blowing Agents, Silicone Emulsions, Mold Release Agents, Mold Cleaners, Zinc Stearates, Stearic Acid, Stabilizers, and Cork Powder/Granules."
             },
             {
-              title: "Where is AS Polychem located and what regions do you serve?",
-              description: "We are based in Agra, Uttar Pradesh (India's primary footwear hub), and supply shoe sole manufacturers and footwear industrial units across India with prompt, on-time delivery."
+              title: "Which top brands and manufacturers do you represent?",
+              description: "AS Polychem is a trusted supplier and authorized dealer for leading national and international brands including KLJ Group, Rymbal, Pass Microns, Apar Specialty Oils, Ajanta Group, Microlite, Chopra's, Witmans Industries, LG Chem, Lotte, Apcotex, Himadri, PCBL, Sudarshan, Pidilite, Reliance Industries, Finerchem, NOCIL Limited, Relflex Stylamer, Madhu Silica, Wacker, Godrej, and Nimbasia."
             },
             {
-              title: "Do you supply authorized national and international chemical brands?",
-              description: "Yes, A S POLYCHEM (INDIA) LLP is an authorized dealer for leading national and international chemical and polymer brands."
+              title: "Where are you located and what are your contact details?",
+              description: "Our office and distribution hub are located at Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh. You can reach us by phone at +91-97593-22700 or +91-97593-32700, or via email at info@aspolychem.com."
             },
             {
-              title: "Can I request custom compounding or technical support?",
-              description: "Absolutely. Our team brings over 27 years of deep technical knowledge to assist footwear manufacturers with compound formulations, safety data, and technical inquiries."
+              title: "How does AS Polychem support footwear manufacturers?",
+              description: "Founded in 1998, AS Polychem brings over 27 years of footwear material expertise. Based in Agra — one of India's key footwear manufacturing hubs — we work closely with manufacturers to ensure uninterrupted supply, consistent product quality, technical clarity, and rapid adaptability to market shifts."
             }
           ]}
         />
@@ -223,35 +227,38 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
         <ContactDarkFormCardTerminal
-          label="Get in touch"
-          title="Connect with AS Polychem"
-          description="Inquire about footwear raw materials, request chemical quotes, or discuss bulk compound supply with our Agra technical team."
-          itemsTitle="Our service commitment"
+          label="Get In Touch With Us"
+          title="Connect with AS Polychem India LLP"
+          description="Inquire about footwear raw materials, request bulk compound quotations, or request technical product datasheets from our Agra team."
+          itemsTitle="Agra Hub Contact & Location"
           items={[
-            "Technical review of compound & polymer specifications",
-            "Custom bulk pricing and prompt sample dispatch",
-            "On-time delivery to shoe sole manufacturing units nationwide"
+            "Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh",
+            "Phones: +91-97593-22700 / +91-97593-32700",
+            "Email: info@aspolychem.com | Web: www.aspolychem.com",
+            "Uninterrupted, nationwide supply to footwear industrial units"
           ]}
-          note="Direct response from our Agra technical sales team"
+          note="Agra Sales & Technical Desk — Direct Response"
           topics={[
-            "Rubbers & Polymers",
-            "PU Systems",
-            "Fillers, Colorants & Curatives",
-            "Mold Release & Processing Aids",
+            "Natural & Synthetic Rubbers (SBR, PBR, NBR, EVA, POE, SBS)",
+            "Polyurethane (PU) Systems & Specialty Chemicals",
+            "Fillers (Calcium Carbonate, Carbon Black, Silica, Pigments)",
+            "Blowing Agents & Cork Powder/Granules",
+            "Mold Release Agents, Silicone Emulsions & Waxes",
+            "Curatives, Accelerators, Stearates & Stabilizers",
             "Bulk Quotation / General Inquiry"
           ]}
-          submitText="Send inquiry"
+          submitText="Send Raw Material Inquiry"
           labels={{
             name: "Full name",
-            role: "Job title or role",
+            role: "Job title / Designation",
             phone: "Phone number (+91)",
-            email: "Work email",
+            email: "Work email address",
             company: "Company / Factory name",
-            topic: "Primary product requirement"
+            topic: "Primary product category"
           }}
-          successText="Thank you for contacting A S POLYCHEM (INDIA) LLP. Our sales team will respond promptly."
+          successText="Thank you for contacting A S POLYCHEM (INDIA) LLP. Our Agra sales team will respond promptly."
           sendingText="Submitting inquiry..."
-          errorText="Submission failed. Please call +91 97593 32700 or email info@aspolychem.com."
+          errorText="Submission failed. Please call +91-97593-22700 or email info@aspolychem.com."
           placeholders={{
             name: "",
             role: "",
@@ -265,3 +272,4 @@ export default function HomePage() {
     </>
   );
 }
+
