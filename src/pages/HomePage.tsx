@@ -23,9 +23,9 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Est. 1998 • Agra, India • 27+ Years Industry Expertise"
+          label="Est. 1998 • Agra & Kanpur • Pan India Supply • 27+ Years Industry Expertise"
           title="Footwear Chemical & Polymer Raw Materials"
-          description="AS Polychem India LLP is Agra's leading supplier of high-quality polymers, rubbers, PU systems, and specialty chemical compounds powering durable, comfortable, and high-performance shoe soles."
+          description="AS Polychem India LLP is a leading supplier of high-quality polymers, rubbers, PU systems, and specialty chemical compounds powering durable, comfortable, and high-performance shoe soles nationwide across Pan India."
           primaryButton={{
             text: "Export Raw Materials",
             href: "#pricing"
@@ -42,13 +42,13 @@ export default function HomePage() {
         <AboutCentredStatementLogos
           label="Who We Are & Why Us"
           title="AS POLYCHEM — Architects of What's Possible"
-          description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a trusted name among shoe sole manufacturers across India. Based in Agra, Uttar Pradesh, we specialize in supplying high-quality chemicals, polymers, and raw materials for the footwear industry.\n\nWith over 350 chemicals available under one roof, we serve as a one-stop solution for manufacturers seeking consistency, innovation, and performance in their raw materials. Our success is built on honesty, strong customer relations, and timely delivery.`}
+          description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a trusted name among shoe sole manufacturers across India. Operating from Agra and Kanpur (Kanpur Unit: J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022, Uttar Pradesh State Code 09), we specialize in supplying high-quality chemicals, polymers, and raw materials for the footwear industry with complete Pan India supply capabilities.\n\nWith over 350 chemicals available under one roof, we serve as a one-stop solution for manufacturers seeking consistency, innovation, and performance in their raw materials. Our success is built on honesty, strong customer relations, and timely delivery.`}
           items={[
             {
-              name: "Est. 1998 in Agra"
+              name: "Agra & Kanpur Units"
             },
             {
-              name: "27+ Years Expertise"
+              name: "Pan India Supply"
             },
             {
               name: "350+ Raw Materials"
@@ -152,7 +152,7 @@ export default function HomePage() {
           label="Core Business Vision"
           quote="At the heart of everything we do lies one core belief — Customer Gratification. Every decision, every innovation, and every solution is designed to create real value and long-term satisfaction for our footwear manufacturing partners."
           name="A S POLYCHEM (INDIA) LLP"
-          role="Agra Headquarters"
+          role="Agra & Kanpur Units • Pan India Supply"
           company="Architects of What's Possible"
           avatarSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
           avatarAlt="AS Polychem India LLP Logo"
@@ -163,11 +163,11 @@ export default function HomePage() {
         <FaqLimeAccordion
           label="Footwear Industry Assistance"
           title="Frequently asked questions"
-          description="Essential details regarding AS Polychem's raw material range, Agra hub distribution, brand partnerships, and technical compounding support."
+          description="Essential details regarding AS Polychem's raw material range, Agra & Kanpur hub distribution, brand partnerships, and technical compounding support."
           contactLabel="Need Technical Support?"
-          contactTitle="Connect directly with our chemical compounding specialists in Agra for datasheets and sample dispatches."
+          contactTitle="Connect directly with our chemical compounding specialists in Agra & Kanpur for datasheets, samples, and Pan India supply inquiries."
           contactButton={{
-            text: "Contact Agra Sales Team",
+            text: "Contact Sales & Technical Team",
             href: "#contact"
           }}
           items={[
@@ -181,11 +181,11 @@ export default function HomePage() {
             },
             {
               title: "Where are you located and what are your contact details?",
-              description: "Our office and distribution hub are located at Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh. You can reach us by phone at +91-97593-22700 or +91-97593-32700, or via email at info@aspolychem.com."
+              description: "Our office and distribution units are located at:\n• Agra Hub: Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh\n• Kanpur Unit: J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022 (Uttar Pradesh State Code 09)\nWe supply Pan India. You can reach us by phone at +91-97593-22700 or +91-97593-32700, or via email at info@aspolychem.com."
             },
             {
               title: "How does AS Polychem support footwear manufacturers?",
-              description: "Founded in 1998, AS Polychem brings over 27 years of footwear material expertise. Based in Agra — one of India's key footwear manufacturing hubs — we work closely with manufacturers to ensure uninterrupted supply, consistent product quality, technical clarity, and rapid adaptability to market shifts."
+              description: "Founded in 1998, AS Polychem brings over 27 years of footwear material expertise. Based in Agra and Kanpur, we supply Pan India to work closely with footwear manufacturers, ensuring uninterrupted supply, consistent product quality, technical clarity, and rapid adaptability to market shifts."
             }
           ]}
         />
@@ -195,15 +195,15 @@ export default function HomePage() {
         <ContactDarkFormCardTerminal
           label="Get In Touch With Us"
           title="Connect with AS Polychem India LLP"
-          description="Inquire about footwear raw materials, request bulk compound quotations, or request technical product datasheets from our Agra team."
-          itemsTitle="Agra Hub Contact & Location"
+          description="Inquire about footwear raw materials, request bulk compound quotations, or request technical product datasheets. We supply Pan India from our Agra & Kanpur facilities."
+          itemsTitle="Office & Unit Locations (Pan India Supply)"
           items={[
-            "Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh",
-            "Phones: +91-97593-22700 / +91-97593-32700",
-            "Email: info@aspolychem.com | Web: www.aspolychem.com",
-            "Uninterrupted, nationwide supply to footwear industrial units"
+            "Agra Hub: Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh",
+            "Kanpur Unit: J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022 (Uttar Pradesh State Code 09)",
+            "Pan India Supply: Uninterrupted, nationwide supply & distribution across India",
+            "Phones: +91-97593-22700 / +91-97593-32700 | Email: info@aspolychem.com"
           ]}
-          note="Agra Sales & Technical Desk — Direct Response"
+          note="Agra & Kanpur Sales Desk — Pan India Supply"
           topics={[
             "Natural & Synthetic Rubbers (SBR, PBR, NBR, EVA, POE, SBS)",
             "Polyurethane (PU) Systems & Specialty Chemicals",
@@ -222,7 +222,7 @@ export default function HomePage() {
             company: "Company / Factory name",
             topic: "Primary product category"
           }}
-          successText="Thank you for contacting A S POLYCHEM (INDIA) LLP. Our Agra sales team will respond promptly."
+          successText="Thank you for contacting A S POLYCHEM (INDIA) LLP. Our sales team will respond promptly."
           sendingText="Submitting inquiry..."
           errorText="Submission failed. Please call +91-97593-22700 or email info@aspolychem.com."
           placeholders={{
