@@ -58,7 +58,7 @@ const TestimonialParticleRoad = ({
             className="mt-[clamp(2rem,4vw,3rem)] flex max-w-full flex-col items-center gap-[1rem] border-t border-[color-mix(in_srgb,var(--deep-foreground)_20%,transparent)] pt-[clamp(1.25rem,2vw,1.75rem)] text-center sm:flex-row sm:text-left"
           >
             {avatarSrc && (
-              <div className="flex h-[3.2rem] w-auto shrink-0 items-center justify-center rounded-xl bg-white px-2 py-1 shadow-sm">
+              <div className="flex h-[3.2rem] w-auto shrink-0 items-center justify-center rounded-xl bg-white px-2 py-1 shadow-none border-0 border-none outline-none ring-0 [border:none] [box-shadow:none]">
                 <Media src={avatarSrc} alt={avatarAlt ?? name} loading="lazy" decoding="async" className="h-full w-auto object-contain" />
               </div>
             )}

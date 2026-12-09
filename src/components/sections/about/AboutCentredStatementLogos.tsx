@@ -55,7 +55,7 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
         >
           <ul ref={gridRef} className={cn("grid gap-4 border-0 border-none outline-none ring-0 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]", logos.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
             {logos.map((item, i) => (
-              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-0 border-none outline-none ring-0 bg-card/60 rounded-[var(--radius-card)] p-[14%] @container shadow-sm", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")}>
+              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-0 border-none outline-none ring-0 bg-card/60 rounded-[var(--radius-card)] p-[12%] @container shadow-none [border:none] [box-shadow:none]", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")} style={{ border: "none", outline: "none", boxShadow: "none" }}>
                 <motion.div
                   className="flex h-full w-full items-center justify-center border-0 border-none outline-none ring-0"
                   initial={reduce ? false : { opacity: 0.3, filter: "grayscale(1)" }}
@@ -63,7 +63,7 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
                   transition={{ duration: 2.4, ease: EXPO_OUT, delay: shown ? i * 0.1 : 0 }}
                 >
                   {item.logoSrc ? (
-                    <Media src={item.logoSrc} alt={item.name} loading="lazy" decoding="async" className="max-h-[45%] max-w-full object-contain" />
+                    <Media src={item.logoSrc} alt={item.name} loading="lazy" decoding="async" className="max-h-[65%] max-w-[85%] object-contain border-0 border-none outline-none ring-0 [border:none]" />
                   ) : (
                     <p className="text-center text-[length:min(var(--text-h3),14cqw)] leading-[1.05] tracking-[-0.03em] [overflow-wrap:anywhere]">{item.name}</p>
                   )}
