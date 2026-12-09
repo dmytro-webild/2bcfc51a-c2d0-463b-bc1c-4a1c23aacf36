@@ -148,75 +148,31 @@ const PARTNERS: Partner[] = [
     name: "Pidilite Industries",
     category: "PIGMENTS",
     website: "https://www.pidilite.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5 text-center">
-        <svg viewBox="0 0 80 30" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M8 24 Q 40 6, 72 24" stroke="#005ba3" strokeWidth="3.5" fill="none" strokeLinecap="round" />
-          <circle cx="40" cy="11" r="5.5" fill="#fdb913" />
-        </svg>
-        <span className="font-sans font-bold text-[1.2rem] text-[#005ba3]">Pidilite</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846814873-yoyz0zoj.png"
   },
   {
     name: "Reliance Industries",
     category: "LDPE, HDPE, LLDPE",
     website: "https://www.ril.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center text-center">
-        <svg viewBox="0 0 40 28" className="h-7 w-auto mb-0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M20 3 C 10 3, 5 13, 20 26 C 35 13, 30 3, 20 3 Z" stroke="#b89737" strokeWidth="2.5" fill="none" />
-          <circle cx="20" cy="13" r="3.5" fill="#b89737" />
-        </svg>
-        <span className="font-serif font-bold text-[0.95rem] leading-none text-[#111827]">Reliance</span>
-        <span className="font-sans text-[0.48rem] tracking-wider text-[#4b5563]">Industries Limited</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846814874-h5uhvqel.png"
   },
   {
     name: "FINERCHEM",
     category: "ACCELERATORS",
     website: "https://finorchem.com",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5 text-center">
-        <div className="border-l-4 border-t-4 border-[#e44825] pl-2 pt-0.5">
-          <span className="font-sans font-extrabold text-[0.95rem] tracking-wider text-[#e44825]">FINERCHEM</span>
-        </div>
-        <span className="font-mono text-[0.42rem] tracking-widest text-[#e44825] uppercase">BREATHING CHEMISTRY</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846814874-ib4l9ypv.png"
   },
   {
     name: "NOCIL Limited",
     category: "ACCELERATORS",
     website: "https://www.nocil.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <div className="flex items-center justify-center rounded border border-[#0072bc] px-2.5 py-0.5 bg-[#0072bc]/5">
-          <svg viewBox="0 0 60 20" className="h-4 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <line x1="0" y1="10" x2="60" y2="10" stroke="#0072bc" strokeWidth="1.5" />
-            <text x="30" y="14" textAnchor="middle" fill="#0072bc" fontSize="11" fontWeight="bold" fontFamily="monospace">NOCIL</text>
-          </svg>
-        </div>
-        <span className="font-serif font-bold text-[0.8rem] tracking-wider text-[#111827]">NOCIL LIMITED</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846814874-5awcm52i.png"
   },
   {
     name: "Relflex",
     category: "SBR, PBR, NBR",
     website: "https://relflex.in/",
-    logo: (
-      <div className="flex items-center justify-center gap-2">
-        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#b89737] text-white shrink-0 font-serif font-bold text-[1rem]">
-          R
-        </div>
-        <div className="flex flex-col">
-          <span className="font-sans font-bold text-[1.05rem] leading-none text-[#111827]">Relflex</span>
-          <span className="font-mono text-[0.48rem] tracking-wider text-[#6b7280]">STYLAMER SBR</span>
-        </div>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846814875-9trxwgds.png"
   },
   {
     name: "Madhu Silica",
@@ -334,8 +290,8 @@ export default function PartnerLogos({
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
-                  className="max-h-full max-w-full object-contain scale-[1.05]"
-                  style={{ clipPath: "inset(3px)" }}
+                  className="max-h-full max-w-full object-contain scale-[1.08]"
+                  style={{ clipPath: "inset(5px)" }}
                   loading="lazy"
                 />
               </div>
