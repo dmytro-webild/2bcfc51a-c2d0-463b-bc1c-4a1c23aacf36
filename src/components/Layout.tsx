@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarGlassPlate
           brand="AS Polychem India LLP"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835037741-fergmha8.webp"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
           navItems={[
             {
               name: "About Us",
@@ -43,7 +43,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
           brand="A S POLYCHEM (INDIA) LLP"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835037741-fergmha8.webp"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
           note="Leading Supplier of Chemicals, Polymers & Raw Materials for Shoe Sole Manufacturers. Founded in 1998 in Agra, India. 27+ years of industry expertise. Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, Uttar Pradesh. Phones: +91-97593-22700 / +91-97593-32700. Email: info@aspolychem.com"
           columns={[
             {
