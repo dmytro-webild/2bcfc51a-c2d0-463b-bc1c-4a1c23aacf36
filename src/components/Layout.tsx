@@ -19,10 +19,6 @@ export default function Layout() {
               href: "#platform"
             },
             {
-              name: "Authorized Brands",
-              href: "#pricing"
-            },
-            {
               name: "Partner Network",
               href: "#partners"
             },
@@ -31,14 +27,6 @@ export default function Layout() {
               href: "#contact"
             }
           ]}
-          primaryButton={{
-            text: "Request Quote",
-            href: "#contact"
-          }}
-          secondaryButton={{
-            text: "Browse Products",
-            href: "#pricing"
-          }}
         />
       </header>
       <main className="flex-grow" data-button="lime" data-card="filled" data-pattern="grid">
