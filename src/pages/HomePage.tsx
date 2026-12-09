@@ -184,9 +184,9 @@ export default function HomePage() {
 
       <div id="partners" data-webild-section="PartnerLogos" data-webild-section-id="PartnerLogos-1" data-section="partners">
         <PartnerLogos
-          label="Global Supply Network"
-          title="Our Authorized Partners & Brand Portfolio"
-          description="Direct distribution and partnership network with leading national and international footwear polymer and chemical manufacturers."
+          label="Authorized Global Supply Network"
+          title="Our Reliable Partners"
+          description="Direct distribution and partnership network with 23 leading national and international footwear polymer and chemical manufacturers."
         />
       </div>
 
