@@ -223,11 +223,11 @@ export default function PartnerLogos({
         >
           {PARTNERS.map((partner, index) => {
             const cardContent = partner.imageSrc ? (
-              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-1">
+              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-2">
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
-                  className="h-full w-full object-cover scale-[1.18] origin-center transition-transform duration-300 group-hover:scale-[1.22]"
+                  className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
                   loading="lazy"
                 />
               </div>
