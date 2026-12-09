@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Familjen+Grotesk:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #0b1a33;
+  --primary-cta: #222a35;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #f3f4f6;
-  --secondary-cta-text: #0b1a33;
-  --background-accent: #4d94ff;
+  --secondary-cta: #151a21;
+  --secondary-cta-text: #e9edf2;
+  --background-accent: #9cc4e8;
 
-  --background: #ffffff;
-  --foreground: #0b1a33;
-  --card: #f0f2f5;
+  --background: #0b0f14;
+  --foreground: #e9edf2;
+  --card: #151a21;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f0f2f5;
-  --muted-foreground: #4f5a6b;
+  --muted: #151a21;
+  --muted-foreground: #a1a9b4;
   --accent: var(--background-accent);
-  --accent-foreground: #0b1a33;
-  --deep: #0b1a33;
+  --accent-foreground: #0e1620;
+  --deep: #1b222b;
   --deep-foreground: #ffffff;
   --destructive: #fb6b3c;
   --destructive-foreground: #052424;
-  --border: #d9dde3;
+  --border: #29303a;
   --input: #dadede;
   --ring: var(--primary-cta);
 
-  --font-heading: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Familjen Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Work Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Geist Mono", ui-monospace, Menlo, monospace;
   --heading-weight: 400;
   --heading-tracking: -0.04em;
@@ -122,14 +122,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Work Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: -0.01em;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Familjen Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
@@ -301,9 +301,9 @@
   [data-card="deep"] .kit-card {
     --foreground: var(--deep-foreground);
     --card-foreground: var(--deep-foreground);
-    --muted-foreground: #4f5a6b;
+    --muted-foreground: #a1a9b4;
     --primary: #25282b;
-    --border: #d9dde3;
+    --border: #29303a;
     background: var(--deep);
     color: var(--deep-foreground);
   }
