@@ -188,7 +188,7 @@ export default function HomePage() {
           name="A S POLYCHEM (INDIA) LLP"
           role="Agra Headquarters"
           company="Architects of What's Possible"
-          avatarSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835037741-fergmha8.webp"
+          avatarSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
           avatarAlt="AS Polychem India LLP Logo"
         />
       </div>

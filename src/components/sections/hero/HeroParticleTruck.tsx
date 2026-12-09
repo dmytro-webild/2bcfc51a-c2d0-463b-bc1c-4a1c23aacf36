@@ -91,10 +91,19 @@ const HeroParticleTruck = ({
               initial={reduce ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: EXPO_OUT, delay: introDelay }}
-              className="mb-[clamp(0.75rem,1.4vw,1.25rem)] flex items-center gap-[0.625rem]"
+              className="mb-[clamp(0.75rem,1.4vw,1.25rem)] flex flex-wrap items-center gap-[0.75rem]"
             >
-              <div aria-hidden="true" className="size-[0.5rem] shrink-0 bg-accent" />
-              <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-deep-foreground/80">{label}</p>
+              <div className="flex h-[3.2rem] items-center justify-center rounded-xl bg-white px-2.5 py-1.5 shadow-lg">
+                <img
+                  src="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
+                  alt="AS Polychem Logo"
+                  className="h-full w-auto object-contain"
+                />
+              </div>
+              <div className="flex items-center gap-[0.625rem]">
+                <div aria-hidden="true" className="size-[0.5rem] shrink-0 bg-accent" />
+                <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-deep-foreground/80">{label}</p>
+              </div>
             </motion.div>
           )}
           <h1 aria-label={title} className="max-w-[min(100%,11em)] text-[length:min(var(--text-display),12.5vw)] leading-[0.98] tracking-[-0.035em] text-balance [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]">

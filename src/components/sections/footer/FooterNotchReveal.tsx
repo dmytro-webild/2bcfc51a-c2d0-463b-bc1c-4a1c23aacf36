@@ -34,9 +34,16 @@ const FooterNotchReveal = ({ brand, logoSrc, note, columns = [], socials = [], c
         <motion.div style={reduce ? undefined : ({ y } as MotionStyle)} className="mx-auto w-[var(--container)] pb-[clamp(1.5rem,3vw,2.5rem)] pt-[calc(var(--section-space)+2.5rem)]">
           <div className="grid gap-[clamp(3rem,6vw,4rem)] lg:grid-cols-12 lg:gap-x-[var(--gap)]">
             <div className="flex min-w-0 flex-col items-start gap-[clamp(1.5rem,3vw,2.5rem)] lg:col-span-4">
-              <a href="#" className="block max-w-full">
+              <a href="#" className="inline-flex items-center gap-[0.75rem] max-w-full">
                 {logoSrc ? (
-                  <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[2.4rem] w-auto max-w-[14rem] object-contain" />
+                  <div className="flex items-center gap-[0.75rem]">
+                    <div className="flex h-[3.2rem] items-center justify-center rounded-xl bg-white px-2.5 py-1.5 shadow-md">
+                      <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-full w-auto max-w-[12rem] object-contain" />
+                    </div>
+                    <span className="font-mono text-[length:var(--text-h3)] font-bold tracking-tight text-white">
+                      AS POLYCHEM
+                    </span>
+                  </div>
                 ) : (
                   <p className="text-[length:var(--text-h3)] font-medium leading-none tracking-[-0.03em] [overflow-wrap:anywhere]">{brand}</p>
                 )}

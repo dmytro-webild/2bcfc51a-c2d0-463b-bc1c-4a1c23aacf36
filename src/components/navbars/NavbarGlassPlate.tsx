@@ -35,9 +35,16 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
         className="fixed inset-x-0 top-[1.5625rem] z-50 flex justify-center px-[var(--gutter)] lg:top-[2.875rem]"
       >
         <div className="flex w-full max-w-[58.75rem] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] rounded-[var(--radius)] bg-deep/30 p-[0.5rem] pl-[1rem] text-deep-foreground backdrop-blur-[30px] lg:p-[1.125rem]">
-          <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.5rem]">
+          <a href="#" className="flex min-w-0 shrink-0 items-center gap-[0.625rem]">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.6rem] w-auto max-w-[9rem] object-contain" />
+              <div className="flex items-center gap-[0.625rem]">
+                <div className="flex h-[2.4rem] items-center justify-center rounded-lg bg-white px-1.5 py-1 shadow-sm transition-transform duration-200 hover:scale-105">
+                  <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-full w-auto object-contain" />
+                </div>
+                <span className="hidden font-mono text-[length:var(--text-body)] font-bold tracking-tight text-white sm:inline-block">
+                  AS POLYCHEM
+                </span>
+              </div>
             ) : (
               <p className="truncate text-[length:var(--text-body-lg)] font-medium leading-none tracking-[-0.03em] pb-[0.2em] -mb-[0.2em]">{brand}</p>
             )}
