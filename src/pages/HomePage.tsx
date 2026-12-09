@@ -95,8 +95,8 @@ export default function HomePage() {
               label: "Curative Systems",
               title: "Curatives & Sulphur Systems",
               description: "High-purity Sulphur, Insoluble Sulphur, S-80 Masterbatch, MBT, MBTS, CBS, TBBS, TMT, DPG, ZDEC, ZMBT, Mercure F, TMQ, SP, Mertard PVI, Mernox 445, and Mernox CPL vulcanization accelerators.",
-              imageSrc: "photo://sulfur chemical powder laboratory footwear rubber vulcanization",
-              imageAlt: "Curative and sulphur systems for rubber vulcanization",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg",
+              imageAlt: "Laboratory glassware with colorful substance still life",
               cta: {
                 text: "View Curatives",
                 href: "#pricing"
@@ -128,8 +128,8 @@ export default function HomePage() {
               label: "Speciality Additives",
               title: "Speciality Chemicals & Modifiers",
               description: "TAIC E-50%, TAIC P-70%, TAIC S-100%, S169, DPTT, EVA Softener, EVA Bouncer, EVA Abrasive, and EVA Anti-Shrinkage crosslinking agents for high-performance footwear soles.",
-              imageSrc: "photo://specialty chemical liquid flasks laboratory testing shoe sole polymer",
-              imageAlt: "Speciality chemical modifiers and EVA crosslinkers",
+              imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg",
+              imageAlt: "Glassware arrangement with red substance",
               cta: {
                 text: "Explore Specialty",
                 href: "#pricing"
