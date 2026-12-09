@@ -17,16 +17,16 @@ export default function HomePage() {
       />
 
       <LoaderNotchSplit
-        brand="As Polychem"
+        brand="AS Polychem"
       />
 
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Chemical Engineering"
-          title="Industrial Chemistry Scaled"
-          description="As Polychem delivers high-purity raw materials, specialty polymers, and reliable chemical logistics for global supply chains."
+          label="Established 1998 • Agra, India"
+          title="Footwear Chemical & Polymer Raw Materials"
+          description="AS Polychem is India's premier single-source supplier offering 350+ raw materials, rubbers, polymers, PU systems, and compounding solutions for shoe sole manufacturers."
           primaryButton={{
-            text: "View product catalog",
+            text: "Explore product range",
             href: "#pricing"
           }}
           secondaryButton={{
@@ -39,23 +39,24 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
         <AboutCentredStatementLogos
-          label="Global Mission"
-          title="Transforming global manufacturing through precision chemical distribution and reliable, compliant supply chains."
+          label="Over 27 Years of Excellence"
+          title="Architects of What's Possible in Footwear & Polymer Engineering"
+          description="Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP serves as a one-stop raw material partner for footwear manufacturers across India with unmatched technical expertise."
           items={[
             {
-              name: "ISO 9001"
+              name: "350+ Products"
             },
             {
-              name: "REACH Compliant"
+              name: "Est. 1998"
             },
             {
-              name: "Responsible Care"
+              name: "Authorized Dealer"
             },
             {
-              name: "SQAS Certified"
+              name: "3 Generations"
             },
             {
-              name: "EcoVadis Gold"
+              name: "Agra Hub"
             }
           ]}
         />
@@ -63,51 +64,51 @@ export default function HomePage() {
 
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
-          label="Capabilities"
-          title="Engineered for consistency and safety"
-          description="From rigorous quality verification to global freight logistics, we keep your production lines running continuously."
+          label="Footwear Solutions"
+          title="Comprehensive footwear raw materials under one roof"
+          description="From custom elastomer compounding to technical support and nationwide distribution, we empower shoe sole manufacturers with quality and reliability."
           items={[
             {
-              label: "Tracking",
-              title: "Global Dispatch",
-              description: "Continuous tracking of bulk freight routes and chemical storage climate conditions across fifty countries.",
-              imageSrc: "https://img.b2bpic.net/free-photo/futuristic-representation-water-structure_23-2151048137.jpg",
-              imageAlt: "futuristic water structure representation",
+              label: "Rubbers & Polymers",
+              title: "Natural & Synthetic Rubbers",
+              description: "High-purity natural rubbers, SBR, NBR, EVA resins, and specialized elastomers providing maximum sole durability, flex resistance, and tensile strength.",
+              imageSrc: "photo://footwear rubber sole raw material polymer elastomer",
+              imageAlt: "Synthetic rubber and polymer raw materials for footwear soles",
               cta: {
-                text: "Contact Team",
+                text: "View Products",
+                href: "#pricing"
+              }
+            },
+            {
+              label: "PU Systems",
+              title: "Polyurethane Sole Systems",
+              description: "High-resilience polyols, isocyanates, and specialized PU systems engineered for lightweight, high-performance shoe sole casting and molding.",
+              imageSrc: "photo://polyurethane chemical liquid laboratory synthesis",
+              imageAlt: "PU chemical systems for footwear sole casting",
+              cta: {
+                text: "Inquire PU Systems",
                 href: "#contact"
               }
             },
             {
-              label: "Testing",
-              title: "Quality Assurance",
-              description: "Four-step safety audit and certified assay verification for every bulk shipment before dispatch.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-scientist-working-with-lab-substance_23-2148492041.jpg",
-              imageAlt: "Front view of female scientist working with lab substance",
+              label: "Processing & Care",
+              title: "Mold Release & Silicone Care",
+              description: "Silicone emulsions, mold release agents, and specialized mold cleaners guaranteeing flawless production cycles and residue-free sole release.",
+              imageSrc: "photo://industrial chemical mold spray release agent",
+              imageAlt: "Mold release agents and silicone emulsions",
               cta: {
-                text: "Inquire Now",
+                text: "Technical Specs",
                 href: "#contact"
               }
             },
             {
-              label: "Consulting",
-              title: "Technical Support",
-              description: "Direct consultation with specialized chemical engineers for custom compound specifications and technical safety data.",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-male-worker-noting-about-products-warehouse_107420-96560.jpg",
-              imageAlt: "Smiling male worker noting about products in warehouse",
+              label: "Compounding",
+              title: "Fillers, Colorants & Curatives",
+              description: "Peroxide and sulfur curing systems, blowing agents, plasticizers, tackifying agents, cork granules, and vibrant pigments for full compounding versatility.",
+              imageSrc: "photo://colorful chemical powder pigments lab sample",
+              imageAlt: "Chemical pigments activators and fillers",
               cta: {
-                text: "Speak to Sales",
-                href: "#contact"
-              }
-            },
-            {
-              label: "Compliance",
-              title: "Safety Protocols",
-              description: "Full MSDS documentation and container seal validation ensuring international safety standards.",
-              imageSrc: "https://img.b2bpic.net/free-photo/industry-40-industrial-plant-engineering-team-controlling-automated-machinery_482257-126908.jpg",
-              imageAlt: "Industry 40 industrial plant engineering team controlling automated machinery",
-              cta: {
-                text: "Get a Quote",
+                text: "Get Quote",
                 href: "#contact"
               }
             }
@@ -117,57 +118,57 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingTierCards" data-webild-section-id="PricingTierCards-1" data-section="pricing" data-gallery>
         <PricingTierCards
-          title="Industrial chemical compounds"
+          title="350+ Footwear chemical & polymer categories"
           items={[
             {
-              label: "Inorganic",
-              title: "Metallic Compounds",
-              description: "High-purity inorganic metal salts and oxide formulations for heavy industry and synthesis.",
-              price: "Bulk Grade",
-              period: "per metric ton",
+              label: "Rubbers & Resins",
+              title: "Polymers & Elastomers",
+              description: "Natural & synthetic rubbers, EVA resins, and high-tensile polymer bases engineered for footwear outer and midsoles.",
+              price: "350+ Products",
+              period: "bulk & batch supply",
               features: [
-                "99.9% purity standards",
-                "Custom batch formulations",
-                "Hazardous transport certified"
+                "Natural & Synthetic Rubbers (SBR, NBR, EVA)",
+                "High tear strength & flex resistance",
+                "Custom viscosity & hardness grades"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/formula-experiment-atom-chemistry-concept_53876-132147.jpg",
-              imageAlt: "computer screen with chemical formulas",
+              imageSrc: "photo://industrial polymer pellets granules chemistry",
+              imageAlt: "Synthetic polymer resins and rubber compounds",
               cta: {
                 text: "Request quote",
                 href: "#contact"
               }
             },
             {
-              label: "Synthetics",
-              title: "Polymer Resins",
-              description: "Advanced synthetic material resins engineered for structural casting and composite manufacturing.",
-              price: "Industrial",
-              period: "per drum order",
+              label: "Chemical Systems",
+              title: "PU Systems & Curatives",
+              description: "Polyurethane systems, sulfur & peroxide curing systems, blowing agents, and dry bonding systems for sole molding.",
+              price: "Authorized Dealer",
+              period: "top national & intl brands",
               features: [
-                "High thermal stability",
-                "Viscosity control additives",
-                "Global compliance certified"
+                "Polyurethane systems for soles",
+                "Sulfur & peroxide vulcanizing systems",
+                "Blowing agents & cork granules"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-liquid-assortment_23-2149510795.jpg",
-              imageAlt: "Laboratory glassware with colorful liquid assortment",
+              imageSrc: "photo://laboratory chemical liquid flask experiment",
+              imageAlt: "Industrial chemical curing systems and PU formulation",
               cta: {
                 text: "Request quote",
                 href: "#contact"
               }
             },
             {
-              label: "Solvents",
-              title: "Process Solvents",
-              description: "Industrial grade organic solvents refined for extraction, purification, and organic synthesis.",
-              price: "Commercial",
-              period: "per bulk tanker",
+              label: "Additives & Care",
+              title: "Processing Aids & Mold Care",
+              description: "Plasticizers, tackifiers, silicone emulsions, mold release agents, and specialized mold cleaners for footwear plants.",
+              price: "Agra Hub",
+              period: "nationwide delivery",
               features: [
-                "Zero residue distillation",
-                "Iso-tank delivery ready",
-                "24/7 supply chain tracking"
+                "Silicone emulsions & mold release sprays",
+                "Plasticizers & tackifying agents",
+                "Full technical support & compliance"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/blue-glowing-flowers_1017-2760.jpg",
-              imageAlt: "Blue glowing flowers",
+              imageSrc: "photo://footwear factory machinery manufacturing line",
+              imageAlt: "Mold release agents and compounding processing aids",
               cta: {
                 text: "Request quote",
                 href: "#contact"
@@ -179,42 +180,42 @@ export default function HomePage() {
 
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
-          label="Client feedback"
-          quote="The purity consistency of As Polychem's process solvents has improved our batch yields significantly."
-          name="Kevin Sullivan"
-          role="Head of Procurement"
-          company="Apex Manufacturing"
-          avatarSrc="https://img.b2bpic.net/free-photo/professional-woodworker-using-tablet-carpentry-workshop_342744-801.jpg"
+          label="Footwear industry trust"
+          quote="AS Polychem has been our trusted raw material partner for years. Their technical knowledge, product consistency across 350+ items, and prompt delivery keep our shoe sole manufacturing lines running seamlessly."
+          name="Leading Footwear Manufacturer"
+          role="Managing Director"
+          company="Agra Footwear Industrial Cluster"
+          avatarSrc="photo://indian industrial executive businessman portrait"
         />
       </div>
 
       <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
         <FaqLimeAccordion
-          label="Questions"
-          title="Before you order"
-          description="Key details regarding chemical distribution, freight, and quality documentation."
+          label="Client Assistance"
+          title="Frequently asked questions"
+          description="Key details regarding AS Polychem's footwear raw materials, compounding support, and delivery."
           contactLabel="Need assistance?"
-          contactTitle="Connect with our global chemical supply experts."
+          contactTitle="Connect directly with our chemical compounding experts in Agra."
           contactButton={{
             text: "Contact sales",
             href: "#contact"
           }}
           items={[
             {
-              title: "What is your standard international lead time?",
-              description: "Most global shipments arrive within 3 to 5 business days depending on freight destination and custom clearances."
+              title: "What footwear raw materials does AS Polychem supply?",
+              description: "We offer over 350+ products under one roof, including Natural & Synthetic Rubbers, PU Systems, Polymers, Fillers, Colorants, Curatives, Blowing Agents, Mold Release Agents, and Processing Waxes."
             },
             {
-              title: "Are material safety data sheets provided?",
-              description: "Yes. Complete MSDS and batch analysis reports accompany every order dispatched from our hubs."
+              title: "Where is AS Polychem located and what regions do you serve?",
+              description: "We are based in Agra, Uttar Pradesh (India's primary footwear hub), and supply shoe sole manufacturers and footwear industrial units across India with prompt, on-time delivery."
             },
             {
-              title: "Do you offer bulk volume pricing?",
-              description: "Yes. Contact our technical sales team with your volume requirements for customized wholesale quotes."
+              title: "Do you supply authorized national and international chemical brands?",
+              description: "Yes, A S POLYCHEM (INDIA) LLP is an authorized dealer for leading national and international chemical and polymer brands."
             },
             {
-              title: "What quality certifications do your products hold?",
-              description: "All As Polychem materials strictly adhere to international ISO safety and environmental standards."
+              title: "Can I request custom compounding or technical support?",
+              description: "Absolutely. Our team brings over 27 years of deep technical knowledge to assist footwear manufacturers with compound formulations, safety data, and technical inquiries."
             }
           ]}
         />
@@ -223,33 +224,34 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
         <ContactDarkFormCardTerminal
           label="Get in touch"
-          title="Connect with technical sales"
-          description="Discuss your chemical raw material requirements with our technical sales team."
-          itemsTitle="Our response process"
+          title="Connect with AS Polychem"
+          description="Inquire about footwear raw materials, request chemical quotes, or discuss bulk compound supply with our Agra technical team."
+          itemsTitle="Our service commitment"
           items={[
-            "Technical review of chemical specifications",
-            "Custom quote and supply chain options",
-            "Sample dispatch and compliance check"
+            "Technical review of compound & polymer specifications",
+            "Custom bulk pricing and prompt sample dispatch",
+            "On-time delivery to shoe sole manufacturing units nationwide"
           ]}
-          note="Direct response from technical team"
+          note="Direct response from our Agra technical sales team"
           topics={[
-            "Bulk raw materials",
-            "Custom synthesis",
-            "Logistics & supply chain",
-            "Technical compliance"
+            "Rubbers & Polymers",
+            "PU Systems",
+            "Fillers, Colorants & Curatives",
+            "Mold Release & Processing Aids",
+            "Bulk Quotation / General Inquiry"
           ]}
-          submitText="Contact sales"
+          submitText="Send inquiry"
           labels={{
             name: "Full name",
             role: "Job title or role",
-            phone: "Phone number",
+            phone: "Phone number (+91)",
             email: "Work email",
-            company: "Company name",
-            topic: "Primary area of inquiry"
+            company: "Company / Factory name",
+            topic: "Primary product requirement"
           }}
-          successText="Thank you. Our technical sales team will contact you within one business day."
-          sendingText="Submitting request..."
-          errorText="Submission failed. Please email info@aspolychem.com directly."
+          successText="Thank you for contacting A S POLYCHEM (INDIA) LLP. Our sales team will respond promptly."
+          sendingText="Submitting inquiry..."
+          errorText="Submission failed. Please call +91 97593 32700 or email info@aspolychem.com."
           placeholders={{
             name: "",
             role: "",
