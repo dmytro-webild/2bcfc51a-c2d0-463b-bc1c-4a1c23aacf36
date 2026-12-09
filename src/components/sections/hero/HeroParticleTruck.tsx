@@ -93,7 +93,7 @@ const HeroParticleTruck = ({
               transition={{ duration: 0.9, ease: EXPO_OUT, delay: introDelay }}
               className="mb-[clamp(0.75rem,1.4vw,1.25rem)] flex flex-wrap items-center gap-[0.75rem]"
             >
-              <div className="flex h-[3.2rem] items-center justify-center rounded-xl bg-white px-2.5 py-1.5 shadow-lg">
+              <div className="flex h-[3.2rem] items-center justify-center rounded-xl bg-white px-2.5 py-1.5 shadow-lg border-0 outline-none">
                 <img
                   src="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
                   alt="AS Polychem Logo"

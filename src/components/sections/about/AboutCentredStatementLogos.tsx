@@ -18,30 +18,12 @@ type AboutCentredStatementLogosProps = {
   className?: string;
 };
 
-const EXPO_IN_OUT: [number, number, number, number] = [0.87, 0, 0.13, 1];
 const EXPO_OUT: [number, number, number, number] = [0.16, 1, 0.3, 1];
-
-const Cross = ({ index, still }: { index: number; still: boolean }) => (
-  <div aria-hidden="true" className="pointer-events-none absolute left-0 top-0 z-[1] size-3 -translate-x-1/2 -translate-y-1/2">
-    <motion.div
-      className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-[color-mix(in_srgb,var(--foreground)_45%,var(--background))]"
-      animate={still ? undefined : { scaleY: [1, 0, 1] }}
-      transition={{ duration: 5, ease: EXPO_IN_OUT, repeat: Infinity, delay: ((index * 7) % 20) / 10 }}
-    />
-    <motion.div
-      className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-[color-mix(in_srgb,var(--foreground)_45%,var(--background))]"
-      animate={still ? undefined : { scaleX: [1, 0, 1] }}
-      transition={{ duration: 5, ease: EXPO_IN_OUT, repeat: Infinity, delay: ((index * 11) % 20) / 10 }}
-    />
-  </div>
-);
 
 const AboutCentredStatementLogos = ({ label, title, description, items = [], ariaLabel, className }: AboutCentredStatementLogosProps) => {
   const reduce = useReducedMotion();
   const gridRef = useRef<HTMLUListElement>(null);
   const shown = useInView(gridRef, { margin: "0px 0px -30% 0px" });
-  const visible = useInView(gridRef);
-  const still = !!reduce || !visible;
   const logos = items.slice(0, 5);
   const odd = logos.length > 1 && logos.length % 2 === 1;
 
@@ -71,11 +53,9 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
           className="relative mx-auto mt-[clamp(3rem,7vw,6rem)] w-[var(--container)] lg:w-[min(100%-2*var(--gutter),calc(var(--cols)*14rem))]"
           style={{ "--cols": logos.length } as CSSProperties}
         >
-          <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-px w-screen max-w-[calc(100vw-2*var(--gutter))] -translate-x-1/2 bg-[linear-gradient(90deg,transparent,var(--border)_15%,var(--border)_85%,transparent)]" />
-          <ul ref={gridRef} className={cn("grid border-l border-border lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]", logos.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
+          <ul ref={gridRef} className={cn("grid gap-4 border-0 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]", logos.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
             {logos.map((item, i) => (
-              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-b border-r border-border p-[14%] @container", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")}>
-                <Cross index={i} still={still} />
+              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-0 bg-card/60 rounded-[var(--radius-card)] p-[14%] @container shadow-sm", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")}>
                 <motion.div
                   className="flex h-full w-full items-center justify-center"
                   initial={reduce ? false : { opacity: 0.3, filter: "grayscale(1)" }}
@@ -91,8 +71,7 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
               </li>
             ))}
             {odd && (
-              <li aria-hidden="true" className="relative aspect-square border-b border-r border-border lg:hidden">
-                <Cross index={logos.length} still={still} />
+              <li aria-hidden="true" className="relative aspect-square border-0 lg:hidden">
               </li>
             )}
           </ul>

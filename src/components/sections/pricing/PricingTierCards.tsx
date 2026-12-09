@@ -183,7 +183,7 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
               placeholder="Search products & categories..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full rounded-[var(--radius-button)] border border-border/80 bg-card px-4 py-2.5 pl-10 text-sm text-foreground placeholder:text-muted-foreground/70 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent font-sans transition-colors shadow-sm"
+              className="w-full rounded-[var(--radius-button)] border-0 bg-card px-4 py-2.5 pl-10 text-sm text-foreground placeholder:text-muted-foreground/70 focus:outline-none focus:ring-1 focus:ring-accent font-sans transition-colors shadow-sm"
             />
             {searchQuery && (
               <button
@@ -215,12 +215,12 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: slow, ease, delay: tIdx * 0.1 }}
-                className="kit-card flex flex-col rounded-[var(--radius-card)] border border-border/80 bg-card overflow-hidden shadow-sm hover:border-accent/40 transition-colors"
+                className="kit-card flex flex-col rounded-[var(--radius-card)] border-0 bg-card overflow-hidden shadow-sm transition-colors"
               >
                 {/* Table Card Header */}
-                <div className="p-4 sm:p-5 border-b border-border/80 bg-[color-mix(in_srgb,var(--card)_85%,var(--accent)_8%)] flex items-center justify-between">
+                <div className="p-4 sm:p-5 border-0 bg-[color-mix(in_srgb,var(--card)_85%,var(--accent)_8%)] flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="flex size-8 items-center justify-center rounded-lg bg-accent/15 text-accent border border-accent/20">
+                    <div className="flex size-8 items-center justify-center rounded-lg bg-accent/15 text-accent border-0">
                       <Table className="size-4" />
                     </div>
                     <div>
@@ -232,7 +232,7 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                       </h3>
                     </div>
                   </div>
-                  <span className="font-mono text-[10px] sm:text-xs text-accent bg-accent/10 px-2.5 py-1 rounded-full border border-accent/25 font-semibold">
+                  <span className="font-mono text-[10px] sm:text-xs text-accent bg-accent/10 px-2.5 py-1 rounded-full border-0 font-semibold">
                     {matchingProductsCount} Items
                   </span>
                 </div>
@@ -241,12 +241,12 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                 <div className="overflow-x-auto">
                   <table className="w-full text-left text-xs sm:text-sm border-collapse">
                     <thead>
-                      <tr className="border-b border-border/70 bg-muted/40 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+                      <tr className="border-0 bg-muted/40 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
                         <th className="py-2.5 px-3.5 w-14 text-center">#</th>
                         <th className="py-2.5 px-3.5">Product Name</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-border/30 font-sans">
+                    <tbody className="divide-y-0 font-sans">
                       {table.groups.map((group) => {
                         const categoryMatches = searchQuery !== "" && group.category.toLowerCase().includes(searchQuery.toLowerCase());
                         const groupProducts = group.products.filter(p =>
@@ -256,7 +256,7 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                         return (
                           <React.Fragment key={group.category}>
                             <tr className="bg-accent/10 font-mono text-[11px] font-bold tracking-wider text-accent uppercase">
-                              <td colSpan={2} className="py-2 px-3.5 border-t border-b border-accent/20">
+                              <td colSpan={2} className="py-2 px-3.5 border-0">
                                 {group.category}
                               </td>
                             </tr>
