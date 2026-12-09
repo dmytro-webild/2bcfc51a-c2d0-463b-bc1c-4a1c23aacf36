@@ -89,14 +89,14 @@ const PARTNERS: Partner[] = [
     category: "CARBON",
     website: "https://www.himadri.com/",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5 text-center">
-        <svg viewBox="0 0 60 38" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 60 38" className="h-12 sm:h-14 md:h-16 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M30 19 L10 6 C 4 16, 14 26, 30 19 Z" fill="#e30613" />
           <path d="M30 19 L50 6 C 56 16, 46 26, 30 19 Z" fill="#f37021" />
           <path d="M30 19 L10 32 C 4 22, 14 12, 30 19 Z" fill="#eab308" />
           <path d="M30 19 L50 32 C 56 22, 46 12, 30 19 Z" fill="#d946ef" />
         </svg>
-        <span className="font-sans font-bold text-[1rem] text-[#0072bc]">Himadri</span>
+        <span className="font-sans font-extrabold text-[1.125rem] sm:text-[1.25rem] text-[#0072bc]">Himadri</span>
       </div>
     )
   },
@@ -241,24 +241,24 @@ export default function PartnerLogos({
         >
           {PARTNERS.map((partner, index) => {
             const cardContent = (
-              <div className="flex flex-col h-full w-full items-center justify-between p-3 gap-1.5 border-0 border-none outline-none ring-0 [border:none]">
+              <div className="flex flex-col h-full w-full items-center justify-between p-3.5 sm:p-4 gap-2 border-0 border-none outline-none ring-0 [border:none]">
                 <div className="flex flex-1 items-center justify-center w-full min-h-0 overflow-hidden border-0 border-none outline-none ring-0 [border:none]">
                   {partner.imageSrc ? (
                     <Media
                       src={partner.imageSrc}
                       alt={`${partner.name} logo - ${partner.category}`}
-                      className="max-h-[3.2rem] sm:max-h-[3.8rem] max-w-full object-contain p-0.5 border-0 border-none outline-none ring-0 [border:none] transition-transform duration-300 group-hover:scale-[1.04]"
+                      className="max-h-[5rem] sm:max-h-[6rem] md:max-h-[6.5rem] max-w-[92%] object-contain p-0.5 border-0 border-none outline-none ring-0 [border:none] [box-shadow:none] transition-transform duration-300 group-hover:scale-[1.05]"
                       loading="lazy"
                     />
                   ) : (
                     partner.logo
                   )}
                 </div>
-                <div className="w-full text-center pt-1 mt-auto shrink-0 space-y-0.5 border-0 border-none outline-none ring-0 [border:none]">
-                  <span className="block font-sans text-[0.75rem] sm:text-[0.8125rem] font-bold tracking-tight text-slate-800 group-hover:text-amber-600 transition-colors leading-tight truncate">
+                <div className="w-full text-center pt-1.5 mt-auto shrink-0 space-y-0.5 border-0 border-none outline-none ring-0 [border:none]">
+                  <span className="block font-sans text-[0.8125rem] sm:text-[0.875rem] font-bold tracking-tight text-slate-900 group-hover:text-amber-600 transition-colors leading-tight truncate">
                     {partner.name}
                   </span>
-                  <span className="block font-mono text-[0.625rem] sm:text-[0.6875rem] font-semibold tracking-wider uppercase text-slate-500 group-hover:text-amber-500 transition-colors leading-tight line-clamp-1">
+                  <span className="block font-mono text-[0.6875rem] sm:text-[0.75rem] font-semibold tracking-wider uppercase text-slate-500 group-hover:text-amber-500 transition-colors leading-tight line-clamp-1">
                     {partner.category}
                   </span>
                 </div>
@@ -275,7 +275,8 @@ export default function PartnerLogos({
                   ease,
                   delay: reduce ? 0 : (index % 12) * 0.03
                 }}
-                className="group relative flex h-40 sm:h-48 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] border-0 border-none outline-none ring-0 [border:none] shadow-sm transition-all duration-300 hover:bg-white hover:shadow-md hover:scale-[1.02] overflow-hidden"
+                className="group relative flex h-48 sm:h-56 md:h-60 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] border-0 border-none outline-none ring-0 [border:none] [outline:none] shadow-none hover:shadow-none transition-all duration-300 hover:bg-white hover:scale-[1.03] overflow-hidden"
+                style={{ border: "none", outline: "none", boxShadow: "none" }}
               >
                 {partner.website && partner.website !== "Not verified" ? (
                   <a
@@ -283,7 +284,8 @@ export default function PartnerLogos({
                     target="_blank"
                     rel="noopener noreferrer"
                     title={`Visit ${partner.name} Official Website - ${partner.category}`}
-                    className="flex h-full w-full flex-col items-center justify-between border-0 border-none outline-none ring-0 [border:none]"
+                    className="flex h-full w-full flex-col items-center justify-between border-0 border-none outline-none ring-0 [border:none] [outline:none] focus:ring-0 focus:outline-none"
+                    style={{ border: "none", outline: "none", boxShadow: "none" }}
                   >
                     {cardContent}
                   </a>
