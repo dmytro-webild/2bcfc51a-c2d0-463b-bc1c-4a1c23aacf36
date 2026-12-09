@@ -240,22 +240,25 @@ export default function PartnerLogos({
           className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-[var(--gap)]"
         >
           {PARTNERS.map((partner, index) => {
-            const cardContent = partner.imageSrc ? (
-              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-3 border-0 outline-none">
-                <Media
-                  src={partner.imageSrc}
-                  alt={`${partner.name} logo - ${partner.category}`}
-                  className="max-h-full max-w-full object-contain p-1 transition-transform duration-300 group-hover:scale-[1.03]"
-                  loading="lazy"
-                />
-              </div>
-            ) : (
-              <div className="flex flex-col h-full w-full items-center justify-between p-3 gap-2 border-0 outline-none">
-                <div className="flex flex-1 items-center justify-center w-full min-h-[5rem]">
-                  {partner.logo}
+            const cardContent = (
+              <div className="flex flex-col h-full w-full items-center justify-between p-3 gap-1.5 border-0 border-none outline-none ring-0 [border:none]">
+                <div className="flex flex-1 items-center justify-center w-full min-h-0 overflow-hidden border-0 border-none outline-none ring-0 [border:none]">
+                  {partner.imageSrc ? (
+                    <Media
+                      src={partner.imageSrc}
+                      alt={`${partner.name} logo - ${partner.category}`}
+                      className="max-h-[3.2rem] sm:max-h-[3.8rem] max-w-full object-contain p-0.5 border-0 border-none outline-none ring-0 [border:none] transition-transform duration-300 group-hover:scale-[1.04]"
+                      loading="lazy"
+                    />
+                  ) : (
+                    partner.logo
+                  )}
                 </div>
-                <div className="w-full text-center pt-1.5 mt-auto">
-                  <span className="block font-mono text-[0.6rem] sm:text-[0.65rem] font-semibold tracking-wider uppercase text-slate-500 group-hover:text-sky-700 transition-colors line-clamp-1 truncate">
+                <div className="w-full text-center pt-1 mt-auto shrink-0 space-y-0.5 border-0 border-none outline-none ring-0 [border:none]">
+                  <span className="block font-sans text-[0.75rem] sm:text-[0.8125rem] font-bold tracking-tight text-slate-800 group-hover:text-amber-600 transition-colors leading-tight truncate">
+                    {partner.name}
+                  </span>
+                  <span className="block font-mono text-[0.625rem] sm:text-[0.6875rem] font-semibold tracking-wider uppercase text-slate-500 group-hover:text-amber-500 transition-colors leading-tight line-clamp-1">
                     {partner.category}
                   </span>
                 </div>
@@ -272,15 +275,15 @@ export default function PartnerLogos({
                   ease,
                   delay: reduce ? 0 : (index % 12) * 0.03
                 }}
-                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] shadow-sm border-0 outline-none overflow-hidden transition-all duration-300 hover:bg-white hover:shadow-md hover:scale-[1.02]"
+                className="group relative flex h-40 sm:h-48 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] border-0 border-none outline-none ring-0 [border:none] shadow-sm transition-all duration-300 hover:bg-white hover:shadow-md hover:scale-[1.02] overflow-hidden"
               >
                 {partner.website && partner.website !== "Not verified" ? (
                   <a
                     href={partner.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    title={`Visit ${partner.name} Official Website`}
-                    className="flex h-full w-full flex-col items-center justify-between border-0 outline-none"
+                    title={`Visit ${partner.name} Official Website - ${partner.category}`}
+                    className="flex h-full w-full flex-col items-center justify-between border-0 border-none outline-none ring-0 [border:none]"
                   >
                     {cardContent}
                   </a>
