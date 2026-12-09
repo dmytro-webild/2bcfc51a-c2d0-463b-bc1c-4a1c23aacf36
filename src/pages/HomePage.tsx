@@ -2,6 +2,7 @@ import HeroParticleTruck from "@/components/sections/hero/HeroParticleTruck";
 import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
 import PricingTierCards from "@/components/sections/pricing/PricingTierCards";
+import PartnerLogos from "@/components/sections/partners/PartnerLogos";
 import TestimonialParticleRoad from "@/components/sections/testimonial/TestimonialParticleRoad";
 import FaqLimeAccordion from "@/components/sections/faq/FaqLimeAccordion";
 import ContactDarkFormCardTerminal from "@/components/sections/contact/ContactDarkFormCardTerminal";
@@ -178,6 +179,14 @@ export default function HomePage() {
               }
             }
           ]}
+        />
+      </div>
+
+      <div id="partners" data-webild-section="PartnerLogos" data-webild-section-id="PartnerLogos-1" data-section="partners">
+        <PartnerLogos
+          label="Global Supply Network"
+          title="Our Authorized Partners & Brand Portfolio"
+          description="Direct distribution and partnership network with leading national and international footwear polymer and chemical manufacturers."
         />
       </div>
 
