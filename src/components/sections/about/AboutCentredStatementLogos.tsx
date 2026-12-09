@@ -13,6 +13,10 @@ type AboutCentredStatementLogosProps = {
   label?: string;
   title: string;
   description?: string;
+  imageSrc?: string;
+  imageAlt?: string;
+  facilityBadge?: string;
+  facilityAddress?: string;
   items?: Logo[];
   ariaLabel?: string;
   className?: string;
@@ -20,7 +24,7 @@ type AboutCentredStatementLogosProps = {
 
 const EXPO_OUT: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
-const AboutCentredStatementLogos = ({ label, title, description, items = [], ariaLabel, className }: AboutCentredStatementLogosProps) => {
+const AboutCentredStatementLogos = ({ label, title, description, imageSrc, imageAlt, facilityBadge, facilityAddress, items = [], ariaLabel, className }: AboutCentredStatementLogosProps) => {
   const reduce = useReducedMotion();
   const gridRef = useRef<HTMLUListElement>(null);
   const shown = useInView(gridRef, { margin: "0px 0px -30% 0px" });
@@ -45,6 +49,41 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
           >
             {description}
           </motion.p>
+        )}
+
+        {imageSrc && (
+          <motion.div
+            initial={reduce ? false : { opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.9, ease: EXPO_OUT, delay: 0.3 }}
+            className="mt-[clamp(2.5rem,5vw,4rem)] w-full max-w-[54rem]"
+          >
+            <div className="relative overflow-hidden rounded-[var(--radius-card)] border border-border/50 bg-card/60 p-2 shadow-2xl backdrop-blur-sm group">
+              <div className="relative aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden rounded-[calc(var(--radius-card)-0.25rem)]">
+                <Media
+                  src={imageSrc}
+                  alt={imageAlt ?? title}
+                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-85 pointer-events-none" />
+                <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-3 text-left pointer-events-none">
+                  <div>
+                    {facilityBadge && (
+                      <p className="font-mono text-xs font-semibold uppercase tracking-wider text-accent">{facilityBadge}</p>
+                    )}
+                    {facilityAddress && (
+                      <p className="text-sm font-medium text-foreground">{facilityAddress}</p>
+                    )}
+                  </div>
+                  <div className="rounded-full bg-background/85 px-3.5 py-1.5 font-mono text-xs text-muted-foreground backdrop-blur-md border border-border/60 shadow-md">
+                    Agra Head Office Hub
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
         )}
       </div>
 
