@@ -72,8 +72,8 @@ export default function HomePage() {
               label: "Rubbers & Polymers",
               title: "Natural & Synthetic Rubbers",
               description: "High-purity natural rubbers, SBR, NBR, EVA resins, and specialized elastomers providing maximum sole durability, flex resistance, and tensile strength.",
-              imageSrc: "photo://footwear rubber sole raw material polymer elastomer",
-              imageAlt: "Synthetic rubber and polymer raw materials for footwear soles",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
+              imageAlt: "Close up on perforated fabric",
               cta: {
                 text: "View Products",
                 href: "#pricing"
@@ -83,8 +83,8 @@ export default function HomePage() {
               label: "PU Systems",
               title: "Polyurethane Sole Systems",
               description: "High-resilience polyols, isocyanates, and specialized PU systems engineered for lightweight, high-performance shoe sole casting and molding.",
-              imageSrc: "photo://polyurethane chemical liquid laboratory synthesis",
-              imageAlt: "PU chemical systems for footwear sole casting",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
+              imageAlt: "Front view male chemist in white special suit holding flasks with solutions on the cream wall science lab experiment che",
               cta: {
                 text: "Inquire PU Systems",
                 href: "#contact"
@@ -94,8 +94,8 @@ export default function HomePage() {
               label: "Processing & Care",
               title: "Mold Release & Silicone Care",
               description: "Silicone emulsions, mold release agents, and specialized mold cleaners guaranteeing flawless production cycles and residue-free sole release.",
-              imageSrc: "photo://industrial chemical mold spray release agent",
-              imageAlt: "Mold release agents and silicone emulsions",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
+              imageAlt: "Front view man spraying powder paint from a gun",
               cta: {
                 text: "Technical Specs",
                 href: "#contact"
@@ -105,8 +105,8 @@ export default function HomePage() {
               label: "Compounding",
               title: "Fillers, Colorants & Curatives",
               description: "Peroxide and sulfur curing systems, blowing agents, plasticizers, tackifying agents, cork granules, and vibrant pigments for full compounding versatility.",
-              imageSrc: "photo://colorful chemical powder pigments lab sample",
-              imageAlt: "Chemical pigments activators and fillers",
+              imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
+              imageAlt: "Colorful holi powder in bowls",
               cta: {
                 text: "Get Quote",
                 href: "#contact"
@@ -131,8 +131,8 @@ export default function HomePage() {
                 "High tear strength & flex resistance",
                 "Custom viscosity & hardness grades"
               ],
-              imageSrc: "photo://industrial polymer pellets granules chemistry",
-              imageAlt: "Synthetic polymer resins and rubber compounds",
+              imageSrc: "https://img.b2bpic.net/free-photo/two-women-medical-suits-working-conveyor_645730-101.jpg",
+              imageAlt: "Two women in medical suits working on conveyor",
               cta: {
                 text: "Request quote",
                 href: "#contact"
@@ -149,8 +149,8 @@ export default function HomePage() {
                 "Sulfur & peroxide vulcanizing systems",
                 "Blowing agents & cork granules"
               ],
-              imageSrc: "photo://laboratory chemical liquid flask experiment",
-              imageAlt: "Industrial chemical curing systems and PU formulation",
+              imageSrc: "https://img.b2bpic.net/free-photo/scientist-researcher-doctor-with-ppe-equipment-holding-test-tubes-analyzing-blood-sample-working-vaccine-development-microbiology-experiment-hospital-laboratory-medicine-concept_482257-28677.jpg",
+              imageAlt: "Scientist researcher doctor with ppe equipment holding test tubes analyzing blood sample working at vaccine development ",
               cta: {
                 text: "Request quote",
                 href: "#contact"
@@ -167,8 +167,8 @@ export default function HomePage() {
                 "Plasticizers & tackifying agents",
                 "Full technical support & compliance"
               ],
-              imageSrc: "photo://footwear factory machinery manufacturing line",
-              imageAlt: "Mold release agents and compounding processing aids",
+              imageSrc: "https://img.b2bpic.net/free-photo/male-workers-working-cold-drink-factory_107420-96512.jpg",
+              imageAlt: "Male workers working in cold drink factory",
               cta: {
                 text: "Request quote",
                 href: "#contact"
@@ -185,7 +185,7 @@ export default function HomePage() {
           name="Leading Footwear Manufacturer"
           role="Managing Director"
           company="Agra Footwear Industrial Cluster"
-          avatarSrc="photo://indian industrial executive businessman portrait"
+          avatarSrc="https://img.b2bpic.net/free-photo/stylish-beard-indian-man-with-bindi-forehead-wear-blue-suit-posed-outdoor-against-door-building-show-namaste-hands-sign_627829-13649.jpg"
         />
       </div>
 
