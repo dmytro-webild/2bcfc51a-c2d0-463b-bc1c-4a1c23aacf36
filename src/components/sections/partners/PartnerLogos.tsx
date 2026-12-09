@@ -112,37 +112,13 @@ const PARTNERS: Partner[] = [
     name: "PCBL Chemical",
     category: "CARBON",
     website: "https://pcblltd.com/",
-    logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 45 40" className="h-9 w-auto shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M12 36 L6 20 L16 8 L26 8 L36 18 L32 36" stroke="#80278c" strokeWidth="3" strokeLinejoin="round" fill="none" />
-          <path d="M6 20 C2 24, 6 28, 10 26" stroke="#80278c" strokeWidth="2.5" fill="none" />
-          <circle cx="38" cy="10" r="3.5" stroke="#84cc16" strokeWidth="2" fill="#84cc16" />
-        </svg>
-        <span className="font-sans font-black text-[1.35rem] tracking-wider text-[#80278c]">PCBL</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847017728-8lfx5rna.png"
   },
   {
     name: "Sudarshan Chemical Industries",
     category: "PIGMENTS",
     website: "https://www.sudarshan.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5 text-center">
-        <svg viewBox="0 0 60 30" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M15 24 C 5 24, 5 8, 20 8 C 35 8, 45 24, 50 12" stroke="url(#sudarshanGrad)" strokeWidth="5" strokeLinecap="round" fill="none" />
-          <circle cx="20" cy="5" r="3.5" fill="#00a896" />
-          <circle cx="50" cy="12" r="3.5" fill="#f37021" />
-          <defs>
-            <linearGradient id="sudarshanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#00a896" />
-              <stop offset="100%" stopColor="#e30613" />
-            </linearGradient>
-          </defs>
-        </svg>
-        <span className="font-sans font-extrabold text-[0.85rem] tracking-widest text-[#e30613]">SUDARSHAN</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847017729-ix6fdih7.png"
   },
   {
     name: "Pidilite Industries",
@@ -172,32 +148,19 @@ const PARTNERS: Partner[] = [
     name: "Relflex",
     category: "SBR, PBR, NBR",
     website: "https://relflex.in/",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846814875-9trxwgds.png"
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847017728-ugjqfzj8.png"
   },
   {
     name: "Madhu Silica",
     category: "PRECIPITATED SILICA",
     website: "https://www.madhusilica.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <svg viewBox="0 0 50 34" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10 12 Q 25 2, 40 12" stroke="#008fd5" strokeWidth="2.5" fill="none" />
-          <polygon points="25,6 45,30 5,30" stroke="#008fd5" strokeWidth="3.5" fill="none" />
-          <circle cx="25" cy="20" r="4.5" fill="#008fd5" />
-        </svg>
-        <span className="font-sans font-bold text-[0.8rem] tracking-wider text-[#111827]">MADHU SILICA</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847017727-u9xcs6aw.png"
   },
   {
     name: "Wacker",
     category: "SILICON EMULSION",
     website: "https://www.wacker.com/",
-    logo: (
-      <div className="border-2 border-[#18181b] bg-white px-3.5 py-1 text-center rounded-sm">
-        <span className="font-serif font-extrabold text-[1.1rem] tracking-widest text-[#18181b]">WACKER</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847017726-zulyg4i1.png"
   },
   {
     name: "Godrej Industries",
@@ -290,8 +253,8 @@ export default function PartnerLogos({
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
-                  className="max-h-full max-w-full object-contain scale-[1.08]"
-                  style={{ clipPath: "inset(5px)" }}
+                  className="max-h-full max-w-full object-contain scale-[1.12]"
+                  style={{ clipPath: "inset(7px)" }}
                   loading="lazy"
                 />
               </div>
