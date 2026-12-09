@@ -119,66 +119,7 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingTierCards" data-webild-section-id="PricingTierCards-1" data-section="pricing" data-gallery>
         <PricingTierCards
-          title="Authorized dealer for 23+ national & international brands"
-          items={[
-            {
-              label: "Polymers & Rubbers",
-              title: "Rubbers, Resins & Elastomers",
-              description: "Natural Rubber, SBR, PBR, NBR, EVA, POE, SBS, LDPE, HDPE, LLDPE, TPU, HIPS, GPPS, ABS for outer and midsoles.",
-              price: "350+ Items",
-              period: "natural & synthetic compounds",
-              features: [
-                "LG Chem (EVA, POE, SBS) & Lotte (EVA)",
-                "Reliance Industries (LDPE, HDPE, LLDPE)",
-                "Apcotex Synthetic Rubber & Relflex Stylamer SBR",
-                "KLJ Group (TPR, EVA & Plasticizers)"
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/two-women-medical-suits-working-conveyor_645730-101.jpg",
-              imageAlt: "Synthetic rubbers and polymer manufacturing",
-              cta: {
-                text: "Request Quote",
-                href: "#contact"
-              }
-            },
-            {
-              label: "PU Systems & Care",
-              title: "PU Systems & Mold Care",
-              description: "Polyurethane systems, specialty oils, processing aids, special waxes, silicone emulsions, mold release agents & cleaners.",
-              price: "Agra Hub",
-              period: "uninterrupted supply",
-              features: [
-                "Rymbal Polyurethane Systems",
-                "Apar Specialty Oils & Witmans RPO",
-                "Wacker Silicon Emulsion & Mold Cleaners",
-                "Ajanta Group Blowing Agents"
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/scientist-researcher-doctor-with-ppe-equipment-holding-test-tubes-analyzing-blood-sample-working-vaccine-development-microbiology-experiment-hospital-laboratory-medicine-concept_482257-28677.jpg",
-              imageAlt: "Polyurethane systems and specialized mold care",
-              cta: {
-                text: "Request Quote",
-                href: "#contact"
-              }
-            },
-            {
-              label: "Fillers & Additives",
-              title: "Fillers, Pigments & Curatives",
-              description: "Calcium Carbonate, anti-moisture powder, carbon black, silica, pigments, sulfur curatives, stearates & stabilizers.",
-              price: "Since 1998",
-              period: "27+ years expertise",
-              features: [
-                "Pass Microns & Microlite Calcium Carbonate",
-                "Himadri & PCBL Carbon, Madhu Silica",
-                "Sudarshan & Pidilite Pigments",
-                "Finerchem & NOCIL Accelerators, Godrej Stearic Acid"
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/male-workers-working-cold-drink-factory_107420-96512.jpg",
-              imageAlt: "Chemical fillers and compounding additives",
-              cta: {
-                text: "Request Quote",
-                href: "#contact"
-              }
-            }
-          ]}
+          title="Product Catalogue"
         />
       </div>
 
