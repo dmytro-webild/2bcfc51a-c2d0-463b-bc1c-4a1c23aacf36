@@ -57,7 +57,7 @@ export default function HomePage() {
               name: "Customer Gratification"
             },
             {
-              name: "23+ Major Brands"
+              name: "26+ Major Brands"
             }
           ]}
         />
@@ -127,7 +127,7 @@ export default function HomePage() {
         <PartnerLogos
           label="Authorized Global Supply Network"
           title="Our Reliable Partners"
-          description="Direct distribution and partnership network with 23 leading national and international footwear polymer and chemical manufacturers."
+          description="Direct distribution and partnership network with 26 leading national and international footwear polymer and chemical manufacturers."
         />
       </div>
 

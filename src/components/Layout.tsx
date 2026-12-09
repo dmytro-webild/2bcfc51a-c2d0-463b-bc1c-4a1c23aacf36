@@ -71,7 +71,7 @@ export default function Layout() {
               title: "Products & Support",
               links: [
                 {
-                  text: "23+ Authorized Brands",
+                  text: "26+ Authorized Brands",
                   href: "#pricing"
                 },
                 {

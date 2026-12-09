@@ -165,6 +165,24 @@ const PARTNERS: Partner[] = [
     category: "STABILIZERS",
     website: "https://www.nimbasia.com/",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847328745-dth05glj.png"
+  },
+  {
+    name: "Covestro",
+    category: "TPU",
+    website: "https://www.covestro.com/",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847871923-wctli7rm.png"
+  },
+  {
+    name: "BASF",
+    category: "TPU",
+    website: "https://www.basf.com/",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847871925-bfzzlq30.png"
+  },
+  {
+    name: "COIM",
+    category: "TPU",
+    website: "https://www.coimgroup.com/",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847871925-agj06gc5.png"
   }
 ];
 
@@ -216,18 +234,18 @@ export default function PartnerLogos({
           )}
         </div>
 
-        {/* 23 Reliable Companies Brand Logos Grid Matching PDF Sheet */}
+        {/* Reliable Companies Brand Logos Grid */}
         <div
           ref={containerRef}
           className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-[var(--gap)]"
         >
           {PARTNERS.map((partner, index) => {
             const cardContent = partner.imageSrc ? (
-              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-2">
+              <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-[calc(var(--radius-card)*0.75)] bg-white p-3">
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
-                  className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  className="max-h-full max-w-full object-contain p-1 transition-transform duration-300 group-hover:scale-[1.03]"
                   loading="lazy"
                 />
               </div>
@@ -236,7 +254,7 @@ export default function PartnerLogos({
                 <div className="flex flex-1 items-center justify-center w-full min-h-[5rem]">
                   {partner.logo}
                 </div>
-                <div className="w-full text-center border-t border-slate-100 pt-1.5 mt-auto">
+                <div className="w-full text-center pt-1.5 mt-auto">
                   <span className="block font-mono text-[0.6rem] sm:text-[0.65rem] font-semibold tracking-wider uppercase text-slate-500 group-hover:text-sky-700 transition-colors line-clamp-1 truncate">
                     {partner.category}
                   </span>
@@ -254,7 +272,7 @@ export default function PartnerLogos({
                   ease,
                   delay: reduce ? 0 : (index % 12) * 0.03
                 }}
-                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white border border-slate-100 rounded-[calc(var(--radius-card)*0.75)] shadow-sm overflow-hidden transition-all duration-300 hover:bg-white hover:border-sky-400 hover:shadow-md hover:scale-[1.02]"
+                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white rounded-[calc(var(--radius-card)*0.75)] shadow-sm overflow-hidden transition-all duration-300 hover:bg-white hover:shadow-md hover:scale-[1.02]"
               >
                 {partner.website && partner.website !== "Not verified" ? (
                   <a
