@@ -27,7 +27,7 @@ export default function HomePage() {
           title="Footwear Chemical & Polymer Raw Materials"
           description="AS Polychem India LLP is Agra's leading supplier of high-quality polymers, rubbers, PU systems, and specialty chemical compounds powering durable, comfortable, and high-performance shoe soles."
           primaryButton={{
-            text: "Explore 350+ Raw Materials",
+            text: "Export Raw Materials",
             href: "#pricing"
           }}
           secondaryButton={{
@@ -42,7 +42,7 @@ export default function HomePage() {
         <AboutCentredStatementLogos
           label="Who We Are & Why Us"
           title="AS POLYCHEM — Architects of What's Possible"
-          description="Founded in 1998 in Agra — one of India's key footwear manufacturing hubs — AS Polychem has grown into a trusted supplier of polymers, rubber materials, additives, and specialty compounds. Built on Customer Gratification and system-powered teamwork, our strength lies in deep industry understanding, long-standing supplier relationships, consistent product quality, and transparent business practices."
+          description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a trusted name among shoe sole manufacturers across India. Based in Agra, Uttar Pradesh, we specialize in supplying high-quality chemicals, polymers, and raw materials for the footwear industry.\n\nWith over 350 chemicals available under one roof, we serve as a one-stop solution for manufacturers seeking consistency, innovation, and performance in their raw materials. Our success is built on honesty, strong customer relations, and timely delivery.`}
           items={[
             {
               name: "Est. 1998 in Agra"

@@ -41,7 +41,7 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "" }}
             transition={{ duration: 0.9, ease: EXPO_OUT, delay: 0.2 }}
-            className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-[length:var(--text-body)] leading-[1.45] tracking-[0.02em] text-muted-foreground text-pretty"
+            className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[46rem] whitespace-pre-line text-[length:var(--text-body)] leading-[1.55] tracking-[0.02em] text-muted-foreground text-pretty"
           >
             {description}
           </motion.p>
