@@ -12,84 +12,87 @@ type Partner = {
   logo: React.ReactNode;
 };
 
-// All 31 Authorized Partner & Brand Logos (Color-Accurate to Document, No Product Descriptions)
+// All 23 Authorized Partner Brand Logos + AS Polychem Logo exactly as shown in the provided PDF document
 const PARTNERS: Partner[] = [
   {
     name: "KLJ GROUP",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <svg viewBox="0 0 100 55" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="50,5 88,25 88,52 50,70 12,52 12,25" stroke="#0072bc" strokeWidth="6" fill="none" />
-          <text x="50" y="42" textAnchor="middle" fill="#0072bc" fontSize="24" fontWeight="900" fontFamily="sans-serif">KLJ</text>
+      <div className="flex flex-col items-center justify-center gap-1.5 text-center">
+        <svg viewBox="0 0 100 60" className="h-10 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,4 92,25 92,52 50,73 8,52 8,25" stroke="#0072bc" strokeWidth="6" fill="none" />
+          <text x="50" y="44" textAnchor="middle" fill="#0072bc" fontSize="26" fontWeight="900" fontFamily="sans-serif">KLJ</text>
         </svg>
-        <span className="font-extrabold text-[0.75rem] tracking-wider text-[#0072bc]">KLJ GROUP</span>
+        <span className="font-extrabold text-[0.8rem] tracking-wider text-[#0072bc]">KLJ GROUP</span>
       </div>
     )
   },
   {
     name: "RYMBAL",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <svg viewBox="0 0 140 45" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M15 35 L45 10 L60 22 L30 45 Z" fill="#e30613" />
-          <path d="M40 10 L105 35 L90 40 L30 18 Z" fill="#333333" />
-          <circle cx="112" cy="12" r="3" stroke="#333333" strokeWidth="1" fill="none" />
-          <text x="111" y="14" textAnchor="middle" fill="#333333" fontSize="4" fontWeight="bold">R</text>
+      <div className="flex flex-col items-center justify-center gap-1.5 text-center">
+        <svg viewBox="0 0 120 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 32 L40 8 L55 18 L30 42 Z" fill="#e30613" />
+          <path d="M35 8 L95 32 L82 38 L25 15 Z" fill="#2d3748" />
+          <circle cx="102" cy="10" r="3" stroke="#2d3748" strokeWidth="0.8" fill="none" />
+          <text x="102" y="12" textAnchor="middle" fill="#2d3748" fontSize="4" fontWeight="bold">R</text>
         </svg>
-        <span className="font-bold text-[0.85rem] tracking-[0.2em] text-[#111827]">RYMBAL</span>
+        <span className="font-extrabold text-[0.85rem] tracking-[0.22em] text-[#2d3748]">RYMBAL</span>
       </div>
     )
   },
   {
     name: "PASS MICRONS",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <svg viewBox="0 0 100 45" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="50,5 82,42 18,42" stroke="#009bda" strokeWidth="4" fill="none" />
-          <line x1="28" y1="28" x2="72" y2="28" stroke="#009bda" strokeWidth="3" />
-          <text x="50" y="24" textAnchor="middle" fill="#009bda" fontSize="8" fontWeight="bold" letterSpacing="1">MICRONS</text>
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 100 50" className="h-10 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,4 88,46 12,46" stroke="#009bda" strokeWidth="4" fill="none" />
+          <line x1="22" y1="30" x2="78" y2="30" stroke="#009bda" strokeWidth="3" />
+          <text x="50" y="26" textAnchor="middle" fill="#009bda" fontSize="8" fontWeight="bold" letterSpacing="1">MICRONS</text>
         </svg>
-        <span className="font-extrabold text-[0.75rem] tracking-wider text-[#009bda]">PASS MICRONS</span>
+        <div className="flex items-center justify-center gap-1 font-extrabold text-[0.78rem] tracking-wider text-[#009bda]">
+          <span>PASS</span>
+          <span>MICRONS</span>
+        </div>
       </div>
     )
   },
   {
     name: "APAR",
     logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 44 44" className="h-8 w-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <div className="flex items-center justify-center gap-2.5">
+        <svg viewBox="0 0 44 44" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect x="5" y="5" width="13" height="13" fill="#f37021" transform="rotate(45 11.5 11.5)" />
           <rect x="23" y="5" width="13" height="13" fill="#f37021" transform="rotate(45 29.5 11.5)" />
           <rect x="5" y="23" width="13" height="13" fill="#f37021" transform="rotate(45 11.5 29.5)" />
           <rect x="23" y="23" width="13" height="13" fill="#f37021" transform="rotate(45 29.5 29.5)" />
         </svg>
-        <span className="font-sans font-bold text-[1.25rem] tracking-widest text-[#111827]">APAR</span>
+        <span className="font-sans font-bold text-[1.4rem] tracking-widest text-[#111827]">APAR</span>
       </div>
     )
   },
   {
     name: "AJANTA GROUP",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5">
-        <svg viewBox="0 0 60 38" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M30 5 C 15 5, 10 20, 20 32 C 30 42, 45 35, 45 20 C 45 10, 35 5, 30 5 Z" fill="#00a896" />
-          <circle cx="38" cy="14" r="4" fill="#0284c7" />
+      <div className="flex flex-col items-center justify-center gap-0.5 text-center">
+        <svg viewBox="0 0 50 36" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 4 C 12 4, 8 18, 18 30 C 28 40, 42 32, 42 18 C 42 8, 32 4, 25 4 Z" fill="#00a896" />
+          <circle cx="34" cy="12" r="4.5" fill="#0284c7" />
         </svg>
-        <span className="font-extrabold text-[0.75rem] tracking-wider text-[#0072bc]">AJANTA</span>
-        <span className="font-semibold text-[0.5rem] tracking-widest text-[#0072bc]">GROUP</span>
+        <span className="font-extrabold text-[0.85rem] tracking-wider text-[#0072bc] leading-none">AJANTA</span>
+        <span className="font-semibold text-[0.42rem] tracking-widest text-[#0072bc] uppercase leading-tight">ADVANCING PERFORMANCE GROUP</span>
       </div>
     )
   },
   {
     name: "MICROLITE",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <svg viewBox="0 0 80 38" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <ellipse cx="40" cy="19" rx="36" ry="16" stroke="#c59b27" strokeWidth="3" fill="none" />
-          <polygon points="40,7 54,19 40,31 26,19" fill="#c59b27" />
-          <circle cx="40" cy="19" r="3" fill="#ffffff" />
+      <div className="flex flex-col items-center justify-center gap-1.5 text-center">
+        <svg viewBox="0 0 80 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="40" cy="20" rx="36" ry="16" stroke="#c59b27" strokeWidth="3" fill="none" />
+          <polygon points="40,8 54,20 40,32 26,20" fill="#c59b27" />
+          <circle cx="40" cy="20" r="3.5" fill="#ffffff" />
         </svg>
-        <span className="font-bold text-[0.8rem] tracking-widest text-[#c59b27]">MICROLITE</span>
+        <span className="font-bold text-[0.85rem] tracking-widest text-[#c59b27]">MICROLITE</span>
       </div>
     )
   },
@@ -97,114 +100,116 @@ const PARTNERS: Partner[] = [
     name: "Chopra's",
     logo: (
       <div className="flex items-center justify-center">
-        <div className="rounded-full border-2 border-[#d9232a] px-4 py-1 text-center bg-[#d9232a]/5">
-          <span className="font-serif italic font-extrabold text-[1.1rem] text-[#d9232a]">Chopra's<sup>®</sup></span>
+        <div className="rounded-full border-2 border-[#d9232a] px-4 py-1.5 text-center bg-[#d9232a]/5">
+          <span className="font-serif italic font-black text-[1.2rem] text-[#d9232a] tracking-wide">Chopra's<sup>®</sup></span>
         </div>
       </div>
     )
   },
   {
-    name: "WITMANS INDUSTRIES",
+    name: "WITMANS INDUSTRIES PVT. LTD.",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <svg viewBox="0 0 50 35" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M25 4 C15 14, 10 24, 25 35 C40 24, 35 14, 25 4 Z" fill="#005ba3" />
-          <path d="M25 14 C20 19, 18 24, 25 30 C32 24, 30 19, 25 14 Z" fill="#60a5fa" />
+      <div className="flex flex-col items-center justify-center gap-1.5 text-center">
+        <svg viewBox="0 0 50 36" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25 3 C14 14, 8 24, 25 36 C42 24, 36 14, 25 3 Z" fill="#005ba3" />
+          <path d="M25 12 C20 18, 17 23, 25 31 C33 23, 30 18, 25 12 Z" fill="#60a5fa" />
         </svg>
-        <span className="font-bold text-[0.55rem] tracking-wider text-[#005ba3] uppercase">WITMANS INDUSTRIES PVT. LTD.</span>
+        <span className="font-bold text-[0.52rem] tracking-wider text-[#005ba3] uppercase">WITMANS INDUSTRIES PVT. LTD.</span>
       </div>
     )
   },
   {
     name: "LG Chem",
     logo: (
-      <div className="flex items-center justify-center gap-2">
-        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#c61654] text-white font-bold shrink-0">
-          <svg viewBox="0 0 30 30" className="h-5 w-5" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="9" cy="9" r="2" fill="currentColor" />
-            <path d="M9 14 V21 H20" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <div className="flex items-center justify-center gap-2.5">
+        <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#c61654] text-white shrink-0">
+          <svg viewBox="0 0 30 30" className="h-6 w-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="10" cy="10" r="2.2" fill="currentColor" />
+            <path d="M10 15 V22 H21" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <span className="font-bold text-[1.15rem] text-[#374151]">LG Chem</span>
+        <span className="font-bold text-[1.25rem] text-[#374151]">LG Chem</span>
       </div>
     )
   },
   {
     name: "LOTTE",
     logo: (
-      <div className="flex items-center justify-center gap-2">
-        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e30613] text-white shrink-0">
-          <span className="font-serif italic font-bold text-[1.15rem] leading-none">l</span>
+      <div className="flex items-center justify-center gap-2.5">
+        <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e30613] text-white shrink-0">
+          <span className="font-serif italic font-bold text-[1.25rem] leading-none">l</span>
         </div>
-        <span className="font-extrabold tracking-widest text-[1.15rem] text-[#e30613]">LOTTE</span>
+        <span className="font-extrabold tracking-widest text-[1.25rem] text-[#e30613]">LOTTE</span>
       </div>
     )
   },
   {
     name: "apcotex",
     logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 40 40" className="h-8 w-8" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="20,4 38,36 2,36" fill="#009bda" />
-          <path d="M12 25 Q 20 14, 36 20" stroke="#00a896" strokeWidth="4" fill="none" />
+      <div className="flex items-center justify-center gap-2.5">
+        <svg viewBox="0 0 44 44" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="22,4 40,38 4,38" fill="#009bda" />
+          <path d="M10 26 Q 22 14, 38 22" stroke="#00a896" strokeWidth="4.5" strokeLinecap="round" fill="none" />
         </svg>
-        <span className="font-serif font-extrabold text-[1.2rem] lowercase tracking-tight text-[#d9232a]">apcotex</span>
+        <span className="font-serif font-black text-[1.35rem] lowercase tracking-tight text-[#d9232a]">apcotex</span>
       </div>
     )
   },
   {
     name: "Himadri",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5">
-        <svg viewBox="0 0 60 35" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M30 18 L10 5 C 5 15, 15 25, 30 18 Z" fill="#c61654" />
-          <path d="M30 18 L50 5 C 55 15, 45 25, 30 18 Z" fill="#f37021" />
-          <path d="M30 18 L10 32 C 5 22, 15 12, 30 18 Z" fill="#92278f" />
-          <path d="M30 18 L50 32 C 55 22, 45 12, 30 18 Z" fill="#eab308" />
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 60 38" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M30 19 L10 6 C 4 16, 14 26, 30 19 Z" fill="#e30613" />
+          <path d="M30 19 L50 6 C 56 16, 46 26, 30 19 Z" fill="#f37021" />
+          <path d="M30 19 L10 32 C 4 22, 14 12, 30 19 Z" fill="#92278f" />
+          <path d="M30 19 L50 32 C 56 22, 46 12, 30 19 Z" fill="#eab308" />
         </svg>
-        <span className="font-sans font-bold text-[0.95rem] text-[#0072bc]">Himadri</span>
+        <span className="font-sans font-bold text-[1rem] text-[#0072bc]">Himadri</span>
       </div>
     )
   },
   {
     name: "PCBL",
     logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 45 38" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="10,34 5,18 15,8 25,8 35,18 30,34" stroke="#92278f" strokeWidth="3" fill="none" />
-          <circle cx="38" cy="10" r="3" stroke="#84cc16" strokeWidth="2" fill="none" />
+      <div className="flex items-center justify-center gap-2.5">
+        <svg viewBox="0 0 45 40" className="h-9 w-auto shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 36 L6 20 L16 8 L26 8 L36 18 L32 36" stroke="#92278f" strokeWidth="3" strokeLinejoin="round" fill="none" />
+          <path d="M6 20 C2 24, 6 28, 10 26" stroke="#92278f" strokeWidth="2.5" fill="none" />
+          <circle cx="38" cy="10" r="3.5" stroke="#84cc16" strokeWidth="2" fill="#84cc16" />
         </svg>
-        <span className="font-black text-[1.25rem] tracking-wider text-[#92278f]">PCBL</span>
+        <span className="font-black text-[1.35rem] tracking-wider text-[#92278f]">PCBL</span>
       </div>
     )
   },
   {
     name: "SUDARSHAN",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5">
-        <svg viewBox="0 0 60 28" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M15 22 C 5 22, 5 8, 20 8 C 35 8, 45 22, 50 12" stroke="url(#sudarshanGrad)" strokeWidth="5" strokeLinecap="round" fill="none" />
-          <circle cx="20" cy="4" r="3" fill="#00a896" />
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 60 30" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 24 C 5 24, 5 8, 20 8 C 35 8, 45 24, 50 12" stroke="url(#sudarshanGradNew)" strokeWidth="5" strokeLinecap="round" fill="none" />
+          <circle cx="20" cy="5" r="3.5" fill="#00a896" />
+          <circle cx="50" cy="12" r="3.5" fill="#f37021" />
           <defs>
-            <linearGradient id="sudarshanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <linearGradient id="sudarshanGradNew" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stopColor="#00a896" />
               <stop offset="100%" stopColor="#e30613" />
             </linearGradient>
           </defs>
         </svg>
-        <span className="font-extrabold text-[0.8rem] tracking-widest text-[#e30613]">SUDARSHAN</span>
+        <span className="font-extrabold text-[0.85rem] tracking-widest text-[#e30613]">SUDARSHAN</span>
       </div>
     )
   },
   {
     name: "Pidilite",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5">
-        <svg viewBox="0 0 80 28" className="h-6 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M10 22 Q 40 8, 70 22" stroke="#005ba3" strokeWidth="3" fill="none" />
-          <circle cx="40" cy="10" r="5" fill="#fdb913" />
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 80 30" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 24 Q 40 6, 72 24" stroke="#005ba3" strokeWidth="3.5" fill="none" strokeLinecap="round" />
+          <circle cx="40" cy="11" r="5.5" fill="#fdb913" />
         </svg>
-        <span className="font-sans font-bold text-[1.1rem] text-[#005ba3]">Pidilite</span>
+        <span className="font-sans font-bold text-[1.2rem] text-[#005ba3]">Pidilite</span>
       </div>
     )
   },
@@ -212,34 +217,34 @@ const PARTNERS: Partner[] = [
     name: "Reliance Industries Limited",
     logo: (
       <div className="flex flex-col items-center justify-center text-center">
-        <svg viewBox="0 0 40 26" className="h-6 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M20 4 C 10 4, 5 14, 20 26 C 35 14, 30 4, 20 4 Z" stroke="#b89737" strokeWidth="3" fill="none" />
+        <svg viewBox="0 0 40 28" className="h-7 w-auto mb-0.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 3 C 10 3, 5 13, 20 26 C 35 13, 30 3, 20 3 Z" stroke="#b89737" strokeWidth="2.5" fill="none" />
           <circle cx="20" cy="13" r="3.5" fill="#b89737" />
         </svg>
-        <span className="font-serif font-bold text-[0.95rem] leading-none text-[#111827]">Reliance</span>
-        <span className="font-sans text-[0.5rem] tracking-wider text-[#4b5563]">Industries Limited</span>
+        <span className="font-serif font-bold text-[1rem] leading-none text-[#111827]">Reliance</span>
+        <span className="font-sans text-[0.52rem] tracking-wider text-[#4b5563]">Industries Limited</span>
       </div>
     )
   },
   {
     name: "FINERCHEM",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-0.5">
+      <div className="flex flex-col items-center justify-center gap-0.5 text-center">
         <div className="border-l-4 border-t-4 border-[#e44825] pl-2 pt-0.5">
-          <span className="font-extrabold text-[0.95rem] tracking-wider text-[#e44825]">FINERCHEM</span>
+          <span className="font-extrabold text-[1rem] tracking-wider text-[#e44825]">FINERCHEM</span>
         </div>
-        <span className="font-mono text-[0.4rem] tracking-widest text-[#e44825]">BREATHING CHEMISTRY</span>
+        <span className="font-mono text-[0.42rem] tracking-widest text-[#e44825] uppercase">BREATHING CHEMISTRY</span>
       </div>
     )
   },
   {
     name: "NOCIL LIMITED",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <div className="flex items-center justify-center rounded border border-[#0072bc] px-2.5 py-0.5 bg-[#0072bc]/10">
-          <span className="font-mono font-bold text-[0.65rem] text-[#0072bc]">NOCIL</span>
+      <div className="flex flex-col items-center justify-center gap-1.5 text-center">
+        <div className="flex items-center justify-center rounded border-2 border-[#0072bc] px-3 py-0.5 bg-[#0072bc]/10">
+          <span className="font-mono font-bold text-[0.75rem] text-[#0072bc]">NOCIL</span>
         </div>
-        <span className="font-serif font-bold text-[0.75rem] tracking-wider text-[#111827]">NOCIL LIMITED</span>
+        <span className="font-serif font-bold text-[0.8rem] tracking-wider text-[#111827]">NOCIL LIMITED</span>
       </div>
     )
   },
@@ -247,12 +252,12 @@ const PARTNERS: Partner[] = [
     name: "Relflex STYLAMER SBR",
     logo: (
       <div className="flex items-center justify-center gap-2">
-        <div className="flex h-7 w-7 items-center justify-center rounded-full bg-[#b89737] text-white shrink-0">
-          <span className="font-serif font-bold text-[0.9rem]">R</span>
+        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#b89737] text-white shrink-0">
+          <span className="font-serif font-bold text-[1rem]">R</span>
         </div>
         <div className="flex flex-col">
-          <span className="font-sans font-bold text-[1rem] leading-none text-[#111827]">Relflex</span>
-          <span className="font-mono text-[0.45rem] tracking-wider text-[#6b7280]">STYLAMER SBR</span>
+          <span className="font-sans font-bold text-[1.05rem] leading-none text-[#111827]">Relflex</span>
+          <span className="font-mono text-[0.48rem] tracking-wider text-[#6b7280]">STYLAMER SBR</span>
         </div>
       </div>
     )
@@ -260,20 +265,20 @@ const PARTNERS: Partner[] = [
   {
     name: "MADHU SILICA",
     logo: (
-      <div className="flex flex-col items-center justify-center gap-1">
-        <svg viewBox="0 0 50 32" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="25,3 47,30 3,30" stroke="#008fd5" strokeWidth="4" fill="none" />
-          <circle cx="25" cy="20" r="5" fill="#008fd5" />
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 50 34" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="25,3 47,31 3,31" stroke="#008fd5" strokeWidth="4" fill="none" />
+          <circle cx="25" cy="21" r="5" fill="#008fd5" />
         </svg>
-        <span className="font-bold text-[0.75rem] tracking-wider text-[#111827]">MADHU SILICA</span>
+        <span className="font-bold text-[0.8rem] tracking-wider text-[#111827]">MADHU SILICA</span>
       </div>
     )
   },
   {
     name: "WACKER",
     logo: (
-      <div className="border-2 border-[#18181b] bg-white px-3 py-1 text-center rounded-sm">
-        <span className="font-serif font-extrabold text-[1rem] tracking-widest text-[#18181b]">WACKER</span>
+      <div className="border-2 border-[#18181b] bg-white px-3.5 py-1 text-center rounded-sm">
+        <span className="font-serif font-extrabold text-[1.1rem] tracking-widest text-[#18181b]">WACKER</span>
       </div>
     )
   },
@@ -281,7 +286,7 @@ const PARTNERS: Partner[] = [
     name: "Godrej",
     logo: (
       <div className="flex items-center justify-center">
-        <span className="font-serif italic font-extrabold text-[1.4rem] text-[#a4238e]">Godrej</span>
+        <span className="font-serif italic font-black text-[1.5rem] text-[#a4238e] tracking-tight">Godrej</span>
       </div>
     )
   },
@@ -289,7 +294,7 @@ const PARTNERS: Partner[] = [
     name: "NIMBASIA STABILIZERS",
     logo: (
       <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 40 32" className="h-7 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 40 32" className="h-8 w-auto shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
           <circle cx="12" cy="18" r="6" fill="#0072bc" />
           <circle cx="28" cy="10" r="4.5" fill="#60a5fa" />
           <circle cx="28" cy="24" r="3.5" fill="#0072bc" />
@@ -297,94 +302,21 @@ const PARTNERS: Partner[] = [
           <line x1="12" y1="18" x2="28" y2="24" stroke="#0072bc" strokeWidth="2" />
         </svg>
         <div className="flex flex-col">
-          <span className="font-bold text-[0.75rem] leading-none text-[#0072bc]">NIMBASIA</span>
-          <span className="font-mono text-[0.45rem] tracking-widest text-[#6b7280]">STABILIZERS</span>
+          <span className="font-bold text-[0.8rem] leading-none text-[#0072bc]">NIMBASIA</span>
+          <span className="font-mono text-[0.48rem] tracking-widest text-[#6b7280]">STABILIZERS</span>
         </div>
       </div>
     )
   },
   {
-    name: "Supreme",
+    name: "A S POLYCHEM",
     logo: (
-      <div className="flex items-center justify-center gap-2">
-        <div className="flex h-7 w-7 items-center justify-center rounded bg-[#0284c7] text-white shrink-0">
-          <span className="font-bold text-[0.9rem]">S</span>
-        </div>
-        <span className="font-extrabold text-[1.05rem] tracking-wide text-[#0072bc]">Supreme</span>
-      </div>
-    )
-  },
-  {
-    name: "LCY Chemical Corp",
-    logo: (
-      <div className="flex items-center justify-center gap-2">
-        <svg viewBox="0 0 35 35" className="h-7 w-7" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="4" y="4" width="27" height="27" rx="4" fill="#00a896" />
-          <path d="M11 11 L23 11 L23 23" stroke="white" strokeWidth="3" fill="none" />
+      <div className="flex flex-col items-center justify-center gap-1 text-center">
+        <svg viewBox="0 0 60 40" className="h-9 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 35 L30 5 L40 35 Z" fill="none" stroke="#0072bc" strokeWidth="4" />
+          <path d="M15 25 C25 15, 35 30, 45 20" fill="none" stroke="#111827" strokeWidth="4" />
         </svg>
-        <span className="font-bold text-[0.85rem] tracking-tight text-[#00a896]">LCY CHEMICAL</span>
-      </div>
-    )
-  },
-  {
-    name: "TSRC",
-    logo: (
-      <div className="flex items-center justify-center gap-2">
-        <div className="flex h-7 w-7 items-center justify-center rounded-sm bg-[#e30613] text-white shrink-0">
-          <span className="font-mono font-black text-[0.9rem]">T</span>
-        </div>
-        <span className="font-black text-[1.1rem] tracking-widest text-[#e30613]">TSRC</span>
-      </div>
-    )
-  },
-  {
-    name: "BASF",
-    logo: (
-      <div className="bg-[#004a96] px-3.5 py-1 rounded-sm text-center">
-        <span className="font-sans font-black text-[1.05rem] tracking-wider text-white">BASF</span>
-      </div>
-    )
-  },
-  {
-    name: "Kumho Petrochemical",
-    logo: (
-      <div className="flex items-center justify-center gap-1.5">
-        <svg viewBox="0 0 30 30" className="h-6 w-6" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="15,2 28,15 15,28 2,15" fill="#e30613" />
-        </svg>
-        <span className="font-bold text-[0.75rem] tracking-tight text-[#e30613]">KUMHO PETROCHEMICAL</span>
-      </div>
-    )
-  },
-  {
-    name: "Mitsui Chemicals",
-    logo: (
-      <div className="flex items-center justify-center gap-1.5">
-        <svg viewBox="0 0 35 30" className="h-6 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M4 24 L14 6 L24 24 L32 10" stroke="#005ba3" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        </svg>
-        <span className="font-sans font-bold text-[0.85rem] text-[#005ba3]">Mitsui Chemicals</span>
-      </div>
-    )
-  },
-  {
-    name: "LANXESS",
-    logo: (
-      <div className="flex items-center justify-center gap-1.5">
-        <div className="h-6 w-1.5 bg-[#e30613]" />
-        <span className="font-extrabold text-[1.05rem] tracking-wider text-[#e30613]">LANXESS</span>
-      </div>
-    )
-  },
-  {
-    name: "SIBUR",
-    logo: (
-      <div className="flex items-center justify-center gap-1.5">
-        <svg viewBox="0 0 30 30" className="h-6 w-6" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M15 3 C 25 3, 27 15, 15 27 C 3 15, 5 3, 15 3 Z" fill="#00a896" />
-          <path d="M15 8 L15 22" stroke="white" strokeWidth="2" />
-        </svg>
-        <span className="font-black text-[1rem] tracking-widest text-[#00a896]">SIBUR</span>
+        <span className="font-extrabold text-[0.75rem] tracking-wider text-[#111827]">A S POLYCHEM</span>
       </div>
     )
   }
@@ -401,7 +333,7 @@ type PartnerLogosProps = {
 export default function PartnerLogos({
   label = "Global Supply Chain Network",
   title = "Our Authorized Partners & Brand Portfolio",
-  description = "AS Polychem India LLP collaborates directly with leading national and international chemical, polymer, and synthetic rubber manufacturers to ensure reliable, high-grade material distribution.",
+  description = "AS Polychem (India) LLP collaborates directly with leading national and international chemical, polymer, and synthetic rubber manufacturers.",
   ariaLabel,
   className
 }: PartnerLogosProps) {
@@ -438,7 +370,7 @@ export default function PartnerLogos({
           )}
         </div>
 
-        {/* 31 Brand Logos Grid with High Contrast White Cards for Accurate Colors */}
+        {/* 24 Brand Logos Grid (Matching PDF Document Layout) */}
         <div
           ref={containerRef}
           className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-[var(--gap)]"
@@ -461,6 +393,21 @@ export default function PartnerLogos({
             </motion.div>
           ))}
         </div>
+
+        {/* PDF Bottom Banner: Also Deals In */}
+        <motion.div
+          initial={reduce ? false : { opacity: 0, y: 12 }}
+          animate={reduce || inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
+          transition={{ duration: slow, ease, delay: 0.3 }}
+          className="mt-[var(--gap)] p-4 text-center rounded-[calc(var(--radius-card)*0.75)] bg-slate-900 text-white border border-slate-700 shadow-md"
+        >
+          <span className="font-extrabold text-[0.85rem] sm:text-[0.95rem] md:text-[1rem] tracking-wide text-sky-400">
+            Also Deals In :-{" "}
+          </span>
+          <span className="font-semibold text-[0.85rem] sm:text-[0.95rem] md:text-[1rem] tracking-wider text-slate-100 uppercase">
+            CORK GRANULES/ POWDER, TPU, HIPS, GPPS, RESIN, ABS, NATURAL RUBBER, TITANIUM DIOXIDE, ZINC OXIDES ETC.
+          </span>
+        </motion.div>
       </div>
     </section>
   );
