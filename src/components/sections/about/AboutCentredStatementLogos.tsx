@@ -53,11 +53,11 @@ const AboutCentredStatementLogos = ({ label, title, description, items = [], ari
           className="relative mx-auto mt-[clamp(3rem,7vw,6rem)] w-[var(--container)] lg:w-[min(100%-2*var(--gutter),calc(var(--cols)*14rem))]"
           style={{ "--cols": logos.length } as CSSProperties}
         >
-          <ul ref={gridRef} className={cn("grid gap-4 border-0 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]", logos.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
+          <ul ref={gridRef} className={cn("grid gap-4 border-0 border-none outline-none ring-0 lg:grid-cols-[repeat(var(--cols),minmax(0,1fr))]", logos.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
             {logos.map((item, i) => (
-              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-0 bg-card/60 rounded-[var(--radius-card)] p-[14%] @container shadow-sm", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")}>
+              <li key={`${i}-${item.name}`} className={cn("relative flex items-center justify-center border-0 border-none outline-none ring-0 bg-card/60 rounded-[var(--radius-card)] p-[14%] @container shadow-sm", logos.length === 1 ? "aspect-[2/1] lg:aspect-square" : "aspect-square")}>
                 <motion.div
-                  className="flex h-full w-full items-center justify-center"
+                  className="flex h-full w-full items-center justify-center border-0 border-none outline-none ring-0"
                   initial={reduce ? false : { opacity: 0.3, filter: "grayscale(1)" }}
                   animate={reduce || shown ? { opacity: 1, filter: "grayscale(0)" } : { opacity: 0.3, filter: "grayscale(1)" }}
                   transition={{ duration: 2.4, ease: EXPO_OUT, delay: shown ? i * 0.1 : 0 }}
