@@ -72,7 +72,6 @@ export default function HomePage() {
             {
               label: "Rubbers & Polymers",
               title: "Natural & Synthetic Rubbers, Polymers",
-              description: "High-grade Natural Rubber, SBR, PBR, NBR, EPDM, Butyl Rubber, EVA Resins, POE, SBS, LDPE, HDPE, LLDPE, TPU, HIPS, GPPS, and ABS engineered for maximum sole durability and high tensile strength.",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
               imageAlt: "Natural and synthetic rubbers, polymers raw material processing",
               cta: {
@@ -83,7 +82,6 @@ export default function HomePage() {
             {
               label: "Fillers & Colourants",
               title: "Fillers, Activators and Colourants",
-              description: "Premium Precipitated Silica, Carbon Black, Specialty Carbon, Zinc Oxide, Anti-Moisture Powder, Calcium Carbonate, China Clay, Talc Powder, Stearic Acid, Zinc Stearate, DEG, PEG 4000, Reclaim Rubber, Magnesium Oxide, Titanium Dioxide, Paraffin Wax, M.C Wax, and Pigments.",
               imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
               imageAlt: "Pigments colorants and mineral fillers for footwear compounding",
               cta: {
@@ -94,7 +92,6 @@ export default function HomePage() {
             {
               label: "Curative Systems",
               title: "Curatives & Sulphur Systems",
-              description: "High-purity Sulphur, Insoluble Sulphur, S-80 Masterbatch, MBT, MBTS, CBS, TBBS, TMT, DPG, ZDEC, ZMBT, Mercure F, TMQ, SP, Mertard PVI, Mernox 445, and Mernox CPL vulcanization accelerators.",
               imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg",
               imageAlt: "Laboratory glassware with colorful substance still life",
               cta: {
@@ -105,7 +102,6 @@ export default function HomePage() {
             {
               label: "Plasticizers & Oils",
               title: "Plasticizers and Tackifying Agents",
-              description: "DOP, DBA, DOTP, Petroleum Resin (C5/C9), CPW, Petroleum Jelly, Wooden Rosin, DCP, and specialty processing oils for optimal elasticity, softness, and tack strength.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
               imageAlt: "Plasticizers and tackifying agents processing",
               cta: {
@@ -116,7 +112,6 @@ export default function HomePage() {
             {
               label: "Silicone & Release",
               title: "Silicone Emulsions & Mold Release",
-              description: "Silicone HS, E74, E41M, E83F, PU Mould Release Agents, Silicon E40, Silicone Fluids 350 & 1000, Silicone Gum, Liquid Anti-Tack, and specialized mold cleaners.",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
               imageAlt: "Silicone emulsions and mold release agents lab",
               cta: {
@@ -127,7 +122,6 @@ export default function HomePage() {
             {
               label: "Speciality Additives",
               title: "Speciality Chemicals & Modifiers",
-              description: "TAIC E-50%, TAIC P-70%, TAIC S-100%, S169, DPTT, EVA Softener, EVA Bouncer, EVA Abrasive, and EVA Anti-Shrinkage crosslinking agents for high-performance footwear soles.",
               imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg",
               imageAlt: "Glassware arrangement with red substance",
               cta: {
