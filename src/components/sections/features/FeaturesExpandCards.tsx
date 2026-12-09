@@ -67,7 +67,7 @@ const FeaturesExpandCards = ({ label, title, description, items, ariaLabel, clas
         };
 
   return (
-    <section aria-label={ariaLabel ?? title} className={cn("relative py-[var(--section-space)] text-foreground", className)}>
+    <section data-particle="scan" aria-label={ariaLabel ?? title} className={cn("relative py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto w-[var(--container)]">
         <div className="mx-auto flex max-w-[58rem] flex-col items-center text-center">
           {label && <p className="text-[length:var(--text-body-lg)] leading-[1.3] text-muted-foreground">{label}</p>}

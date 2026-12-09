@@ -19,6 +19,10 @@ export default function Layout() {
               href: "#platform"
             },
             {
+              name: "Product Catalog",
+              href: "#pricing"
+            },
+            {
               name: "Partner Network",
               href: "#partners"
             },

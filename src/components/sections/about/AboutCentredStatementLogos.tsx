@@ -32,7 +32,7 @@ const AboutCentredStatementLogos = ({ label, title, description, imageSrc, image
   const odd = logos.length > 1 && logos.length % 2 === 1;
 
   return (
-    <section aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
+    <section data-particle="overview" aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto flex w-[var(--container)] flex-col items-center text-center">
         {label && <p className="text-[length:var(--text-body-lg)] leading-[1.3] text-muted-foreground">{label}</p>}
         <TerminalTitleSweep

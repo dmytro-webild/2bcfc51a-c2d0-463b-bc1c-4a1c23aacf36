@@ -94,7 +94,7 @@ const ContactDarkFormCardTerminal = ({
   const hasSide = items.length > 0 || !!note || logos.length > 0;
 
   return (
-    <section ref={sectionRef} aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
+    <section ref={sectionRef} data-particle="close" aria-label={ariaLabel ?? title} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto flex w-[var(--container)] flex-col items-center">
         {label && <p className="text-center text-[length:var(--text-body-lg)] leading-[1.3] text-muted-foreground">{label}</p>}
         <TerminalTitleSweep
