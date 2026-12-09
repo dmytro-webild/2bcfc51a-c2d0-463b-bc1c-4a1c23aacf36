@@ -71,46 +71,68 @@ export default function HomePage() {
           items={[
             {
               label: "Rubbers & Polymers",
-              title: "Natural & Synthetic Rubbers & Polymers",
-              description: "High-grade Natural Rubber, SBR, PBR, NBR, EVA Resins, POE, SBS, LDPE, HDPE, LLDPE, TPU, HIPS, GPPS, Resin, and ABS engineered for maximum sole durability and high tensile strength.",
+              title: "Natural & Synthetic Rubbers, Polymers",
+              description: "High-grade Natural Rubber, SBR, PBR, NBR, EPDM, Butyl Rubber, EVA Resins, POE, SBS, LDPE, HDPE, LLDPE, TPU, HIPS, GPPS, and ABS engineered for maximum sole durability and high tensile strength.",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
-              imageAlt: "Rubbers and polymers raw material processing",
+              imageAlt: "Natural and synthetic rubbers, polymers raw material processing",
               cta: {
                 text: "View Polymers",
                 href: "#pricing"
               }
             },
             {
-              label: "PU Systems & Care",
-              title: "Polyurethane Systems & Specialty Care",
-              description: "High-resilience PU Systems engineered for shoe sole casting, alongside Speciality Chemicals, Processing Aids, Special Waxes, Silicone Emulsions, Mold Release Agents, and Mold Cleaners.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
-              imageAlt: "Polyurethane systems and specialty chemicals lab",
-              cta: {
-                text: "Inquire PU Systems",
-                href: "#contact"
-              }
-            },
-            {
-              label: "Compounding & Fillers",
-              title: "Fillers, Colorants, Activators & Curatives",
-              description: "Premium Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Titanium Dioxide, Zinc Oxides, Sulphur Curative Systems, Accelerators, Zinc Stearates, and Stearic Acid.",
+              label: "Fillers & Colourants",
+              title: "Fillers, Activators and Colourants",
+              description: "Premium Precipitated Silica, Carbon Black, Specialty Carbon, Zinc Oxide, Anti-Moisture Powder, Calcium Carbonate, China Clay, Talc Powder, Stearic Acid, Zinc Stearate, DEG, PEG 4000, Reclaim Rubber, Magnesium Oxide, Titanium Dioxide, Paraffin Wax, M.C Wax, and Pigments.",
               imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
               imageAlt: "Pigments colorants and mineral fillers for footwear compounding",
               cta: {
-                text: "Explore Additives",
+                text: "Explore Fillers",
                 href: "#pricing"
               }
             },
             {
-              label: "Blowing & Cork",
-              title: "Blowing Agents, Plasticizers & Cork Granules",
-              description: "Ajanta Group blowing agents, specialty oils, RPO, plasticizers, tackifying agents, and Cork Powder/Granules for high-efficiency sole expansion, density control, and lightweight cushioning.",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
-              imageAlt: "Blowing agents and cork powder processing",
+              label: "Curative Systems",
+              title: "Curatives & Sulphur Systems",
+              description: "High-purity Sulphur, Insoluble Sulphur, S-80 Masterbatch, MBT, MBTS, CBS, TBBS, TMT, DPG, ZDEC, ZMBT, Mercure F, TMQ, SP, Mertard PVI, Mernox 445, and Mernox CPL vulcanization accelerators.",
+              imageSrc: "photo://sulfur chemical powder laboratory footwear rubber vulcanization",
+              imageAlt: "Curative and sulphur systems for rubber vulcanization",
               cta: {
-                text: "Get Quotation",
+                text: "View Curatives",
+                href: "#pricing"
+              }
+            },
+            {
+              label: "Plasticizers & Oils",
+              title: "Plasticizers and Tackifying Agents",
+              description: "DOP, DBA, DOTP, Petroleum Resin (C5/C9), CPW, Petroleum Jelly, Wooden Rosin, DCP, and specialty processing oils for optimal elasticity, softness, and tack strength.",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
+              imageAlt: "Plasticizers and tackifying agents processing",
+              cta: {
+                text: "View Plasticizers",
+                href: "#pricing"
+              }
+            },
+            {
+              label: "Silicone & Release",
+              title: "Silicone Emulsions & Mold Release",
+              description: "Silicone HS, E74, E41M, E83F, PU Mould Release Agents, Silicon E40, Silicone Fluids 350 & 1000, Silicone Gum, Liquid Anti-Tack, and specialized mold cleaners.",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
+              imageAlt: "Silicone emulsions and mold release agents lab",
+              cta: {
+                text: "Inquire Mold Care",
                 href: "#contact"
+              }
+            },
+            {
+              label: "Speciality Additives",
+              title: "Speciality Chemicals & Modifiers",
+              description: "TAIC E-50%, TAIC P-70%, TAIC S-100%, S169, DPTT, EVA Softener, EVA Bouncer, EVA Abrasive, and EVA Anti-Shrinkage crosslinking agents for high-performance footwear soles.",
+              imageSrc: "photo://specialty chemical liquid flasks laboratory testing shoe sole polymer",
+              imageAlt: "Speciality chemical modifiers and EVA crosslinkers",
+              cta: {
+                text: "Explore Specialty",
+                href: "#pricing"
               }
             }
           ]}
