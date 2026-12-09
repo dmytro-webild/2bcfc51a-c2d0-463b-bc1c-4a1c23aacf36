@@ -40,17 +40,7 @@ const PARTNERS: Partner[] = [
     name: "APAR Industries",
     category: "SPECIALTY OILS",
     website: "https://apar.com/",
-    logo: (
-      <div className="flex items-center justify-center gap-2.5">
-        <svg viewBox="0 0 44 44" className="h-9 w-9 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="5" y="5" width="13" height="13" fill="#f37021" transform="rotate(45 11.5 11.5)" />
-          <rect x="23" y="5" width="13" height="13" fill="#f37021" transform="rotate(45 29.5 11.5)" />
-          <rect x="5" y="23" width="13" height="13" fill="#f37021" transform="rotate(45 11.5 29.5)" />
-          <rect x="23" y="23" width="13" height="13" fill="#f37021" transform="rotate(45 29.5 29.5)" />
-        </svg>
-        <span className="font-sans font-bold text-[1.4rem] tracking-widest text-[#111827]">APAR</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846580393-5q7c9aci.png"
   },
   {
     name: "Ajanta Group – Ajanta Polymers Ltd.",
@@ -68,56 +58,25 @@ const PARTNERS: Partner[] = [
     name: "Chopra’s",
     category: "ZINC STEARATES CALCIUM STEARATES",
     website: "Not verified",
-    logo: (
-      <div className="flex items-center justify-center">
-        <div className="rounded-full border-2 border-[#d9232a] px-3.5 py-1 text-center bg-[#d9232a]/5">
-          <span className="font-serif italic font-bold text-[1.2rem] text-[#d9232a] tracking-wide">Chopra's<sup>®</sup></span>
-        </div>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846580393-jsskbd7d.png"
   },
   {
     name: "Witmans Industries Pvt. Ltd.",
     category: "RUBBER PROCESSING OILS",
     website: "https://www.witmansind.com/",
-    logo: (
-      <div className="flex flex-col items-center justify-center gap-1 text-center">
-        <svg viewBox="0 0 50 36" className="h-8 w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M25 3 C14 14, 8 24, 25 36 C42 24, 36 14, 25 3 Z" fill="#005ba3" />
-          <path d="M25 12 C20 18, 17 23, 25 31 C33 23, 30 18, 25 12 Z" fill="#60a5fa" />
-        </svg>
-        <span className="font-sans italic font-bold text-[0.52rem] tracking-wider text-[#005ba3] uppercase">WITMANS INDUSTRIES PVT. LTD.</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846580392-lzjx7ipr.png"
   },
   {
     name: "LG Chem",
     category: "EVA, POE, SBS",
     website: "https://www.lgchem.com/",
-    logo: (
-      <div className="flex items-center justify-center gap-2.5">
-        <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#c61654] text-white shrink-0">
-          <svg viewBox="0 0 30 30" className="h-6 w-6" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="10" cy="10" r="2.2" fill="currentColor" />
-            <path d="M10 15 V22 H21" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </div>
-        <span className="font-sans font-bold text-[1.25rem] text-[#374151]">LG Chem</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846580392-355s58n0.png"
   },
   {
     name: "LOTTE Chemical",
     category: "EVA",
     website: "https://www.lottechem.com/en/index.do",
-    logo: (
-      <div className="flex items-center justify-center gap-2.5">
-        <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#e30613] text-white shrink-0">
-          <span className="font-serif italic font-bold text-[1.25rem] leading-none">l</span>
-        </div>
-        <span className="font-sans font-extrabold tracking-widest text-[1.25rem] text-[#e30613]">LOTTE</span>
-      </div>
-    )
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796846580391-c9d58z5j.png"
   },
   {
     name: "Apcotex",
@@ -371,11 +330,12 @@ export default function PartnerLogos({
         >
           {PARTNERS.map((partner, index) => {
             const cardContent = partner.imageSrc ? (
-              <div className="flex flex-col h-full w-full items-center justify-center p-2">
+              <div className="flex flex-col h-full w-full items-center justify-center p-1.5 overflow-hidden rounded-[calc(var(--radius-card)*0.75)]">
                 <Media
                   src={partner.imageSrc}
                   alt={`${partner.name} logo - ${partner.category}`}
-                  className="max-h-full max-w-full object-contain rounded"
+                  className="max-h-full max-w-full object-contain scale-[1.05]"
+                  style={{ clipPath: "inset(3px)" }}
                   loading="lazy"
                 />
               </div>
@@ -402,7 +362,7 @@ export default function PartnerLogos({
                   ease,
                   delay: reduce ? 0 : (index % 12) * 0.03
                 }}
-                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white/95 border border-slate-200/90 rounded-[calc(var(--radius-card)*0.75)] shadow-sm transition-all duration-300 hover:bg-white hover:border-sky-400 hover:shadow-md hover:scale-[1.02]"
+                className="group relative flex h-36 sm:h-40 w-full items-center justify-center bg-white border border-slate-100 rounded-[calc(var(--radius-card)*0.75)] shadow-sm overflow-hidden transition-all duration-300 hover:bg-white hover:border-sky-400 hover:shadow-md hover:scale-[1.02]"
               >
                 {partner.website && partner.website !== "Not verified" ? (
                   <a
