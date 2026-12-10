@@ -40,7 +40,7 @@ export default function Layout() {
         <FooterNotchReveal
           brand="A S POLYCHEM (INDIA) LLP"
           logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
-          note="Leading Supplier of Chemicals, Polymers & Raw Materials for Shoe Sole Manufacturers. Founded in 1998. 27+ years of industry expertise. We supply Pan India. Head Office (Agra Hub): Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP | Branch Office (Kanpur Unit): J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022 (Uttar Pradesh State Code 09). Phones: +91-97593-22700 / +91-97593-32700. Email: info@aspolychem.com"
+          note="Leading Supplier of Chemicals, Polymers & Raw Materials for Shoe Sole Manufacturers. Founded in 1998. 27+ years of industry expertise. We supply Pan India. Agra Office: Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP | Kanpur Office: J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022 (Uttar Pradesh State Code 09). Phones: +91-97593-22700 / +91-97593-32700. Email: info@aspolychem.com"
           columns={[
             {
               title: "Company",
@@ -96,7 +96,7 @@ export default function Layout() {
             }
           ]}
           copyright="© 2026 A S POLYCHEM (INDIA) LLP. All rights reserved."
-          legal="Head Office (Agra Hub) & Branch Office (Kanpur Unit: J-20, Panki Site 3, Kanpur 208022, UP State Code 09) • Pan India Supply"
+          legal="Agra Office & Kanpur Office • Pan India Supply"
         />
       </footer>
     </div>

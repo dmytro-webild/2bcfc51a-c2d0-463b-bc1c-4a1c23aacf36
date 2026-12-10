@@ -78,7 +78,7 @@ const AboutCentredStatementLogos = ({ label, title, description, imageSrc, image
                     )}
                   </div>
                   <div className="rounded-full bg-background/85 px-3.5 py-1.5 font-mono text-xs text-muted-foreground backdrop-blur-md border border-border/60 shadow-md">
-                    Agra Head Office Hub
+                    Agra Office
                   </div>
                 </div>
               </div>
