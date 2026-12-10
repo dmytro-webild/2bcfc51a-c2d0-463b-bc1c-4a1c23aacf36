@@ -3,18 +3,28 @@ import { createElement, useEffect, useRef, useState, type FormEvent } from "reac
 export type FormStatus = "idle" | "sending" | "sent" | "error";
 export type SubmitResult = { ok: true } | { ok: false; error: string };
 
-const API_URL = String(import.meta.env.VITE_API_URL ?? "").trim().replace(/\/+$/, "");
-const PROJECT_ID = String(import.meta.env.VITE_PROJECT_ID ?? "").trim();
-const LOADED_AT = Date.now();
+const DEFAULT_API_URL = "https://api.webild.io";
+const DEFAULT_PROJECT_ID = "2bcfc51a-c2d0-463b-bc1c-4a1c23aacf36";
 
-export const formEndpoint = () => (API_URL && PROJECT_ID ? `${API_URL}/forms/${PROJECT_ID}` : "");
+export const formEndpoint = () => {
+  const envApi = typeof import.meta !== "undefined" && import.meta.env ? String(import.meta.env.VITE_API_URL ?? "").trim() : "";
+  const winObj = typeof window !== "undefined" ? (window as unknown as Record<string, unknown>) : null;
+  const winApi = winObj ? String(winObj.__WEBILD_API_URL__ || winObj.VITE_API_URL || "").trim() : "";
+  const apiUrl = (winApi || envApi || DEFAULT_API_URL).replace(/\/+$/, "");
+
+  const envProj = typeof import.meta !== "undefined" && import.meta.env ? String(import.meta.env.VITE_PROJECT_ID ?? "").trim() : "";
+  const winProj = winObj ? String(winObj.__WEBILD_PROJECT_ID__ || winObj.VITE_PROJECT_ID || "").trim() : "";
+  const projectId = winProj || envProj || DEFAULT_PROJECT_ID;
+
+  return apiUrl && projectId ? `${apiUrl}/forms/${projectId}` : "";
+};
 
 export const okOrThrow = (res: Response) => {
   if (!res.ok) throw new Error(`Form not sent (${res.status})`);
   return res;
 };
 
-const formOf =(target: Element | null) => (target instanceof HTMLFormElement ? target : (target?.closest("form") ?? null));
+const formOf = (target: Element | null) => (target instanceof HTMLFormElement ? target : (target?.closest("form") ?? null));
 
 const fieldsOf = (form: HTMLFormElement) => {
   const fields: Record<string, string> = {};
@@ -25,21 +35,40 @@ const fieldsOf = (form: HTMLFormElement) => {
   return fields;
 };
 
+const LOADED_AT = Date.now();
+
 export async function submitForm(source: Element | Record<string, string>, startedAt = LOADED_AT): Promise<SubmitResult> {
   const endpoint = formEndpoint();
   if (!endpoint) return { ok: false, error: "This form is not connected yet." };
   const form = source instanceof Element ? formOf(source) : null;
-  const fields = source instanceof Element ? (form ? fieldsOf(form) : null) : source;
-  if (!fields) return { ok: false, error: "This form could not be read." };
+  const rawFields = source instanceof Element ? (form ? fieldsOf(form) : null) : { ...source };
+  if (!rawFields) return { ok: false, error: "This form could not be read." };
+
+  const fields: Record<string, string> = { ...rawFields };
+  if ("_hp" in fields) {
+    if (fields._hp) {
+      return { ok: true };
+    }
+    delete fields._hp;
+  }
+
   try {
     const res = await fetch(endpoint, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ fields, _t: Date.now() - startedAt, page: window.location.pathname }),
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+      },
+      body: JSON.stringify({
+        fields,
+        _t: Math.max(1, Date.now() - startedAt),
+        page: typeof window !== "undefined" ? window.location.pathname : "/",
+      }),
     });
     if (res.ok) return { ok: true };
-    const body = (await res.json().catch(() => null)) as { message?: unknown } | null;
-    return { ok: false, error: typeof body?.message === "string" ? body.message : "Your message could not be sent. Please try again." };
+    const body = (await res.json().catch(() => null)) as { message?: unknown; error?: unknown } | null;
+    const msg = typeof body?.message === "string" ? body.message : typeof body?.error === "string" ? body.error : null;
+    return { ok: false, error: msg || "Your message could not be sent. Please try again." };
   } catch {
     return { ok: false, error: "Your message could not be sent. Check your connection and try again." };
   }

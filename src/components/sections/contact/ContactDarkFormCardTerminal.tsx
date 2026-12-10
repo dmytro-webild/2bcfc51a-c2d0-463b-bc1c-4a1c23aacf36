@@ -226,7 +226,7 @@ const ContactDarkFormCardTerminal = ({
               </motion.div>
               <motion.div {...fieldMotion(reduce, 6)} className="mt-[clamp(0.25rem,1vw,0.75rem)] flex flex-col gap-3">
                 <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary min-h-[3.6875rem] w-full tracking-[0.12375rem] before:bg-deep-foreground hover:text-deep focus-visible:text-deep disabled:cursor-default disabled:opacity-60">
-                  <p className="btn-label">{form.sending ? (sendingText || "Sending...") : form.failed ? (errorText || "Not sent, please try again") : (submitText || "Submit")}</p>
+                  <p className="btn-label">{form.sending ? (sendingText || "Sending...") : form.failed ? "Retry Submission" : (submitText || "Submit")}</p>
                 </button>
                 <AnimatePresence>
                   {form.sent && (
@@ -239,6 +239,18 @@ const ContactDarkFormCardTerminal = ({
                     >
                       {successText || "Thank you, we will be in touch the same day."}
                     </motion.p>
+                  )}
+                  {form.failed && (
+                    <motion.div
+                      role="alert"
+                      initial={reduce ? false : { opacity: 0, y: 12 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -12 }}
+                      transition={{ duration: 0.5, ease: [0.33, 1, 0.68, 1] }}
+                      className="rounded-lg border border-red-400/30 bg-red-500/10 p-3.5 text-center text-[length:var(--text-body)] leading-[1.4] text-red-200 [overflow-wrap:anywhere]"
+                    >
+                      {form.error || errorText || "Submission failed. Please try again or contact us directly."}
+                    </motion.div>
                   )}
                 </AnimatePresence>
               </motion.div>
