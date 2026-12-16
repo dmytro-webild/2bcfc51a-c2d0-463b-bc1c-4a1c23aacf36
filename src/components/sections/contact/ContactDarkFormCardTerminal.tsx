@@ -11,7 +11,7 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type Logo = { imageSrc: string; imageAlt?: string };
 
-type FieldKey = "name" | "role" | "phone" | "email" | "company" | "topic";
+type FieldKey = "name" | "role" | "phone" | "email" | "company" | "product" | "quantity" | "topic";
 
 type ContactData = Record<FieldKey, string>;
 
@@ -39,19 +39,23 @@ type ContactDarkFormCardTerminalProps = {
 const defaultLabels: Record<FieldKey, string> = {
   name: "Full name",
   role: "Role or position",
-  phone: "Phone number",
-  email: "Email",
+  phone: "Phone / WhatsApp",
+  email: "Email address",
   company: "Company name",
-  topic: "How can we help?",
+  product: "Product required",
+  quantity: "Quantity required",
+  topic: "Message / Technical Specifications",
 };
 
 const defaultHints: Record<FieldKey, string> = {
   name: "Your name",
-  role: "Your role",
-  phone: "Your phone number",
-  email: "you@email.com",
-  company: "Your company",
-  topic: "Tell us what you need",
+  role: "Your role (e.g. Purchase / Compounding Head)",
+  phone: "Your phone / WhatsApp number",
+  email: "",
+  company: "Your company name",
+  product: "e.g. EVA 18%, SBR 1502, Carbon Black, Pass Microns",
+  quantity: "e.g. 5 Metric Tons / 20 Bags",
+  topic: "Specify Shore A hardness, melt flow index, or delivery details (Agra / Kanpur / Pan India)",
 };
 
 const fieldMotion = (reduce: boolean | null, index: number) => ({
@@ -87,7 +91,16 @@ const ContactDarkFormCardTerminal = ({
   usePreloadImages(sectionRef);
   const form = useSiteForm((fields) => {
     const read = (key: FieldKey) => fields[key] ?? "";
-    onSubmit?.({ name: read("name"), role: read("role"), phone: read("phone"), email: read("email"), company: read("company"), topic: read("topic") });
+    onSubmit?.({
+      name: read("name"),
+      role: read("role"),
+      phone: read("phone"),
+      email: read("email"),
+      company: read("company"),
+      product: read("product"),
+      quantity: read("quantity"),
+      topic: read("topic"),
+    });
   });
   const text = { ...defaultLabels, ...labels };
   const hint = { ...defaultHints, ...placeholders };
@@ -177,18 +190,47 @@ const ContactDarkFormCardTerminal = ({
                   </motion.div>
                 ))}
               </div>
-              <motion.div {...fieldMotion(reduce, 4)} className="flex min-w-0 flex-col gap-2">
-                <label htmlFor={`${uid}-company`} className="text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">
-                  {text.company}
-                </label>
-                <input
-                  id={`${uid}-company`}
-                  name="company"
-                  autoComplete="organization"
-                  placeholder={hint.company}
-                  disabled={form.sent}
-                  className="w-full min-w-0 border-0 border-b border-deep-foreground/25 bg-transparent pb-3 pt-1 text-[length:var(--text-body)] text-deep-foreground outline-none transition-colors duration-300 placeholder:text-deep-foreground/60 focus:border-accent disabled:opacity-60"
-                />
+              <motion.div {...fieldMotion(reduce, 4)} className="grid grid-cols-1 gap-[clamp(1.25rem,2.6vw,2.25rem)] sm:grid-cols-3 sm:gap-x-[clamp(1.5rem,2.8vw,2.5rem)]">
+                <div className="flex min-w-0 flex-col gap-2">
+                  <label htmlFor={`${uid}-company`} className="text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">
+                    {`${text.company} *`}
+                  </label>
+                  <input
+                    id={`${uid}-company`}
+                    name="company"
+                    required
+                    autoComplete="organization"
+                    placeholder={hint.company}
+                    disabled={form.sent}
+                    className="w-full min-w-0 border-0 border-b border-deep-foreground/25 bg-transparent pb-3 pt-1 text-[length:var(--text-body)] text-deep-foreground outline-none transition-colors duration-300 placeholder:text-deep-foreground/60 focus:border-accent disabled:opacity-60"
+                  />
+                </div>
+                <div className="flex min-w-0 flex-col gap-2">
+                  <label htmlFor={`${uid}-product`} className="text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">
+                    {`${text.product} *`}
+                  </label>
+                  <input
+                    id={`${uid}-product`}
+                    name="product"
+                    required
+                    placeholder={hint.product}
+                    disabled={form.sent}
+                    className="w-full min-w-0 border-0 border-b border-deep-foreground/25 bg-transparent pb-3 pt-1 text-[length:var(--text-body)] text-deep-foreground outline-none transition-colors duration-300 placeholder:text-deep-foreground/60 focus:border-accent disabled:opacity-60"
+                  />
+                </div>
+                <div className="flex min-w-0 flex-col gap-2">
+                  <label htmlFor={`${uid}-quantity`} className="text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">
+                    {`${text.quantity} *`}
+                  </label>
+                  <input
+                    id={`${uid}-quantity`}
+                    name="quantity"
+                    required
+                    placeholder={hint.quantity}
+                    disabled={form.sent}
+                    className="w-full min-w-0 border-0 border-b border-deep-foreground/25 bg-transparent pb-3 pt-1 text-[length:var(--text-body)] text-deep-foreground outline-none transition-colors duration-300 placeholder:text-deep-foreground/60 focus:border-accent disabled:opacity-60"
+                  />
+                </div>
               </motion.div>
               <motion.div {...fieldMotion(reduce, 5)} className="flex min-w-0 flex-col gap-2">
                 <label htmlFor={`${uid}-topic`} className="text-[length:var(--text-body)] leading-[1.4] [overflow-wrap:anywhere]">

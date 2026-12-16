@@ -22,130 +22,207 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: "rubber-compounding-guide-shoe-soles",
-    title: "Guide to Rubber Compounding for High-Abrasion Footwear Outsoles",
-    excerpt: "Discover the critical balance of SBR, PBR, Natural Rubber, silica fillers, and sulfur vulcanization systems required to formulate durable, high-abrasion shoe soles.",
-    category: "Rubber & Compounding",
-    readTime: "6 min read",
-    publishDate: "December 10, 2026",
+    slug: "how-to-choose-right-eva-compound-manufacturing",
+    title: "How to Choose the Right EVA Compound for Footwear & Industrial Manufacturing",
+    excerpt: "A technical guide for polymer procurement managers and compounders on selecting Vinyl Acetate percentages, Melt Flow Index (MFI), POE modifiers, and blowing agent ratios for EVA foam molding.",
+    category: "Polymer Selection",
+    readTime: "8 min read",
+    publishDate: "December 15, 2026",
     author: "AS Polychem Technical Team",
     authorTitle: "Polymer Engineering Desk",
     imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
-    imageAlt: "Rubber raw material compounding and rubber processing lab",
-    tags: ["Rubber Compounding", "SBR", "PBR", "Precipitated Silica", "Footwear Outsoles"],
+    imageAlt: "EVA compound granules and microcellular foam sole testing",
+    tags: ["EVA Compound", "EVA 18%", "EVA 28%", "POE Modifier", "Footwear Midsoles", "Foam Compounding"],
     content: [
       {
-        heading: "Understanding the Footwear Outsole Compounding Challenge",
+        heading: "Understanding Ethylene Vinyl Acetate (EVA) Chemistry",
         body: [
-          "Footwear outsoles demand a unique combination of physical properties: flex crack resistance, high abrasion resistance, tear strength, slip resistance, and dimensional stability across temperatures.",
-          "In modern footwear manufacturing, achieving these performance targets requires precise polymer blending and filler optimization. Combining Styrene Butadiene Rubber (SBR) with Polybutadiene Rubber (PBR) and Natural Rubber (RMA) creates the ideal polymer matrix for outsoles."
+          "Ethylene Vinyl Acetate (EVA) is a versatile thermoplastic copolymer widely utilized in microcellular foam midsoles, flip-flop sheets, injection-molded unit soles, and industrial shock-absorption padding.",
+          "Selecting the right EVA grade requires a thorough evaluation of two fundamental polymer parameters: Vinyl Acetate (VA) content percentage and Melt Flow Index (MFI)."
         ],
         subsections: [
           {
-            title: "1. Polymer Ratio Optimization (SBR vs PBR vs RMA)",
-            content: "SBR provides high mechanical strength and tear resistance, while PBR contributes exceptional low-temperature flexibility and resilience. Natural Rubber enhances green strength during processing and molding."
+            title: "1. Vinyl Acetate (VA) Percentage Selection: 18% vs. 28%",
+            content: "EVA 18% VA provides higher tensile strength, stiffer modulus, and excellent structural shape retention, making it ideal for compression molded sheets and heavy-duty outsoles. Conversely, EVA 28% VA offers higher flexibility, transparency, superior filler acceptance, and ultra-soft cushioning favored for premium athletic shoe midsoles."
           },
           {
-            title: "2. The Role of Precipitated Silica & Silane Coupling Agents",
-            content: "Precipitated silica acts as a crucial reinforcing filler in non-black footwear soles. Using high-purity silica along with silane coupling agents significantly boosts abrasion resistance while preserving color vibrancy."
+            title: "2. Melt Flow Index (MFI) & Mold Flow Compatibility",
+            content: "For injection molding processes, higher MFI grades (18–25 g/10min) ensure low viscosity melt flow into intricate aluminum mold cavities. For compression molding press operations, lower MFI grades (2.5–6 g/10min) provide green strength during press expansion."
           }
         ]
       },
       {
-        heading: "Vulcanization Systems & Anti-Moisture Control",
+        heading: "Blending Modifiers & Anti-Moisture Powder for Defect-Free Foam",
         body: [
-          "A balanced sulfur vulcanization system (Sulphur, MBTS, CBS, Zinc Oxide, and Stearic Acid) ensures optimal cross-link density without risking premature scorch during extrusion or compression molding.",
-          "Additionally, incorporating Pass Microns Anti-Moisture Powder prevents porosity, surface blisters, and micro-voids caused by trace humidity in mineral fillers during high-temperature press curing."
+          "Standard EVA compounds often suffer from shrinkage or compression set over long wear cycles. Blending Polyolefin Elastomers (POE 8150 or POE 8200) at 5%–15% ratios dramatically improves energy return resilience and flex life.",
+          "Furthermore, humidity absorbed by mineral fillers (Calcium Carbonate, Silica) during storage can cause steam micro-voids, surface pinholes, and blistering. Incorporating Pass Microns Anti-Moisture Desiccant Powder chemically binds free moisture before vulcanization, yielding smooth, pinhole-free expanded foam skin."
         ]
       }
     ]
   },
   {
-    slug: "eva-vs-tpr-vs-pu-sole-materials-comparison",
-    title: "EVA vs. TPR vs. PU: Choosing the Right Polymer System for Footwear",
-    excerpt: "A technical comparison of EVA foam midsoles, Thermoplastic Rubber (TPR) unit soles, and Polyurethane (PU) direct injection systems for footwear manufacturers.",
-    category: "Polymer Selection",
+    slug: "difference-between-sbr-and-nbr-rubber",
+    title: "Difference Between SBR and NBR Rubber: A Technical Comparison",
+    excerpt: "Compare Styrene Butadiene Rubber (SBR 1502/1712) and Acrylonitrile Butadiene Rubber (NBR) across oil resistance, abrasion performance, tensile strength, and industrial applications.",
+    category: "Rubber Compounding",
     readTime: "7 min read",
-    publishDate: "November 28, 2026",
+    publishDate: "December 12, 2026",
     author: "AS Polychem Technical Team",
-    authorTitle: "Footwear Solutions Group",
+    authorTitle: "Elastomer Technical Group",
     imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
-    imageAlt: "Polymer test and chemical analysis for EVA and TPR compounds",
-    tags: ["EVA", "TPR", "PU Systems", "Footwear Soles", "Material Comparison"],
+    imageAlt: "Synthetic rubber compound testing SBR vs NBR in laboratory",
+    tags: ["SBR Rubber", "NBR Rubber", "SBR 1502", "Oil Resistance", "Rubber Seals", "Footwear Outsoles"],
     content: [
       {
-        heading: "Navigating Modern Footwear Polymer Options",
+        heading: "SBR vs. NBR Polymer Backbone Breakdown",
         body: [
-          "Footwear designers and compounders must choose the optimal polymer system based on cost, weight, durability, and target footwear segment (casual, sports, formal, or safety workwear).",
-          "Ethylene Vinyl Acetate (EVA), Thermoplastic Rubber (TPR), and Polyurethane (PU) each bring distinct mechanical advantages and compounding requirements."
+          "Both Styrene Butadiene Rubber (SBR) and Acrylonitrile Butadiene Rubber (NBR) are workhorse synthetic elastomers, but their distinct monomer chemistry tailors them for vastly different working environments.",
+          "SBR is a copolymer of styrene and butadiene, designed primarily as a cost-effective, high-abrasion replacement for Natural Rubber in dry mechanical applications. NBR incorporates acrylonitrile (ACN), imparting extreme polarity and resistance to hydrocarbon oils, fuels, and industrial solvents."
         ],
         subsections: [
           {
-            title: "Ethylene Vinyl Acetate (EVA) & POE Modifiers",
-            content: "EVA offers ultra-lightweight cushioning and energy return. Blending EVA 18% or 28% with Polyolefin Elastomers (POE) improves compression set and bounce resilience for athletic shoes."
+            title: "Mechanical Strength & Abrasion Resistance (SBR)",
+            content: "SBR 1502 (non-staining) and SBR 1712 (oil-extended) exhibit high tensile strength and outstanding DIN abrasion resistance when reinforced with Carbon Black (N330/N550). SBR is widely preferred for footwear outsoles, conveyor belts, and vehicle tires."
           },
           {
-            title: "Thermoplastic Rubber (TPR) Soles",
-            content: "TPR compounds based on SBS block copolymers provide easy processability, excellent rubber-like grip, and 100% recyclability without requiring vulcanization."
-          },
-          {
-            title: "Polyurethane (PU) Systems",
-            content: "PU systems yield superior abrasion resistance, high load-bearing capacity, and flex life, making them preferred for ergonomic safety shoes and premium footwear."
+            title: "Fuel, Oil & Chemical Endurance (NBR)",
+            content: "NBR grades (e.g. ACN content 33%–45%) maintain minimal volume swell when exposed to mineral oils, hydraulic fluids, and diesel fuel. NBR is essential for hydraulic oil seals, fuel hoses, O-rings, and oil-resistant work boots."
           }
+        ]
+      },
+      {
+        heading: "Compounding & Vulcanization Differences",
+        body: [
+          "SBR compounding relies on sulfur vulcanization with accelerators like MBTS and CBS. NBR requires careful plasticizer selection (such as DOP or polar ester plasticizers) to preserve low-temperature flexibility without sacrificing oil swell resistance.",
+          "AS Polychem supplies prime SBR 1502, SBR 1712, and NBR rubber grades along with carbon black fillers and zinc oxide activators directly from Agra Office and Kanpur Office."
         ]
       }
     ]
   },
   {
-    slug: "role-of-anti-moisture-powder-in-footwear-molding",
-    title: "Eliminating Moisture & Bubbles in EVA & Rubber Molding: Pass Microns Anti-Moisture Powder",
-    excerpt: "Learn how active calcium oxide anti-moisture desiccant powder eliminates humidity defects, surface pinholes, and blistering in footwear rubber and plastic molding.",
-    category: "Additives & Fillers",
-    readTime: "5 min read",
-    publishDate: "November 14, 2026",
-    author: "Pass Microns Technical Specialist",
-    authorTitle: "Desiccant & Filler Division",
-    imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
-    imageAlt: "Pass Microns Anti-Moisture Powder and mineral fillers for footwear compounding",
-    tags: ["Pass Microns", "Anti-Moisture Powder", "Desiccant", "Calcium Carbonate", "Porosity Fix"],
-    content: [
-      {
-        heading: "The Humidity Defect Problem in Polymer Compounding",
-        body: [
-          "During storage or transport, mineral fillers like Calcium Carbonate, China Clay, and Silica absorb ambient moisture. During high-temperature vulcanization or injection molding, this trapped moisture vaporizes.",
-          "The resulting steam causes pinholes, surface blisters, porosity, reduced tensile strength, and high reject rates in shoe sole production."
-        ],
-        subsections: [
-          {
-            title: "How Active Anti-Moisture Desiccant Powder Works",
-            content: "Pass Microns Anti-Moisture Powder chemically binds free moisture present in raw material batches before heating, transforming it into stable hydrated compounds that will not release steam at processing temperatures."
-          },
-          {
-            title: "Key Advantages for Footwear Manufacturers",
-            content: "Prevents pre-drying costs, enhances surface gloss, reduces scrap rate, and ensures consistent density in EVA sheets, TPR compounds, and rubber soles."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    slug: "mold-release-agents-silicone-emulsions-footwear",
-    title: "Optimizing Mold Release Agents & Silicone Emulsions for Footwear Production",
-    excerpt: "Explore mold care strategies: selecting water-based silicone emulsions, sacrificial mold release sprays, and mold cleaners for efficient footwear sole stripping.",
-    category: "Mold Care & Processing",
-    readTime: "5 min read",
-    publishDate: "October 30, 2026",
-    author: "AS Polychem Technical Team",
-    authorTitle: "Chemical Auxiliaries Specialist",
+    slug: "applications-of-tpu-in-industrial-manufacturing",
+    title: "Applications of TPU in Industrial Manufacturing & High-Performance Footwear",
+    excerpt: "Explore Thermoplastic Polyurethane (TPU) properties, polyester vs polyether TPU grades, injection molding parameters, and high-wear industrial applications.",
+    category: "Polymer Applications",
+    readTime: "6 min read",
+    publishDate: "December 08, 2026",
+    author: "AS Polychem Technical Specialist",
+    authorTitle: "TPU & Elastomers Division",
     imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg",
-    imageAlt: "Silicone emulsions and mold release chemical agents in lab",
-    tags: ["Silicone Emulsion", "Mold Release", "Wacker", "Footwear Molding", "Processing Aid"],
+    imageAlt: "TPU granules and thermoplastic polyurethane extruded industrial components",
+    tags: ["TPU", "Thermoplastic Polyurethane", "Industrial Belting", "Safety Shoes", "Abrasion Resistance"],
     content: [
       {
-        heading: "Improving Cycle Times with Quality Mold Release",
+        heading: "Why TPU Bridges Rubber & Rigid Plastics",
         body: [
-          "In automated EVA compression molding and PU direct injection footwear lines, efficient mold release agents prevent sole sticking, tearing, and surface defects.",
-          "Using high-grade silicone emulsions (such as Wacker silicone emulsions) ensures clean demolding without leaving heavy residue build-up on aluminum or steel molds."
+          "Thermoplastic Polyurethane (TPU) combines the elasticity and shock absorption of vulcanized rubber with the fast cycle times and 100% recyclability of thermoplastics.",
+          "Available across a hardness spectrum from 60 Shore A to 75 Shore D, TPU provides exceptional tear strength, ozone resistance, transparency, and superior DIN abrasion endurance (<30 mm³ loss)."
+        ],
+        subsections: [
+          {
+            title: "Polyester-Based TPU vs. Polyether-Based TPU",
+            content: "Polyester-based TPU offers maximum mechanical strength, cut growth resistance, and oil durability suitable for outsole studs and industrial gaskets. Polyether TPU excels in low-temperature flexibility and hydrolysis (microbial/moisture) resistance for underwater cable jackets and medical tubing."
+          },
+          {
+            title: "Industrial & Footwear Application Spectrum",
+            content: "In footwear, TPU is used for translucent unit sole inserts, shank supports, athletic cleats, and safety shoe toe caps. In general industry, TPU powers timing belts, pneumatic tubing, hydraulic wiper seals, and protective phone cases."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    slug: "types-of-carbon-black-and-their-applications",
+    title: "Types of Carbon Black & Their Applications in Rubber & Plastics",
+    excerpt: "A comprehensive guide to ASTM Carbon Black grades N220, N330, N550, N660, and N774. Understand surface area, particle size, structure, and reinforcing effects.",
+    category: "Additives & Fillers",
+    readTime: "7 min read",
+    publishDate: "December 02, 2026",
+    author: "AS Polychem Technical Team",
+    authorTitle: "Chemical & Fillers Desk",
+    imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
+    imageAlt: "Carbon black N330 N550 N660 reinforcing filler powders",
+    tags: ["Carbon Black", "N330", "N550", "N660", "Rubber Reinforcement", "Fillers"],
+    content: [
+      {
+        heading: "Understanding Carbon Black Structure & Reinforcement",
+        body: [
+          "Carbon Black is the single most critical reinforcing filler in the rubber industry. It dictates tensile strength, modulus, tear resistance, electrical conductivity, and hysteresis in cured elastomeric articles.",
+          "ASTM classifies carbon black grades based on average particle diameter (nm) and surface area measured via Nitrogen Surface Area (NSA) and Iodine Absorption number."
+        ],
+        subsections: [
+          {
+            title: "1. N220 & N330 (High-Reinforcing Furnace Black)",
+            content: "N330 features small particle sizes (26–30 nm) and high surface area, yielding outstanding abrasion endurance and high tensile strength. Preferred for tire treads, heavy-duty conveyor belts, and durable rubber shoe outsoles."
+          },
+          {
+            title: "2. N550 & N660 (Fast-Extruding & General Purpose Black)",
+            content: "N550 and N660 feature medium particle sizes (40–60 nm) providing low die swell, fast extrusion speeds, smooth surface finish, and high resilience. Ideal for inner tubes, hose covers, molded rubber grommets, and footwear heel pads."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    slug: "how-to-select-right-polymer-raw-material-supplier",
+    title: "How to Select the Right Polymer Raw Material Supplier in India",
+    excerpt: "Essential checklist for industrial procurement officers evaluating polymer distributors: COA compliance, multi-hub logistics, buffer stock stability, and technical support.",
+    category: "Procurement Strategy",
+    readTime: "6 min read",
+    publishDate: "November 25, 2026",
+    author: "AS Polychem Leadership",
+    authorTitle: "Procurement & Supply Chain Division",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png?_wi=1",
+    imageAlt: "AS Polychem warehouse logistics and raw material dispatch hub in Agra and Kanpur",
+    tags: ["Polymer Supplier", "Raw Material Procurement", "Supply Chain", "Buffer Stock", "Agra Office", "Kanpur Office"],
+    content: [
+      {
+        heading: "Key Evaluation Criteria for Industrial Raw Material Sourcing",
+        body: [
+          "In the competitive polymer and rubber manufacturing landscape, line shutdowns caused by delayed raw material shipments or inconsistent batch quality can erase profitability.",
+          "Evaluating a polymer raw material supplier requires scrutinizing technical capabilities, inventory buffer depth, pricing transparency, and regional warehouse infrastructure."
+        ],
+        subsections: [
+          {
+            title: "1. Dual-Hub Regional Distribution (Agra & Kanpur)",
+            content: "Suppliers with strategic regional office hubs in major manufacturing zones — like AS Polychem's Agra Office and Kanpur Office — guarantee 24-to-48 hour delivery response times and localized technical support."
+          },
+          {
+            title: "2. Batch-to-Batch COA Quality Compliance",
+            content: "Ensure your supplier provides verified manufacturer Certificates of Analysis (COA) for every shipment, guaranteeing pure prime grades without unannounced filler dilution or off-spec blending."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    slug: "understanding-different-grades-of-epdm-rubber",
+    title: "Understanding Different Grades of EPDM Rubber: Properties & Selection",
+    excerpt: "A guide to EPDM Mooney viscosity, ethylene content percentages, ENB diene cure speeds, sulfur vs peroxide vulcanization, and outdoor weathering applications.",
+    category: "Rubber Compounding",
+    readTime: "7 min read",
+    publishDate: "November 18, 2026",
+    author: "AS Polychem Technical Team",
+    authorTitle: "Elastomer Technical Desk",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
+    imageAlt: "EPDM synthetic rubber bales and extruded weatherstrip profile",
+    tags: ["EPDM Rubber", "Mooney Viscosity", "Ethylene Content", "Weatherstripping", "Ozone Resistance"],
+    content: [
+      {
+        heading: "EPDM Polymer Microstructure Breakdown",
+        body: [
+          "Ethylene Propylene Diene Monomer (EPDM) is renowned for its exceptional resistance to outdoor weathering, UV solar radiation, ozone attack, and high-pressure steam.",
+          "Selecting the correct EPDM grade involves balancing three structural variables: Ethylene ratio (%), Diene type and level (ENB %), and Mooney Viscosity."
+        ],
+        subsections: [
+          {
+            title: "Ethylene Content (%) & Filler Capacity",
+            content: "High-ethylene EPDM grades (65%–75% ethylene) exhibit semi-crystalline structure, enabling high loading of low-cost fillers and plasticizer oils while yielding high green strength for dense extruded profiles."
+          },
+          {
+            title: "Sulfur vs. Peroxide Vulcanization Systems",
+            content: "Sulfur vulcanization provides high tensile strength and tear resistance for weatherstripping. Peroxide curing delivers superior heat aging resistance (>150°C) and exceptionally low compression set required for high-temperature automotive gaskets."
+          }
         ]
       }
     ]
