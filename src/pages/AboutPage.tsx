@@ -102,7 +102,7 @@ export default function AboutPage() {
         label="Who We Are & Why Us"
         title="AS POLYCHEM — Architects of What's Possible"
         description={`A S POLYCHEM (INDIA) LLP is a market leader in supplying high-performance raw materials to footwear sole manufacturers nationwide across India.\n\nOperating through state-of-the-art facilities in both Agra and Kanpur, Uttar Pradesh, we provide seamless Pan India distribution for 78 core catalogue products representing over 350+ material grades under one roof. Our success rests on three foundational pillars: absolute honesty, lasting customer relationships, and zero-delay logistics.`}
-        imageSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png"
+        imageSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png?_wi=1"
         imageAlt="A.S. POLYCHEM (INDIA) LLP Agra Office & Warehouse Facility"
         facilityBadge="Agra Office Facility & Distribution Center"
         facilityAddress="Khasra No. 131 & 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP"
