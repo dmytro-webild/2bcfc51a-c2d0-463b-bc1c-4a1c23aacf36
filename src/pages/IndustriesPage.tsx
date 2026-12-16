@@ -93,13 +93,13 @@ export default function IndustriesPage() {
       />
 
       {/* Hero Header */}
-      <section className="relative pt-[clamp(6rem,14svh,8rem)] pb-[clamp(2.5rem,5vw,4rem)] bg-background text-foreground border-b border-border/40">
+      <section className="relative pt-[clamp(6rem,14svh,8rem)] pb-[clamp(2.5rem,5vw,4rem)] bg-background text-foreground border-b border-border">
         <div className="mx-auto w-[var(--container)] flex flex-col items-start">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent font-mono text-xs font-semibold uppercase tracking-wider mb-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent font-mono text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] mb-4">
             <Factory className="w-4 h-4" />
             <span>Industrial & Manufacturing Sectors</span>
           </div>
-          <h1 className="text-[length:min(var(--text-display),10vw)] font-[family-name:var(--font-heading)] font-bold leading-[1.02] tracking-tight max-w-[16em]">
+          <h1 className="text-[length:min(var(--text-display),10vw)] [font-family:var(--font-heading)] font-bold leading-[1.02] tracking-[-0.04em] max-w-[16em] text-foreground">
             Industries & Sectors Powered by AS Polychem
           </h1>
           <p className="mt-5 max-w-[44rem] text-[length:var(--text-body-lg)] leading-relaxed text-muted-foreground text-pretty">
@@ -116,6 +116,48 @@ export default function IndustriesPage() {
         </div>
       </section>
 
+      {/* Dedicated Industry Deep-Dives Navigation */}
+      <section className="py-10 bg-card/40 border-b border-border">
+        <div className="mx-auto w-[var(--container)]">
+          <div className="mb-6">
+            <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent font-semibold block mb-1">
+              Dedicated Sector Portals
+            </span>
+            <h2 className="text-xl font-bold [font-family:var(--font-heading)] tracking-[-0.03em] text-foreground">
+              Explore Specialized Industry Technical Guides & Product Links
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="/industries/footwear-manufacturing" className="card p-5 rounded-[var(--radius-card)] bg-card border border-border hover:border-accent/40 transition-colors flex items-center justify-between group">
+              <div>
+                <span className="font-mono text-[0.65rem] uppercase text-accent font-semibold block tracking-[var(--label-tracking)]">Core Specialization</span>
+                <h3 className="font-bold text-sm text-foreground group-hover:text-accent transition-colors [font-family:var(--font-heading)]">Footwear Manufacturing Portal</h3>
+                <p className="text-xs text-muted-foreground mt-1">EVA, TPR, PU, POE, Pass Microns & Rubber Soles</p>
+              </div>
+              <ArrowRight className="w-4 h-4 text-accent shrink-0 group-hover:translate-x-1 transition-transform" />
+            </a>
+
+            <a href="/industries/rubber-manufacturing" className="card p-5 rounded-[var(--radius-card)] bg-card border border-border hover:border-accent/40 transition-colors flex items-center justify-between group">
+              <div>
+                <span className="font-mono text-[0.65rem] uppercase text-accent font-semibold block tracking-[var(--label-tracking)]">Vulcanization & Seals</span>
+                <h3 className="font-bold text-sm text-foreground group-hover:text-accent transition-colors [font-family:var(--font-heading)]">Rubber Manufacturing Portal</h3>
+                <p className="text-xs text-muted-foreground mt-1">SBR 1502/1712, PBR, NBR, EPDM, Carbon Black & Silica</p>
+              </div>
+              <ArrowRight className="w-4 h-4 text-accent shrink-0 group-hover:translate-x-1 transition-transform" />
+            </a>
+
+            <a href="/industries/industrial-manufacturing" className="card p-5 rounded-[var(--radius-card)] bg-card border border-border hover:border-accent/40 transition-colors flex items-center justify-between group">
+              <div>
+                <span className="font-mono text-[0.65rem] uppercase text-accent font-semibold block tracking-[var(--label-tracking)]">Extrusions & Masterbatches</span>
+                <h3 className="font-bold text-sm text-foreground group-hover:text-accent transition-colors [font-family:var(--font-heading)]">Industrial Manufacturing Portal</h3>
+                <p className="text-xs text-muted-foreground mt-1">PVC Resins, Plasticizers, TiO2, CaCO3 & Adhesives</p>
+              </div>
+              <ArrowRight className="w-4 h-4 text-accent shrink-0 group-hover:translate-x-1 transition-transform" />
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Industry Breakdown Grid */}
       <section className="py-[var(--section-space)] bg-background">
         <div className="mx-auto w-[var(--container)]">
@@ -123,31 +165,31 @@ export default function IndustriesPage() {
             {industries.map((ind, idx) => {
               const IconComp = ind.icon;
               return (
-                <div key={idx} className="card p-6 flex flex-col justify-between rounded-[var(--radius-card)] bg-card/60 border border-border/60">
+                <div key={idx} className="card p-6 flex flex-col justify-between rounded-[var(--radius-card)] bg-card border border-border">
                   <div>
-                    <div className="w-12 h-12 rounded-xl bg-accent/15 flex items-center justify-center text-accent mb-4">
+                    <div className="w-12 h-12 rounded-[var(--radius)] bg-accent/10 border border-accent/20 flex items-center justify-center text-accent mb-4">
                       <IconComp className="w-6 h-6" />
                     </div>
-                    <span className="font-mono text-xs uppercase tracking-wider text-accent font-semibold block mb-2">
+                    <span className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent font-semibold block mb-2">
                       {ind.tagline}
                     </span>
-                    <h2 className="text-[length:var(--text-h3)] font-bold mb-3 text-foreground">{ind.title}</h2>
+                    <h2 className="text-[length:var(--text-h3)] font-bold mb-3 text-foreground [font-family:var(--font-heading)] tracking-[-0.03em]">{ind.title}</h2>
                     <p className="text-xs text-muted-foreground leading-relaxed mb-4">{ind.description}</p>
                   </div>
 
-                  <div className="pt-4 border-t border-border/40">
-                    <h3 className="font-mono text-[0.6875rem] uppercase tracking-wider text-muted-foreground font-semibold mb-2">
+                  <div className="pt-4 border-t border-border">
+                    <h3 className="font-mono text-[0.6875rem] uppercase tracking-[var(--label-tracking)] text-muted-foreground font-semibold mb-2">
                       Primary Raw Materials Supplied:
                     </h3>
-                    <ul className="space-y-1">
+                    <ul className="space-y-1.5">
                       {ind.materials.map((mat, mIdx) => (
-                        <li key={mIdx} className="flex items-center gap-1.5 text-xs text-foreground/90">
+                        <li key={mIdx} className="flex items-center gap-2 text-xs text-foreground/90">
                           <CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0" />
                           <span className="truncate">{mat}</span>
                         </li>
                       ))}
                     </ul>
-                    <a href="/contact-us" className="mt-4 inline-flex items-center gap-1 text-xs font-mono font-semibold text-accent hover:underline">
+                    <a href="/contact-us" className="mt-4 inline-flex items-center gap-1.5 font-mono text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-accent hover:underline">
                       Inquire Industry Solutions <ArrowRight className="w-3 h-3" />
                     </a>
                   </div>

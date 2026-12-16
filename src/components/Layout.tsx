@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import NavbarGlassPlate from "@/components/navbars/NavbarGlassPlate";
 import FooterNotchReveal from "@/components/sections/footer/FooterNotchReveal";
+import QuickConversionBar from "@/components/ui/QuickConversionBar";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -68,6 +69,7 @@ export default function Layout() {
       <main className="flex-grow" data-button="lime" data-card="filled" data-pattern="grid">
         <Outlet />
       </main>
+      <QuickConversionBar />
       <footer data-webild-section="Footer" data-section="footer">
         <FooterNotchReveal
           brand="A S POLYCHEM (INDIA) LLP"
