@@ -209,7 +209,7 @@ export default function RawMaterialsPage() {
           {
             label: "Rubbers & Polymers",
             title: "Natural & Synthetic Rubbers, Polymers",
-            imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg?_wi=2",
             imageAlt: "Natural and synthetic rubbers, polymers raw material processing",
             cta: {
               text: "Explore Polymers",
@@ -219,7 +219,7 @@ export default function RawMaterialsPage() {
           {
             label: "Fillers & Colourants",
             title: "Fillers, Activators and Colourants",
-            imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg?_wi=2",
             imageAlt: "Pigments colorants and mineral fillers for footwear compounding",
             cta: {
               text: "Explore Fillers",
@@ -229,7 +229,7 @@ export default function RawMaterialsPage() {
           {
             label: "Curative Systems",
             title: "Curatives & Sulphur Systems",
-            imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg?_wi=2",
             imageAlt: "Laboratory glassware with sulfur vulcanizing systems",
             cta: {
               text: "Explore Curatives",
@@ -239,7 +239,7 @@ export default function RawMaterialsPage() {
           {
             label: "Plasticizers & Oils",
             title: "Plasticizers and Tackifying Agents",
-            imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg?_wi=2",
             imageAlt: "Plasticizers and tackifying agents processing",
             cta: {
               text: "Explore Plasticizers",
@@ -249,7 +249,7 @@ export default function RawMaterialsPage() {
           {
             label: "Silicone & Release",
             title: "Silicone Emulsions & Mold Release",
-            imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg?_wi=2",
             imageAlt: "Silicone emulsions and mold release agents lab",
             cta: {
               text: "Explore Mold Release",
@@ -259,7 +259,7 @@ export default function RawMaterialsPage() {
           {
             label: "Speciality Additives",
             title: "Speciality Chemicals & Modifiers",
-            imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg",
+            imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg?_wi=2",
             imageAlt: "Specialty chemicals and blowing agents arrangement",
             cta: {
               text: "Explore Specialty",
