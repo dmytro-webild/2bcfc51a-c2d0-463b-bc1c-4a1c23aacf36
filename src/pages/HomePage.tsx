@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import HeroParticleTruck from "@/components/sections/hero/HeroParticleTruck";
 import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
@@ -8,10 +9,68 @@ import FaqLimeAccordion from "@/components/sections/faq/FaqLimeAccordion";
 import ContactDarkFormCardTerminal from "@/components/sections/contact/ContactDarkFormCardTerminal";
 import ParticleYardStage from "@/components/kit/ParticleYardStage";
 import LoaderNotchSplit from "@/components/loaders/LoaderNotchSplit";
+import { BLOG_POSTS } from "@/data/blogData";
+import { ArrowRight } from "lucide-react";
 
 export default function HomePage() {
+  const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AS Polychem",
+      "url": "https://aspolychem.org",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://aspolychem.org/products?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "A S POLYCHEM (INDIA) LLP",
+      "alternateName": "AS Polychem India LLP",
+      "url": "https://aspolychem.org",
+      "logo": "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg",
+      "foundingDate": "1998",
+      "founder": {
+        "@type": "Person",
+        "name": "Mr. Anoop Agarwal"
+      },
+      "description": "Leading Pan India B2B supplier of footwear raw materials, polymers, synthetic rubbers, EVA, POE, PU systems, and 350+ specialty chemicals.",
+      "telephone": ["+91-97593-22700", "+91-97593-32700"],
+      "email": "info@aspolychem.com",
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover",
+          "addressLocality": "Agra",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "282007",
+          "addressCountry": "IN"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "J-20, Panki Site 3, Panki Industrial Area Site 3",
+          "addressLocality": "Kanpur",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "208022",
+          "addressCountry": "IN"
+        }
+      ]
+    }
+  ];
+
   return (
     <>
+      <SEO
+        title="AS Polychem | Footwear Polymer, Rubber & Chemical Raw Materials Supplier"
+        description="AS Polychem India LLP is a leading Pan India B2B supplier of footwear raw materials, natural & synthetic rubbers, EVA, POE, PU systems, and 350+ specialty chemicals. Est. 1998."
+        canonical="https://aspolychem.org/"
+        keywords="footwear chemical supplier, rubber distributor India, EVA compound, PU systems, SBR, PBR, NBR, calcium carbonate, anti moisture powder, AS Polychem Agra, AS Polychem Kanpur"
+        schema={schema}
+      />
+
       <ParticleYardStage
         introDelay={2.1}
         variant="logistics"
@@ -21,23 +80,25 @@ export default function HomePage() {
         brand="AS Polychem"
       />
 
+      {/* Hero Section */}
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
           label="Est. 1998 • Agra Office & Kanpur Office • Pan India Supply • 27+ Years Industry Expertise"
           title="Footwear Chemical & Polymer Raw Materials"
           description="AS Polychem India LLP is a leading supplier of high-quality polymers, rubbers, PU systems, and specialty chemical compounds powering durable, comfortable, and high-performance shoe soles nationwide across Pan India."
           primaryButton={{
-            text: "Export Raw Materials",
-            href: "#pricing"
+            text: "Browse Product Catalog",
+            href: "/products"
           }}
           secondaryButton={{
-            text: "Contact Sales & Technical Team",
-            href: "#contact"
+            text: "Contact Agra & Kanpur Desk",
+            href: "/contact-us"
           }}
           introDelay={2.1}
         />
       </div>
 
+      {/* About Overview */}
       <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
         <AboutCentredStatementLogos
           label="Who We Are & Why Us"
@@ -48,25 +109,16 @@ export default function HomePage() {
           facilityBadge="Agra Office Facility & Distribution Center"
           facilityAddress="Khasra No. 131 & 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP"
           items={[
-            {
-              name: "Agra Office"
-            },
-            {
-              name: "Pan India Supply"
-            },
-            {
-              name: "350+ Raw Materials"
-            },
-            {
-              name: "Customer Gratification"
-            },
-            {
-              name: "26+ Major Brands"
-            }
+            { name: "Agra Office" },
+            { name: "Kanpur Office" },
+            { name: "Pan India Supply" },
+            { name: "350+ Raw Materials" },
+            { name: "26+ Major Brands" }
           ]}
         />
       </div>
 
+      {/* Raw Materials Categories */}
       <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
         <FeaturesExpandCards
           label="Comprehensive Raw Material Solutions"
@@ -79,8 +131,8 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
               imageAlt: "Natural and synthetic rubbers, polymers raw material processing",
               cta: {
-                text: "View Polymers",
-                href: "#pricing"
+                text: "Explore Polymers",
+                href: "/raw-materials#rubbers-polymers"
               }
             },
             {
@@ -90,17 +142,17 @@ export default function HomePage() {
               imageAlt: "Pigments colorants and mineral fillers for footwear compounding",
               cta: {
                 text: "Explore Fillers",
-                href: "#pricing"
+                href: "/raw-materials#fillers-colourants"
               }
             },
             {
               label: "Curative Systems",
               title: "Curatives & Sulphur Systems",
               imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg",
-              imageAlt: "Laboratory glassware with colorful substance still life",
+              imageAlt: "Laboratory glassware with sulfur vulcanizing systems",
               cta: {
-                text: "View Curatives",
-                href: "#pricing"
+                text: "Explore Curatives",
+                href: "/raw-materials#curatives"
               }
             },
             {
@@ -109,8 +161,8 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
               imageAlt: "Plasticizers and tackifying agents processing",
               cta: {
-                text: "View Plasticizers",
-                href: "#pricing"
+                text: "Explore Plasticizers",
+                href: "/raw-materials#plasticizers"
               }
             },
             {
@@ -119,38 +171,41 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
               imageAlt: "Silicone emulsions and mold release agents lab",
               cta: {
-                text: "Inquire Mold Care",
-                href: "#contact"
+                text: "Explore Mold Release",
+                href: "/raw-materials#silicone-release"
               }
             },
             {
               label: "Speciality Additives",
               title: "Speciality Chemicals & Modifiers",
               imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg",
-              imageAlt: "Glassware arrangement with red substance",
+              imageAlt: "Specialty chemicals and blowing agents arrangement",
               cta: {
                 text: "Explore Specialty",
-                href: "#pricing"
+                href: "/raw-materials#specialty-additives"
               }
             }
           ]}
         />
       </div>
 
+      {/* Product Catalog Teaser */}
       <div id="pricing" data-webild-section="PricingTierCards" data-webild-section-id="PricingTierCards-1" data-section="pricing" data-gallery>
         <PricingTierCards
           title="Product Catalogue"
         />
       </div>
 
+      {/* Authorized Brand Partners */}
       <div id="partners" data-webild-section="PartnerLogos" data-webild-section-id="PartnerLogos-1" data-section="partners">
         <PartnerLogos
           label="Authorized Global Supply Network"
           title="Our Reliable Partners"
-          description="Direct distribution and partnership network with 26 leading national and international footwear polymer and chemical manufacturers."
+          description="Direct distribution and partnership network with 26+ leading national and international footwear polymer and chemical manufacturers."
         />
       </div>
 
+      {/* Core Business Vision */}
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
           label="Core Business Vision"
@@ -159,10 +214,66 @@ export default function HomePage() {
           role="Agra Office & Kanpur Office • Pan India Supply"
           company="Architects of What's Possible"
           avatarSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
-          avatarAlt="AS Polychem India LLP Logo"
+          avatarAlt="AS Polychem India LLP Brand Logo"
         />
       </div>
 
+      {/* Latest Technical Blog Insights Section */}
+      <section className="py-[var(--section-space)] bg-background/50 border-y border-border/30">
+        <div className="mx-auto w-[var(--container)]">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+            <div>
+              <span className="font-mono text-xs uppercase tracking-widest text-accent font-semibold block mb-2">
+                Knowledge Hub & Technical Articles
+              </span>
+              <h2 className="text-[length:var(--text-h1)] font-[family-name:var(--font-heading)] font-bold tracking-tight">
+                Latest Footwear & Chemical Insights
+              </h2>
+            </div>
+            <a href="/blog" className="btn-secondary self-start md:self-auto text-xs px-5 min-h-[2.5rem]">
+              <span className="btn-label flex items-center gap-1.5">
+                View All Articles <ArrowRight className="w-4 h-4" />
+              </span>
+            </a>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {BLOG_POSTS.slice(0, 3).map((post) => (
+              <article key={post.slug} className="card p-6 rounded-[var(--radius-card)] bg-card/60 border border-border/60 flex flex-col justify-between group">
+                <div>
+                  <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[calc(var(--radius-card)-0.25rem)] mb-4">
+                    <img
+                      src={post.imageSrc}
+                      alt={post.imageAlt}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                    <div className="absolute top-2.5 left-2.5 bg-background/90 backdrop-blur-md px-2.5 py-0.5 rounded-full text-accent font-mono text-[0.7rem] font-semibold">
+                      {post.category}
+                    </div>
+                  </div>
+
+                  <h3 className="text-base font-bold text-foreground mb-2 group-hover:text-accent transition-colors leading-snug line-clamp-2">
+                    <a href={`/blog/${post.slug}`}>{post.title}</a>
+                  </h3>
+                  <p className="text-xs text-muted-foreground line-clamp-3 mb-4 leading-relaxed">
+                    {post.excerpt}
+                  </p>
+                </div>
+
+                <div className="pt-3 border-t border-border/40 flex items-center justify-between text-[0.7rem] font-mono text-muted-foreground">
+                  <span>{post.publishDate}</span>
+                  <a href={`/blog/${post.slug}`} className="text-accent font-semibold flex items-center gap-1 hover:underline">
+                    Read More <ArrowRight className="w-3 h-3" />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Accordion */}
       <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
         <FaqLimeAccordion
           label="Footwear Industry Assistance"
@@ -172,7 +283,7 @@ export default function HomePage() {
           contactTitle="Connect directly with our chemical compounding specialists at our Agra Office or Kanpur Office for datasheets, samples, and Pan India supply inquiries."
           contactButton={{
             text: "Contact Sales & Technical Team",
-            href: "#contact"
+            href: "/contact-us"
           }}
           items={[
             {
@@ -195,6 +306,7 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Contact Section */}
       <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
         <ContactDarkFormCardTerminal
           label="Get In Touch With Us"
@@ -217,29 +329,8 @@ export default function HomePage() {
             "Curatives, Accelerators, Stearates & Stabilizers",
             "Bulk Quotation / General Inquiry"
           ]}
-          submitText="Send Raw Material Inquiry"
-          labels={{
-            name: "Full name",
-            role: "Job title / Designation",
-            phone: "Phone number (+91)",
-            email: "Work email address",
-            company: "Company / Factory name",
-            topic: "Primary product category"
-          }}
-          successText="Thank you for contacting A S POLYCHEM (INDIA) LLP. Our sales team will respond promptly."
-          sendingText="Submitting inquiry..."
-          errorText="Submission failed. Please call +91-97593-22700 or email info@aspolychem.com."
-          placeholders={{
-            name: "",
-            role: "",
-            phone: "",
-            email: "",
-            company: "",
-            topic: ""
-          }}
         />
       </div>
     </>
   );
 }
-

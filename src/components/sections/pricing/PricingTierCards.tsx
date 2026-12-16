@@ -180,8 +180,8 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
     <section id="pricing" aria-label={ariaLabel ?? title} className={cn("relative py-[var(--section-space)] text-foreground bg-background", className)}>
       <div className="mx-auto w-[var(--container)]">
         {/* Section Header */}
-        <div className="mx-auto flex max-w-[58rem] flex-col items-center text-center mb-10">
-          <p className="font-mono text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)] text-accent font-semibold flex items-center gap-2">
+        <div className="mx-auto flex max-w-[58rem] flex-col items-center text-center mb-[clamp(2.5rem,5vw,4rem)]">
+          <p className="font-mono text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)] text-muted-foreground font-semibold flex items-center gap-2">
             <span className="inline-block size-1.5 rounded-full bg-accent" />
             AS Polychem India LLP
           </p>
@@ -203,7 +203,7 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
               placeholder="Search products & categories..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full rounded-[var(--radius-button)] border-0 bg-card px-4 py-2.5 pl-10 text-sm text-foreground placeholder:text-muted-foreground/70 focus:outline-none focus:ring-1 focus:ring-accent font-sans transition-colors shadow-sm"
+              className="w-full rounded-[var(--radius-button)] border border-border bg-card px-4 py-2.5 pl-10 text-sm text-foreground placeholder:text-muted-foreground/70 focus:outline-none focus:ring-1 focus:ring-accent font-sans transition-colors shadow-sm"
             />
             {searchQuery && (
               <button
@@ -237,12 +237,12 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: slow, ease, delay: cIdx * 0.08 }}
-                className="kit-card flex flex-col rounded-[var(--radius-card)] border-0 bg-card overflow-hidden shadow-sm transition-colors"
+                className="kit-card flex flex-col rounded-[var(--radius-card)] overflow-hidden transition-colors"
               >
                 {/* Category Card Header */}
-                <div className="p-4 sm:p-5 border-0 bg-[color-mix(in_srgb,var(--card)_85%,var(--accent)_8%)] flex items-center justify-between gap-3">
+                <div className="p-4 sm:p-5 border-b border-border bg-[color-mix(in_srgb,var(--card)_85%,var(--accent)_8%)] flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-accent/15 text-accent border-0">
+                    <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-accent/15 text-accent border border-accent/20">
                       <IconComponent className="size-5" />
                     </div>
                     <div className="min-w-0">
@@ -254,7 +254,7 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                       </h3>
                     </div>
                   </div>
-                  <span className="font-mono text-[10px] sm:text-xs text-accent bg-accent/10 px-2.5 py-1 rounded-full border-0 font-semibold shrink-0">
+                  <span className="font-mono text-[10px] sm:text-xs text-accent bg-accent/10 px-2.5 py-1 rounded-full border border-accent/20 font-semibold shrink-0">
                     {filteredProducts.length} Items
                   </span>
                 </div>
@@ -263,12 +263,12 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
                 <div className="overflow-x-auto">
                   <table className="w-full text-left text-xs sm:text-sm border-collapse">
                     <thead>
-                      <tr className="border-0 bg-muted/30 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                      <tr className="border-b border-border/60 bg-muted/30 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                         <th className="py-2 px-3.5 w-12 text-center">#</th>
                         <th className="py-2 px-3.5">Product Name</th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y-0 font-sans">
+                    <tbody className="divide-y divide-border/40 font-sans">
                       {filteredProducts.map((product) => (
                         <tr key={product.id} className="hover:bg-accent/10 transition-colors group">
                           <td className="py-2 px-3.5 font-mono text-[11px] text-accent/90 font-semibold text-center align-top select-none">
@@ -296,8 +296,9 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
             href="#contact"
             className="btn-primary inline-flex items-center gap-2 py-2 px-4"
           >
-            <span className="btn-label">Request a quote</span>
-            <ArrowRight className="size-3.5" />
+            <span className="btn-label flex items-center gap-2">
+              Request a quote <ArrowRight className="size-3.5" />
+            </span>
           </a>
         </div>
       </div>
