@@ -104,7 +104,7 @@ export default function HomePage() {
           label="Who We Are & Why Us"
           title="AS POLYCHEM — Architects of What's Possible"
           description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a premier polymer raw material supplier and rubber chemicals distributor across India. With offices in Agra and Kanpur, Uttar Pradesh, we provide complete Pan India supply capabilities.\n\nFeaturing 78 listed catalogue product categories representing over 350+ specialized material grades under one roof, we serve as a one-stop solution for footwear manufacturers seeking compounding consistency, innovation, and performance.`}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png?_wi=2"
           imageAlt="A.S. POLYCHEM (INDIA) LLP Agra Office & Facility"
           facilityBadge="Agra Office Facility & Distribution Center"
           facilityAddress="Khasra No. 131 & 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP"
@@ -129,7 +129,7 @@ export default function HomePage() {
             {
               label: "Rubbers & Polymers",
               title: "Natural & Synthetic Rubbers, Polymers",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg?_wi=1",
               imageAlt: "Natural and synthetic rubbers, polymers raw material processing",
               cta: {
                 text: "Explore Polymers",
@@ -139,7 +139,7 @@ export default function HomePage() {
             {
               label: "Fillers & Colourants",
               title: "Fillers, Activators and Colourants",
-              imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/colorful-holi-powder-bowls_23-2151960779.jpg?_wi=1",
               imageAlt: "Pigments colorants and mineral fillers for footwear compounding",
               cta: {
                 text: "Explore Fillers",
@@ -149,7 +149,7 @@ export default function HomePage() {
             {
               label: "Curative Systems",
               title: "Curatives & Sulphur Systems",
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-still-life_23-2149510785.jpg?_wi=1",
               imageAlt: "Laboratory glassware with sulfur vulcanizing systems",
               cta: {
                 text: "Explore Curatives",
@@ -159,7 +159,7 @@ export default function HomePage() {
             {
               label: "Plasticizers & Oils",
               title: "Plasticizers and Tackifying Agents",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-spraying-powder-paint-from-gun_23-2149878771.jpg?_wi=1",
               imageAlt: "Plasticizers and tackifying agents processing",
               cta: {
                 text: "Explore Plasticizers",
@@ -169,7 +169,7 @@ export default function HomePage() {
             {
               label: "Silicone & Release",
               title: "Silicone Emulsions & Mold Release",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg?_wi=1",
               imageAlt: "Silicone emulsions and mold release agents lab",
               cta: {
                 text: "Explore Mold Release",
@@ -179,7 +179,7 @@ export default function HomePage() {
             {
               label: "Speciality Additives",
               title: "Speciality Chemicals & Modifiers",
-              imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/glassware-arrangement-with-red-substance_23-2148794420.jpg?_wi=1",
               imageAlt: "Specialty chemicals and blowing agents arrangement",
               cta: {
                 text: "Explore Specialty",
