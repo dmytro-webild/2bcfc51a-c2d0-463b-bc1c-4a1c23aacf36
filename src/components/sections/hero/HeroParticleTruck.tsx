@@ -156,7 +156,10 @@ const HeroParticleTruck = ({
         <div
           data-particle-anchor
           aria-hidden="true"
-          className="hidden lg:block pointer-events-none"
+          className={cn(
+            "min-h-[12rem] flex-1",
+            layout === "split" ? "mt-[clamp(1rem,3svh,2rem)] lg:mt-0 lg:h-[min(34rem,62svh)] lg:flex-none" : "order-first mb-[clamp(1.25rem,3.5svh,2.5rem)]",
+          )}
         />
       </div>
     </section>

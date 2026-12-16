@@ -6,4 +6,13 @@ export interface Route {
 
 export const routes: Route[] = [
   { path: '/', label: 'Home', pageFile: 'HomePage' },
+  { path: '/about-us', label: 'About Us', pageFile: 'AboutPage' },
+  { path: '/raw-materials', label: 'Raw Materials', pageFile: 'RawMaterialsPage' },
+  { path: '/products', label: 'Products', pageFile: 'ProductsPage' },
+  { path: '/brands-and-partners', label: 'Brands & Partners', pageFile: 'BrandsAndPartnersPage' },
+  { path: '/industries', label: 'Industries', pageFile: 'IndustriesPage' },
+  { path: '/applications', label: 'Applications', pageFile: 'ApplicationsPage' },
+  { path: '/contact-us', label: 'Contact Us', pageFile: 'ContactPage' },
+  { path: '/blog', label: 'Blog', pageFile: 'BlogPage' },
+  { path: '/blog/:slug', label: 'Blog Post', pageFile: 'BlogPostPage' },
 ];

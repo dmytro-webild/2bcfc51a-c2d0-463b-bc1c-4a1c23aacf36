@@ -1,10 +1,22 @@
-import { Outlet } from "react-router-dom";
+import { useEffect } from "react";
+import { Outlet, useLocation } from "react-router-dom";
 import NavbarGlassPlate from "@/components/navbars/NavbarGlassPlate";
 import FooterNotchReveal from "@/components/sections/footer/FooterNotchReveal";
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
 
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="lime" data-card="filled" data-pattern="grid">
+      <ScrollToTop />
       <header data-webild-section="Header">
         <NavbarGlassPlate
           brand="AS Polychem India LLP"
@@ -12,25 +24,45 @@ export default function Layout() {
           navItems={[
             {
               name: "About Us",
-              href: "#about"
+              href: "/about-us"
             },
             {
               name: "Raw Materials",
-              href: "#platform"
+              href: "/raw-materials"
             },
             {
-              name: "Product Catalog",
-              href: "#pricing"
+              name: "Products",
+              href: "/products"
             },
             {
-              name: "Partner Network",
-              href: "#partners"
+              name: "Brands & Partners",
+              href: "/brands-and-partners"
             },
             {
-              name: "Contact Team",
-              href: "#contact"
+              name: "Industries",
+              href: "/industries"
+            },
+            {
+              name: "Applications",
+              href: "/applications"
+            },
+            {
+              name: "Blog",
+              href: "/blog"
+            },
+            {
+              name: "Contact Us",
+              href: "/contact-us"
             }
           ]}
+          primaryButton={{
+            text: "Contact Team",
+            href: "/contact-us"
+          }}
+          secondaryButton={{
+            text: "Product Catalog",
+            href: "/products"
+          }}
         />
       </header>
       <main className="flex-grow" data-button="lime" data-card="filled" data-pattern="grid">
@@ -40,43 +72,47 @@ export default function Layout() {
         <FooterNotchReveal
           brand="A S POLYCHEM (INDIA) LLP"
           logoSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
-          note="Leading Supplier of Chemicals, Polymers & Raw Materials for Shoe Sole Manufacturers. Founded in 1998. 27+ years of industry expertise. We supply Pan India. Agra Office: Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP | Kanpur Office: J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022 (Uttar Pradesh State Code 09). Phones: +91-97593-22700 / +91-97593-32700. Email: info@aspolychem.com"
+          note="Leading Supplier of Chemicals, Polymers & Raw Materials for Footwear Sole Manufacturers. Founded in 1998. 27+ years of industry expertise. We supply Pan India. Agra Office: Khasra no. 131 and 132, Mohammadpur, Opp. Sikandra Site-C Flyover, Agra – 282 007, UP | Kanpur Office: J-20, Panki Site 3, Panki Industrial Area Site 3, Kanpur, Kanpur Nagar, Uttar Pradesh KANPUR 208022 (Uttar Pradesh State Code 09). Phones: +91-97593-22700 / +91-97593-32700. Email: info@aspolychem.com"
           columns={[
             {
               title: "Company",
               links: [
                 {
-                  text: "Who We Are & Why Us",
-                  href: "#about"
+                  text: "About Us & Leadership",
+                  href: "/about-us"
                 },
                 {
-                  text: "Shoe Sole Raw Materials",
-                  href: "#platform"
+                  text: "Raw Material Solutions",
+                  href: "/raw-materials"
                 },
                 {
-                  text: "Our Core Vision",
-                  href: "#testimonial-particle-road-1"
+                  text: "Complete Product Catalog (350+)",
+                  href: "/products"
+                },
+                {
+                  text: "Agra Office & Kanpur Office Desk",
+                  href: "/contact-us"
                 }
               ]
             },
             {
-              title: "Products & Support",
+              title: "Solutions & Markets",
               links: [
                 {
-                  text: "26+ Authorized Brands",
-                  href: "#pricing"
+                  text: "Target Industries Served",
+                  href: "/industries"
                 },
                 {
-                  text: "Global Partner Network",
-                  href: "#partners"
+                  text: "Footwear Compounding Applications",
+                  href: "/applications"
                 },
                 {
-                  text: "Footwear Industry FAQ",
-                  href: "#faq-lime-accordion-1"
+                  text: "26+ Authorized Brand Partners",
+                  href: "/brands-and-partners"
                 },
                 {
-                  text: "Contact Sales & Technical Desk",
-                  href: "#contact"
+                  text: "Technical Compounding Blog",
+                  href: "/blog"
                 }
               ]
             }
@@ -102,4 +138,3 @@ export default function Layout() {
     </div>
   );
 }
-
