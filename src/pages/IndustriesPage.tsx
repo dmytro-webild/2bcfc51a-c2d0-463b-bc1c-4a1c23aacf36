@@ -42,7 +42,7 @@ export default function IndustriesPage() {
       icon: Footprints,
       title: "1. Footwear & Shoe Sole Manufacturing",
       tagline: "Core Focus Sector (TPR, EVA, Rubber, PU, PVC)",
-      description: "As our core specialization since 1998, we supply over 350+ raw materials tailored specifically for footwear sole molders, compression sheet pressers, and unit sole manufacturers across Pan India.",
+      description: "As our core specialization since 1998, we supply 78 core product categories covering 350+ material grades tailored specifically for footwear sole molders, compression sheet pressers, and unit sole manufacturers across Pan India.",
       materials: ["Natural & Synthetic Rubbers (SBR, PBR, NBR)", "EVA 18% / 28% & POE 8150/8200", "Polyurethane (PU) Systems", "Pass Microns Anti-Moisture Powder", "Silicone Emulsions & Mold Release Sprays"]
     },
     {

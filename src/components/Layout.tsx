@@ -86,7 +86,7 @@ export default function Layout() {
                   href: "/raw-materials"
                 },
                 {
-                  text: "Complete Product Catalog (350+)",
+                  text: "Product Catalog (78 Core / 350+ Grades)",
                   href: "/products"
                 },
                 {

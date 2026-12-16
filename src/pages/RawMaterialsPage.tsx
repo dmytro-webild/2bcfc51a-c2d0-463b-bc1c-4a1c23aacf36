@@ -170,10 +170,10 @@ export default function RawMaterialsPage() {
   return (
     <>
       <SEO
-        title="Footwear Raw Materials & Chemical Compounds | AS Polychem"
-        description="Explore AS Polychem's comprehensive raw material range for footwear sole manufacturing: Rubbers, Polymers, Fillers, Curatives, Plasticizers, Silicone Emulsions & Specialty Additives."
+        title="Polymer Raw Material Supplier & Rubber Chemicals Distributor | AS Polychem"
+        description="India's leading polymer raw material supplier & rubber chemicals distributor: EVA compound supplier India, SBR rubber, TPU, NBR, EPDM, Carbon black, Zinc oxide, Precipitated silica & PVC resin."
         canonical="https://aspolychem.org/raw-materials"
-        keywords="footwear raw materials, rubber compounds, SBR, PBR, EVA 18%, POE, calcium carbonate, Pass Microns anti moisture, precipitated silica, blowing agents, AS Polychem"
+        keywords="EVA compound supplier India, SBR rubber supplier India, TPU supplier India, NBR rubber supplier, EPDM rubber distributor India, Carbon black supplier India, Zinc oxide supplier India, Precipitated silica supplier, PVC resin supplier India, Polymer raw material supplier India, Rubber chemicals distributor India, AS Polychem raw materials"
         schema={schema}
       />
 
@@ -181,17 +181,17 @@ export default function RawMaterialsPage() {
       <section className="relative pt-[clamp(6rem,14svh,8rem)] pb-[clamp(2.5rem,5vw,4rem)] bg-background text-foreground border-b border-border/40">
         <div className="mx-auto w-[var(--container)] flex flex-col items-start">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent font-mono text-xs font-semibold uppercase tracking-wider mb-4">
-            <span>350+ Raw Materials • Pan India Supply</span>
+            <span>78 Catalogue Products • 350+ Material Grades • Pan India Supply</span>
           </div>
           <h1 className="text-[length:min(var(--text-display),10vw)] font-[family-name:var(--font-heading)] font-bold leading-[1.02] tracking-tight max-w-[16em]">
-            Comprehensive Footwear Raw Material Solutions
+            Polymer Raw Material & Rubber Chemicals Solutions
           </h1>
           <p className="mt-5 max-w-[44rem] text-[length:var(--text-body-lg)] leading-relaxed text-muted-foreground text-pretty">
-            AS Polychem supplies complete raw material portfolios to footwear compounders and sole manufacturers across Pan India. Explore our 6 core chemical and polymer divisions below.
+            AS Polychem supplies complete raw material portfolios to footwear compounders and rubber processors across Pan India. Featuring <strong className="text-foreground">78 listed catalogue product categories</strong> representing <strong className="text-foreground">350+ specialized material grades and formulations</strong>.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a href="/products" className="btn-primary min-h-[3rem] px-6">
-              <span className="btn-label">View 350+ Product Catalogue</span>
+              <span className="btn-label">View 78 Product Catalogue</span>
             </a>
             <a href="/contact-us" className="btn-secondary min-h-[3rem] px-6">
               <span className="btn-label">Request Technical Datasheets</span>

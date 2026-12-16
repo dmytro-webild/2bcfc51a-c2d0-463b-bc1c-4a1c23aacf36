@@ -64,10 +64,10 @@ export default function HomePage() {
   return (
     <>
       <SEO
-        title="AS Polychem | Footwear Polymer, Rubber & Chemical Raw Materials Supplier"
-        description="AS Polychem India LLP is a leading Pan India B2B supplier of footwear raw materials, natural & synthetic rubbers, EVA, POE, PU systems, and 350+ specialty chemicals. Est. 1998."
+        title="AS Polychem | Polymer Raw Material Supplier & Rubber Chemicals Distributor India"
+        description="AS Polychem India LLP is a leading Pan India B2B polymer raw material supplier & rubber chemicals distributor. SBR rubber, EVA compound, TPU, NBR, EPDM, Carbon Black, Zinc Oxide, Silica & 350+ materials across 78 catalogue products."
         canonical="https://aspolychem.org/"
-        keywords="footwear chemical supplier, rubber distributor India, EVA compound, PU systems, SBR, PBR, NBR, calcium carbonate, anti moisture powder, AS Polychem Agra, AS Polychem Kanpur"
+        keywords="EVA compound supplier India, SBR rubber supplier India, TPU supplier India, NBR rubber supplier, EPDM rubber distributor India, Carbon black supplier India, Zinc oxide supplier India, Precipitated silica supplier, PVC resin supplier India, Polymer raw material supplier India, Rubber chemicals distributor India, footwear chemical supplier, AS Polychem Agra, AS Polychem Kanpur"
         schema={schema}
       />
 
@@ -83,11 +83,11 @@ export default function HomePage() {
       {/* Hero Section */}
       <div id="home" data-webild-section="HeroParticleTruck" data-webild-section-id="HeroParticleTruck-1" data-section="home" data-scene>
         <HeroParticleTruck
-          label="Est. 1998 • Agra Office & Kanpur Office • Pan India Supply • 27+ Years Industry Expertise"
-          title="Footwear Chemical & Polymer Raw Materials"
-          description="AS Polychem India LLP is a leading supplier of high-quality polymers, rubbers, PU systems, and specialty chemical compounds powering durable, comfortable, and high-performance shoe soles nationwide across Pan India."
+          label="Est. 1998 • Agra Office & Kanpur Office • Pan India Supply • 27+ Years Industry Leadership"
+          title="Polymer Raw Material Supplier & Rubber Chemicals Distributor India"
+          description="AS Polychem India LLP is a leading supplier of SBR rubber, EVA compounds, TPU, NBR, EPDM, Carbon Black, Zinc Oxide, Precipitated Silica, and 350+ material grades across 78 core catalogue products powering shoe sole manufacturers nationwide across Pan India."
           primaryButton={{
-            text: "Browse Product Catalog",
+            text: "Browse 78 Product Categories",
             href: "/products"
           }}
           secondaryButton={{
@@ -103,7 +103,7 @@ export default function HomePage() {
         <AboutCentredStatementLogos
           label="Who We Are & Why Us"
           title="AS POLYCHEM — Architects of What's Possible"
-          description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a trusted name among shoe sole manufacturers across India. With offices in Agra and Kanpur, Uttar Pradesh, we specialize in supplying high-quality chemicals, polymers, and raw materials for the footwear industry with complete Pan India supply capabilities.\n\nWith over 350 chemicals available under one roof, we serve as a one-stop solution for manufacturers seeking consistency, innovation, and performance in their raw materials. Our success is built on honesty, strong customer relations, and timely delivery.`}
+          description={`Founded in 1998 by Mr. Anoop Agarwal, A S POLYCHEM (INDIA) LLP has established itself as a premier polymer raw material supplier and rubber chemicals distributor across India. With offices in Agra and Kanpur, Uttar Pradesh, we provide complete Pan India supply capabilities.\n\nFeaturing 78 listed catalogue product categories representing over 350+ specialized material grades under one roof, we serve as a one-stop solution for footwear manufacturers seeking compounding consistency, innovation, and performance.`}
           imageSrc="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796852391855-s9twixsi.png"
           imageAlt="A.S. POLYCHEM (INDIA) LLP Agra Office & Facility"
           facilityBadge="Agra Office Facility & Distribution Center"
@@ -112,7 +112,8 @@ export default function HomePage() {
             { name: "Agra Office" },
             { name: "Kanpur Office" },
             { name: "Pan India Supply" },
-            { name: "350+ Raw Materials" },
+            { name: "78 Catalogue Products" },
+            { name: "350+ Material Grades" },
             { name: "26+ Major Brands" }
           ]}
         />
