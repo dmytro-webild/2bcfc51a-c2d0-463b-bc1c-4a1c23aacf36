@@ -189,8 +189,8 @@ const PricingTierCards = ({ title = "Product Catalogue", ariaLabel, className }:
             text={title}
             className="mt-[clamp(0.75rem,1.4vw,1.25rem)] max-w-[20em] text-balance text-center text-[length:var(--text-h1)] leading-none tracking-[-0.05em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]"
           />
-          <p className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[40rem] text-pretty text-[length:var(--text-body)] leading-[1.4] tracking-[0.02em] text-muted-foreground">
-            Official catalogue featuring {totalProducts} raw materials across 6 specialized chemical categories.
+          <p className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[42rem] text-pretty text-[length:var(--text-body)] leading-[1.4] tracking-[0.02em] text-muted-foreground">
+            Official catalogue featuring <strong className="text-foreground">{totalProducts} listed core products</strong> across 6 specialized chemical categories, encompassing over <strong className="text-foreground">350+ total material grades</strong>, custom chemical formulations, and processing auxiliaries under one roof.
           </p>
 
           {/* Search Box */}

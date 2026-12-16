@@ -46,10 +46,10 @@ export default function ProductsPage() {
   return (
     <>
       <SEO
-        title="Product Catalog | 350+ Footwear Polymers & Specialty Chemicals | AS Polychem"
-        description="Search and filter 350+ footwear chemical raw materials, rubbers, EVA, POE, PU systems, blowing agents, and fillers supplied by AS Polychem across Pan India."
+        title="Product Catalog | 78 Core Products & 350+ Grades | AS Polychem"
+        description="Search 78 listed catalogue products & 350+ material grades: EVA compound supplier India, SBR rubber, TPU, NBR, EPDM, Carbon black, Zinc oxide, Precipitated silica & PVC resin."
         canonical="https://aspolychem.org/products"
-        keywords="AS Polychem products, footwear chemical catalog, SBR, PBR, EVA compound, calcium carbonate, Pass Microns anti moisture, silicone release agent, footwear polymer search"
+        keywords="EVA compound supplier India, SBR rubber supplier India, TPU supplier India, NBR rubber supplier, EPDM rubber distributor India, Carbon black supplier India, Zinc oxide supplier India, Precipitated silica supplier, PVC resin supplier India, Polymer raw material supplier India, Rubber chemicals distributor India, AS Polychem catalogue"
         schema={schema}
       />
 
@@ -58,20 +58,20 @@ export default function ProductsPage() {
         <div className="mx-auto w-[var(--container)] flex flex-col items-start">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent font-mono text-xs font-semibold uppercase tracking-wider mb-4">
             <Package className="w-4 h-4" />
-            <span>350+ Products Available Under One Roof</span>
+            <span>78 Core Catalogue Products • 350+ Material Grades</span>
           </div>
           <h1 className="text-[length:min(var(--text-display),10vw)] font-[family-name:var(--font-heading)] font-bold leading-[1.02] tracking-tight max-w-[16em]">
-            AS Polychem Complete B2B Product Catalog
+            AS Polychem B2B Product & Chemical Catalog
           </h1>
           <p className="mt-5 max-w-[44rem] text-[length:var(--text-body-lg)] leading-relaxed text-muted-foreground text-pretty">
-            Search, filter, and inspect over 350+ high-grade polymers, natural & synthetic rubbers, pigments, curative agents, and processing auxiliaries for footwear sole manufacturing.
+            Search, filter, and inspect our <strong className="text-foreground">78 listed core catalogue products</strong> across 6 chemical categories, representing over <strong className="text-foreground">350+ specialized material grades and formulations</strong>. As a premier EVA compound supplier in India, SBR rubber supplier, TPU supplier, NBR rubber supplier, EPDM rubber distributor, Carbon black supplier, Zinc oxide supplier, Precipitated silica supplier, and PVC resin supplier, we provide seamless Pan India distribution from our Agra and Kanpur hubs.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-6 text-xs font-mono text-muted-foreground">
             <span className="flex items-center gap-2">
               <CheckCircle className="w-4 h-4 text-accent" /> Pan India Supply
             </span>
             <span className="flex items-center gap-2">
-              <CheckCircle className="w-4 h-4 text-accent" /> Agra & Kanpur Distribution Hubs
+              <CheckCircle className="w-4 h-4 text-accent" /> Agra Office & Kanpur Office
             </span>
             <span className="flex items-center gap-2">
               <CheckCircle className="w-4 h-4 text-accent" /> 26+ Authorized Global Brands

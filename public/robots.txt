@@ -1,0 +1,13 @@
+# https://aspolychem.org/robots.txt
+# AS Polychem (India) LLP - Robots Instructions
+
+User-agent: *
+Allow: /
+
+# Private/administrative paths
+Disallow: /__webild/
+Disallow: /admin/
+Disallow: /private/
+
+# XML Sitemap Location
+Sitemap: https://aspolychem.org/sitemap.xml
