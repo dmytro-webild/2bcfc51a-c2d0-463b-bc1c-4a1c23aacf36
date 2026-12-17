@@ -152,11 +152,11 @@ export default function AboutPage() {
                 </div>
                 <h3 className="text-base font-bold text-foreground font-[family-name:var(--font-heading)] mb-2">EVA Compounds & Polymers</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  Leading <strong className="text-foreground font-semibold">EVA compound supplier India</strong> providing EVA 18%, EVA 28%, POE 8150/8200 modifiers, TPU granules, and TPR compounds.
+                  Leading <strong className="text-foreground font-semibold">EVA compound supplier India</strong> providing EVA with 18% VA, EVA with 28% VA, POE 8150/8200 modifiers, TPU granules, and TPR compounds.
                 </p>
               </div>
               <ul className="mt-4 pt-4 border-t border-border/60 text-xs font-mono text-muted-foreground space-y-1.5">
-                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0" /> EVA 18% & EVA 28% Compounds</li>
+                <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0" /> EVA with 18% VA & EVA with 28% VA Compounds</li>
                 <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0" /> POE Bounce Modifiers & SBS</li>
                 <li className="flex items-center gap-2"><CheckCircle2 className="w-3.5 h-3.5 text-accent shrink-0" /> TPU Granules & TPR Soles</li>
               </ul>

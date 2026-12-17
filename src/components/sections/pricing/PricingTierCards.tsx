@@ -34,12 +34,12 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
       { id: "04", name: "NBR" },
       { id: "05", name: "EPDM" },
       { id: "06", name: "Butyl Rubber" },
-      { id: "07", name: "Poly olefin elastomers (POE)" },
+      { id: "07", name: "Polyolefin Elastomers (POE)" },
       { id: "08", name: "Silicone Rubber" },
       { id: "09", name: "TPR, TPU, TPE" },
       { id: "10", name: "HIPS, GPPS, ABS" },
       { id: "11", name: "SBS (DRY & TRANSPARENT)" },
-      { id: "12", name: "EVA 18% / EVA 28%" },
+      { id: "12", name: "EVA with 18% VA / EVA with 28% VA" },
       { id: "13", name: "EVA COMPOUND" },
       { id: "14", name: "PVC COMPOUND" },
       { id: "15", name: "PVC Resin" }
@@ -67,7 +67,7 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
       { id: "29", name: "Magnesium Oxide" },
       { id: "30", name: "Titanium Dioxide" },
       { id: "31", name: "Paraffin Wax" },
-      { id: "32", name: "M.C Wax" },
+      { id: "32", name: "Microcrystalline Wax" },
       { id: "33", name: "Carbon Black (Masterbatch)" },
       { id: "34", name: "Colors /Pigments" }
     ]
@@ -92,7 +92,7 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
       { id: "46", name: "Mercure F" },
       { id: "47", name: "TMQ" },
       { id: "48", name: "SP" },
-      { id: "49", name: "Mertard PVI" },
+      { id: "49", name: "Retarder PVI" },
       { id: "50", name: "Mernox 445" },
       { id: "51", name: "MernoX CPL" }
     ]
