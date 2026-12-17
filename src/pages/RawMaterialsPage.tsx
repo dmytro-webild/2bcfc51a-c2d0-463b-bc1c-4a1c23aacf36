@@ -37,7 +37,7 @@ export default function RawMaterialsPage() {
         {
           "@type": "ListItem",
           "position": 5,
-          "name": "Silicone Emulsions & Mold Release Agents (Wacker Silicone, Mold Cleaners)",
+          "name": "Silicone Emulsions & Mould Release Agents (Wacker Silicone, Mould Cleaners)",
           "url": "https://aspolychem.org/raw-materials#silicone-release"
         },
         {
@@ -139,16 +139,16 @@ export default function RawMaterialsPage() {
     {
       id: "silicone-release",
       icon: Sparkles,
-      title: "5. Silicone Emulsions & Mold Release Systems",
-      tagline: "Eco-friendly mold care, release sprays & mold cleaners",
+      title: "5. Silicone Emulsions & Mould Release Systems",
+      tagline: "Eco-friendly mould care, release sprays & mould cleaners",
       items: [
         "Water-Based Silicone Emulsions (35% & 60% Concentration)",
         "Wacker High-Performance Silicone Fluids",
-        "Sacrificial & Semi-Permanent Mold Release Sprays",
-        "Industrial Mold Cleaners & Degreasers",
+        "Sacrificial & Semi-Permanent Mould Release Sprays",
+        "Industrial Mould Cleaners & Degreasers",
         "Anti-Tack Emulsions & Slab Dip Compounds"
       ],
-      description: "Efficient demolding agent formulations extend mold life, eliminate pattern tearing, prevent heavy mold buildup, and produce immaculate surface finishes on EVA, PU, and TPR soles."
+      description: "Efficient demolding agent formulations extend mould life, eliminate pattern tearing, prevent heavy mould buildup, and produce immaculate surface finishes on EVA, PU, and TPR soles."
     },
     {
       id: "specialty-additives",
@@ -248,11 +248,11 @@ export default function RawMaterialsPage() {
           },
           {
             label: "Silicone & Release",
-            title: "Silicone Emulsions & Mold Release",
+            title: "Silicone Emulsions & Mould Release",
             imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg?_wi=2",
-            imageAlt: "Silicone emulsions and mold release agents lab",
+            imageAlt: "Silicone emulsions and mould release agents lab",
             cta: {
-              text: "Explore Mold Release",
+              text: "Explore Mould Release",
               href: "#silicone-release"
             }
           },

@@ -167,7 +167,7 @@ export default function ContactPage() {
         items={[
           {
             title: "What raw materials does AS Polychem supply for footwear manufacturing?",
-            description: "We supply 78 core product categories covering 350+ material grades for footwear soles, including Natural & Synthetic Rubbers (SBR, PBR, NBR), EVA, POE, SBS, PU Systems, Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Blowing Agents, Silicone Emulsions, Mold Release Agents, Mold Cleaners, Zinc Stearates, Stearic Acid, Stabilizers, and Cork Powder/Granules."
+            description: "We supply 78 core product categories covering 350+ material grades for footwear soles, including Natural & Synthetic Rubbers (SBR, PBR, NBR), EVA, POE, SBS, PU Systems, Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Blowing Agents, Silicone Emulsions, Mould Release Agents, Mould Cleaners, Zinc Stearates, Stearic Acid, Stabilizers, and Cork Powder/Granules."
           },
           {
             title: "Which top brands and manufacturers do you represent?",

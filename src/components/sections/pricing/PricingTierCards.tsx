@@ -35,7 +35,7 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
       { id: "05", name: "EPDM" },
       { id: "06", name: "Butyl Rubber" },
       { id: "07", name: "Poly olefin elastomers (POE)" },
-      { id: "08", name: "Silicon Rubber" },
+      { id: "08", name: "Silicone Rubber" },
       { id: "09", name: "TPR, TPU, TPE" },
       { id: "10", name: "HIPS, GPPS, ABS" },
       { id: "11", name: "SBS (DRY & TRANSPARENT)" },
@@ -116,7 +116,7 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
   {
     id: "cat-5",
     number: "05",
-    title: "SILICONE EMULSION, MOLD RELEASE AGENT AND MOLD CLEANERS",
+    title: "SILICONE EMULSION, MOULD RELEASE AGENTS AND MOULD CLEANERS",
     icon: Sparkles,
     products: [
       { id: "60", name: "Silicone - HS" },
@@ -124,12 +124,12 @@ const CATALOGUE_CATEGORIES: CategoryCard[] = [
       { id: "62", name: "Silicone - E41 M" },
       { id: "63", name: "Silicone - E83F" },
       { id: "64", name: "PU Mould Release Agent" },
-      { id: "65", name: "Silicon E40" },
+      { id: "65", name: "Silicone E40" },
       { id: "66", name: "Silicone Fluid 350" },
       { id: "67", name: "Silicone Fluid 1000" },
       { id: "68", name: "Silicone Gum" },
       { id: "69", name: "Liquid Anti Tack" },
-      { id: "70", name: "Mold Release Agent" }
+      { id: "70", name: "Mould Release Agent" }
     ]
   },
   {

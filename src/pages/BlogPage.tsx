@@ -47,9 +47,9 @@ export default function BlogPage() {
     <>
       <SEO
         title="Footwear Chemical Compounding Blog & Technical Insights | AS Polychem"
-        description="Read expert technical guides on footwear raw material selection, rubber compounding, EVA vs. TPR comparison, anti-moisture additives, and mold release optimization."
+        description="Read expert technical guides on footwear raw material selection, rubber compounding, EVA vs. TPR comparison, anti-moisture additives, and mould release optimization."
         canonical="https://aspolychem.org/blog"
-        keywords="footwear chemical blog, rubber compounding guide, EVA vs TPR sole comparison, Pass Microns anti moisture, silicone mold release, AS Polychem insights"
+        keywords="footwear chemical blog, rubber compounding guide, EVA vs TPR sole comparison, Pass Microns anti moisture, silicone mould release, AS Polychem insights"
         schema={schema}
       />
 

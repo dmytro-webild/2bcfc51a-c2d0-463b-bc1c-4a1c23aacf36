@@ -230,7 +230,7 @@ export default function AboutPage() {
                 </div>
                 <h3 className="text-base font-bold text-foreground font-[family-name:var(--font-heading)] mb-2">Our Approach to Customer Relationships</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  We prioritize Customer Gratification over short-term sales. Every compounding requirement is handled with complete commercial honesty, clear lead times, and dedicated account support.
+                  We prioritize Customer Satisfaction over short-term sales. Every compounding requirement is handled with complete commercial honesty, clear lead times, and dedicated account support.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-border/40 font-mono text-[0.7rem] text-accent font-semibold">
@@ -294,7 +294,7 @@ export default function AboutPage() {
                 </div>
                 <h3 className="text-base font-bold text-foreground font-[family-name:var(--font-heading)] mb-2">How We Help Manufacturers</h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  We lower unit production costs by optimizing filler-polymer ratios, reducing mold reject rates with desiccant additives, and providing single-invoice one-stop procurement.
+                  We lower unit production costs by optimizing filler-polymer ratios, reducing mould reject rates with desiccant additives, and providing single-invoice one-stop procurement.
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-border/40 font-mono text-[0.7rem] text-accent font-semibold">
@@ -324,7 +324,7 @@ export default function AboutPage() {
       {/* PHILOSOPHY BANNER */}
       <TestimonialParticleRoad
         label="Our Core Business Philosophy"
-        quote="At the heart of everything we do lies one core belief — Customer Gratification. Every decision, every innovation, and every technical recommendation is designed to create real value and long-term satisfaction for our footwear manufacturing partners."
+        quote="At the heart of everything we do lies one core belief — Customer Satisfaction. Every decision, every innovation, and every technical recommendation is designed to create real value and long-term satisfaction for our footwear manufacturing partners."
         name="A S POLYCHEM (INDIA) LLP"
         role="Agra Office & Kanpur Office • Pan India Supply"
         company="Architects of What's Possible"
