@@ -53,7 +53,7 @@ const defaultHints: Record<FieldKey, string> = {
   phone: "Your phone / WhatsApp number",
   email: "",
   company: "Your company name",
-  product: "e.g. EVA 18%, SBR 1502, Carbon Black, Pass Microns",
+  product: "e.g. EVA with 18% VA, SBR 1502, Carbon Black, Pass Microns",
   quantity: "e.g. 5 Metric Tons / 20 Bags",
   topic: "Specify Shore A hardness, melt flow index, or delivery details (Agra / Kanpur / Pan India)",
 };

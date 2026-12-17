@@ -79,7 +79,7 @@ export default function RawMaterialsPage() {
         "Styrene Butadiene Rubber (SBR 1502 / SBR 1712)",
         "Polybutadiene Rubber (PBR 1220)",
         "Nitrile Rubber (NBR 3305 / NBR 3345)",
-        "Ethylene Vinyl Acetate (EVA 18% & EVA 28% Content)",
+        "Ethylene Vinyl Acetate (EVA with 18% VA & EVA with 28% VA Content)",
         "Polyolefin Elastomers (POE 8150 / POE 8200)",
         "Styrene-Butadiene-Styrene Block Copolymers (SBS Dry & Transparent)",
         "TPR, TPU & TPE Ready-to-Mold Compounds",
@@ -117,7 +117,7 @@ export default function RawMaterialsPage() {
         "Accelerators: MBT, MBTS, CBS, TBBS, TMTD, DPG",
         "Secondary Accelerators: ZDEC, ZMBT, Mercure F",
         "Antioxidants & Anti-Ozonants: TMQ, SP, Mernox 445, MernoX CPL",
-        "Retarders: Mertard PVI"
+        "Retarders: Retarder PVI"
       ],
       description: "Precise cross-linking systems guarantee consistent state of cure, rapid press cycle times, and high temperature endurance while preventing bloom and premature scorch during extrusion."
     },

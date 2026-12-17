@@ -18,7 +18,7 @@ export default function FootwearManufacturingPage() {
       "@context": "https://schema.org",
       "@type": "TechArticle",
       "name": "Footwear Sole Manufacturing Raw Materials & Polymers | AS Polychem",
-      "description": "Leading supply of EVA 18%/28%, POE, TPR compounds, TPU granules, PU systems, Pass Microns Anti-Moisture Powder, and silicone mould release agents for shoe sole moulders across India.",
+      "description": "Leading supply of EVA with 18% VA / 28% VA, POE, TPR compounds, TPU granules, PU systems, Pass Microns Anti-Moisture Powder, and silicone mould release agents for shoe sole moulders across India.",
       "url": "https://aspolychem.org/industries/footwear-manufacturing"
     },
     {
@@ -81,7 +81,7 @@ export default function FootwearManufacturingPage() {
     <>
       <SEO
         title="Footwear Sole Manufacturing Raw Materials | EVA, TPR, PU & Rubber | AS Polychem"
-        description="Premier supplier of footwear raw materials in India: EVA 18%/28%, POE modifiers, TPR, TPU, PU systems, Pass Microns Anti-Moisture Powder, and Silicone release emulsions. Agra & Kanpur."
+        description="Premier supplier of footwear raw materials in India: EVA with 18% VA / 28% VA, POE modifiers, TPR, TPU, PU systems, Pass Microns Anti-Moisture Powder, and Silicone release emulsions. Agra & Kanpur."
         canonical="https://aspolychem.org/industries/footwear-manufacturing"
         keywords="Footwear raw materials supplier India, EVA compound supplier India, TPR supplier India, TPU supplier India, Pass Microns anti moisture powder, footwear chemical distributor, AS Polychem footwear"
         schema={schema}

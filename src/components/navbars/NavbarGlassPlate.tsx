@@ -34,14 +34,14 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
         transition={{ duration: 1, ease: EXPO_OUT, delay: 0.2 }}
         className="fixed inset-x-0 top-[1.5625rem] z-50 flex justify-center px-[var(--gutter)] lg:top-[2.875rem]"
       >
-        <div className="flex w-full max-w-[58.75rem] items-center justify-between gap-[clamp(0.75rem,1.6vw,1.5rem)] rounded-[var(--radius)] bg-deep/30 p-[0.5rem] pl-[1rem] text-deep-foreground backdrop-blur-[30px] lg:p-[1.125rem]">
+        <div className="flex w-full max-w-[76rem] items-center justify-between gap-[clamp(0.5rem,1.2vw,1.25rem)] rounded-[var(--radius)] bg-deep/40 p-[0.5rem] pl-[0.875rem] text-deep-foreground backdrop-blur-[30px] lg:p-[0.75rem] lg:px-[1.25rem]">
           <a href="/" className="flex min-w-0 shrink-0 items-center gap-[0.625rem]">
             {logoSrc ? (
               <div className="flex items-center gap-[0.625rem]">
                 <div className="flex h-[2.2rem] items-center justify-center rounded-lg bg-white px-1.5 py-1 shadow-sm">
                   <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-full w-auto object-contain" />
                 </div>
-                <span className="hidden font-mono text-[length:var(--text-body)] font-bold tracking-tight text-white sm:inline-block">
+                <span className="hidden font-mono text-sm font-bold tracking-tight text-white sm:inline-block">
                   AS POLYCHEM
                 </span>
               </div>
@@ -51,10 +51,10 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
           </a>
 
           {navItems.length > 0 && (
-            <ul className="hidden min-w-0 items-center gap-[clamp(1rem,1.6vw,1.5rem)] min-[94.5rem]:flex">
+            <ul className="hidden min-w-0 items-center gap-3 lg:flex xl:gap-5">
               {navItems.map((item, i) => (
                 <li key={`${i}-${item.href}`}>
-                  <a href={item.href} className="whitespace-nowrap text-[length:var(--text-small)] font-[450] leading-none transition-colors duration-300 hover:text-accent">
+                  <a href={item.href} className="whitespace-nowrap text-xs xl:text-sm font-medium leading-none transition-colors duration-300 hover:text-accent text-white/90">
                     {item.name}
                   </a>
                 </li>
@@ -62,14 +62,14 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             </ul>
           )}
 
-          <div className="flex shrink-0 items-center gap-[0.375rem]">
+          <div className="flex shrink-0 items-center gap-[0.5rem] pl-2 lg:pl-3 lg:border-l lg:border-white/15">
             {primaryButton && (
-              <a href={primaryButton.href} className="btn-primary hidden min-h-[2.625rem] px-[1.125rem] sm:inline-flex">
+              <a href={primaryButton.href} className="btn-primary min-h-[2.375rem] px-3.5 text-xs font-semibold sm:inline-flex shrink-0">
                 <p className="btn-label">{primaryButton.text}</p>
               </a>
             )}
             {secondaryButton && (
-              <a href={secondaryButton.href} className="btn-secondary hidden min-h-[2.625rem] bg-background px-[1.125rem] min-[94.5rem]:inline-flex">
+              <a href={secondaryButton.href} className="btn-secondary hidden min-h-[2.375rem] bg-background px-3.5 text-xs font-semibold xl:inline-flex shrink-0">
                 <p className="btn-label">{secondaryButton.text}</p>
               </a>
             )}
@@ -78,7 +78,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
               aria-expanded={open}
               aria-label={open ? (closeText || "Close") : (menuText || "Menu")}
               onClick={() => setOpen((value) => !value)}
-              className={`flex size-[3rem] flex-col items-center justify-center gap-[0.3rem] rounded-[var(--radius)] bg-deep/30 min-[94.5rem]:hidden ${primaryButton ? "sm:size-[2.625rem]" : ""}`}
+              className={`flex size-[2.5rem] flex-col items-center justify-center gap-[0.3rem] rounded-[var(--radius)] bg-deep/30 lg:hidden`}
             >
               <div aria-hidden="true" className={`h-px w-[1.1rem] bg-current transition-transform duration-300 ${open ? "translate-y-[calc(0.15rem+0.5px)] rotate-45" : ""}`} />
               <div aria-hidden="true" className={`h-px w-[1.1rem] bg-current transition-transform duration-300 ${open ? "-translate-y-[calc(0.15rem+0.5px)] -rotate-45" : ""}`} />
@@ -96,7 +96,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4 }}
             onClick={() => setOpen(false)}
-            className="fixed inset-0 z-[60] bg-deep/30 min-[94.5rem]:hidden"
+            className="fixed inset-0 z-[60] bg-deep/30 lg:hidden"
           />
         )}
         {open && (
@@ -110,7 +110,7 @@ const NavbarGlassPlate = ({ brand, logoSrc, navItems, primaryButton, secondaryBu
             animate={reduce ? { opacity: 1 } : { x: "0%" }}
             exit={reduce ? { opacity: 0 } : { x: "100%" }}
             transition={{ duration: 0.8, ease: EXPO_OUT }}
-            className="fixed inset-y-0 right-0 z-[70] flex w-[min(100%,26rem)] flex-col bg-deep/30 p-[var(--gutter)] pt-[1.5625rem] text-deep-foreground backdrop-blur-[30px] min-[94.5rem]:hidden"
+            className="fixed inset-y-0 right-0 z-[70] flex w-[min(100%,26rem)] flex-col bg-deep/30 p-[var(--gutter)] pt-[1.5625rem] text-deep-foreground backdrop-blur-[30px] lg:hidden"
           >
             <div className="flex justify-end">
               <button type="button" onClick={() => setOpen(false)} aria-label={closeText || "Close"} className={`flex size-[3rem] items-center justify-center rounded-[var(--radius)] bg-deep/30 ${primaryButton ? "sm:size-[2.625rem]" : ""}`}>

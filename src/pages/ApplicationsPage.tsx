@@ -50,9 +50,9 @@ export default function ApplicationsPage() {
       icon: Layers,
       title: "2. Microcellular EVA Foamed Midsoles & Soles",
       tagline: "Athletic, running & comfort footwear midsoles",
-      description: "Cross-linked EVA foam formulations using EVA 18% or EVA 28% blended with Polyolefin Elastomers (POE) deliver feather-light cushioning, low compression set, and high energy return.",
+      description: "Cross-linked EVA foam formulations using EVA with 18% VA or EVA with 28% VA blended with Polyolefin Elastomers (POE) deliver feather-light cushioning, low compression set, and high energy return.",
       keyStats: "Density: 0.15–0.35 g/cm³ | High Bounce Resilience | Low Shrinkage",
-      recommended: ["EVA 18% & EVA 28%", "POE 8150 / POE 8200", "ADC Blowing Agent", "Zinc Stearate & Stearic Acid"]
+      recommended: ["EVA with 18% VA & EVA with 28% VA", "POE 8150 / POE 8200", "ADC Blowing Agent", "Zinc Stearate & Stearic Acid"]
     },
     {
       icon: Award,
@@ -76,7 +76,7 @@ export default function ApplicationsPage() {
       tagline: "Slipper sheets, sandals & beachwear soles",
       description: "Expanded foam sheets produced via compression press lines utilizing precise blowing agent activation and anti-moisture desiccant powder to guarantee pinhole-free smooth skin surfaces.",
       keyStats: "Pinhole-Free Surface | Consistent Thickness | Bright Color Pigmentation",
-      recommended: ["EVA 18%", "Pass Microns Anti-Moisture Powder", "DNPT / ADC Blowing Agents", "Color Masterbatches"]
+      recommended: ["EVA with 18% VA", "Pass Microns Anti-Moisture Powder", "DNPT / ADC Blowing Agents", "Color Masterbatches"]
     }
   ];
 

@@ -32,7 +32,7 @@ export const BLOG_POSTS: BlogPost[] = [
     authorTitle: "Polymer Engineering Desk",
     imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894570.jpg",
     imageAlt: "EVA compound granules and microcellular foam sole testing",
-    tags: ["EVA Compound", "EVA 18%", "EVA 28%", "POE Modifier", "Footwear Midsoles", "Foam Compounding"],
+    tags: ["EVA Compound", "EVA with 18% VA", "EVA with 28% VA", "POE Modifier", "Footwear Midsoles", "Foam Compounding"],
     content: [
       {
         heading: "Understanding Ethylene Vinyl Acetate (EVA) Chemistry",

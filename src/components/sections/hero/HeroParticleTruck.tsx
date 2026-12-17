@@ -91,22 +91,13 @@ const HeroParticleTruck = ({
               initial={reduce ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, ease: EXPO_OUT, delay: introDelay }}
-              className="mb-[clamp(0.75rem,1.4vw,1.25rem)] flex flex-wrap items-center gap-[0.75rem]"
+              className="mb-[clamp(0.75rem,1.4vw,1.25rem)] flex items-center gap-[0.625rem]"
             >
-              <div className="flex h-[3.2rem] items-center justify-center rounded-xl bg-white px-2.5 py-1.5 border-0 border-none outline-none ring-0 shadow-none [border:none] [box-shadow:none]">
-                <img
-                  src="https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796835548860-vy29frno.jpg"
-                  alt="AS Polychem Logo"
-                  className="h-full w-auto object-contain"
-                />
-              </div>
-              <div className="flex items-center gap-[0.625rem]">
-                <div aria-hidden="true" className="size-[0.5rem] shrink-0 bg-accent" />
-                <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-deep-foreground/80">{label}</p>
-              </div>
+              <div aria-hidden="true" className="size-[0.5rem] shrink-0 bg-accent" />
+              <p className="font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-deep-foreground/80">{label}</p>
             </motion.div>
           )}
-          <h1 aria-label={title} className="max-w-[min(100%,11em)] text-[length:min(var(--text-display),12.5vw)] leading-[0.98] tracking-[-0.035em] text-balance [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]">
+          <h1 aria-label={title} className="max-w-[min(100%,12em)] text-[clamp(1.75rem,5vw,var(--text-display))] sm:text-[clamp(2.5rem,7vw,var(--text-display))] leading-[1.05] sm:leading-[0.98] tracking-[-0.035em] text-balance [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]">
             {words.map((word, w) => (
               <div key={w} aria-hidden="true" className="inline">
                 {w > 0 && " "}

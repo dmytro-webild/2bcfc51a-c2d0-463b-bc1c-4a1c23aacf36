@@ -50,19 +50,11 @@ export default function Layout() {
             {
               name: "Blog",
               href: "/blog"
-            },
-            {
-              name: "Contact Us",
-              href: "/contact-us"
             }
           ]}
           primaryButton={{
             text: "Contact Team",
             href: "/contact-us"
-          }}
-          secondaryButton={{
-            text: "Product Catalog",
-            href: "/products"
           }}
         />
       </header>
