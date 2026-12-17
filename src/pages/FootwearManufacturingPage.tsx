@@ -18,7 +18,7 @@ export default function FootwearManufacturingPage() {
       "@context": "https://schema.org",
       "@type": "TechArticle",
       "name": "Footwear Sole Manufacturing Raw Materials & Polymers | AS Polychem",
-      "description": "Leading supply of EVA 18%/28%, POE, TPR compounds, TPU granules, PU systems, Pass Microns Anti-Moisture Powder, and silicone mold release agents for shoe sole molders across India.",
+      "description": "Leading supply of EVA 18%/28%, POE, TPR compounds, TPU granules, PU systems, Pass Microns Anti-Moisture Powder, and silicone mould release agents for shoe sole moulders across India.",
       "url": "https://aspolychem.org/industries/footwear-manufacturing"
     },
     {
@@ -69,11 +69,11 @@ export default function FootwearManufacturingPage() {
       applications: "Safety Boots, Ergonomic Insoles, Executive Soles"
     },
     {
-      name: "Wacker Silicone Release Emulsions & Mold Care",
+      name: "Wacker Silicone Release Emulsions & Mould Care",
       category: "Demolding Auxiliaries",
       description: "Water-based silicone release emulsions (35% & 60% active content) for effortless demolding of EVA foam, PU soles, and TPR unit soles without build-up.",
       keySpecs: "Non-Ionic Silicone Emulsion | Dilutable 1:50 in Water",
-      applications: "EVA Compression Molds, PU Direct Injection Aluminum Molds"
+      applications: "EVA Compression Moulds, PU Direct Injection Aluminum Moulds"
     }
   ];
 
@@ -92,7 +92,7 @@ export default function FootwearManufacturingPage() {
         <div className="mx-auto w-[var(--container)] flex flex-col items-start">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent font-mono text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] mb-4">
             <Footprints className="w-4 h-4" />
-            <span>Core Focus Sector • Footwear Compounding & Sole Molders</span>
+            <span>Core Focus Sector • Footwear Compounding & Sole Moulders</span>
           </div>
           <h1 className="text-[length:min(var(--text-display),10vw)] [font-family:var(--font-heading)] font-bold leading-[1.02] tracking-[-0.04em] max-w-[17em] text-foreground">
             Footwear Sole Manufacturing Raw Materials

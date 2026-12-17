@@ -18,7 +18,7 @@ export default function RubberManufacturingPage() {
       "@context": "https://schema.org",
       "@type": "TechArticle",
       "name": "Rubber Manufacturing Raw Materials & Compounding Solutions | AS Polychem",
-      "description": "Comprehensive guide and raw material supply for rubber manufacturers, gasket producers, automotive molders, and shoe outsole compounders in India.",
+      "description": "Comprehensive guide and raw material supply for rubber manufacturers, gasket producers, automotive moulders, and shoe outsole compounders in India.",
       "url": "https://aspolychem.org/industries/rubber-manufacturing"
     },
     {
@@ -98,7 +98,7 @@ export default function RubberManufacturingPage() {
             Rubber Manufacturing & Vulcanization Raw Materials
           </h1>
           <p className="mt-5 max-w-[46rem] text-[length:var(--text-body-lg)] leading-relaxed text-muted-foreground text-pretty">
-            AS Polychem supplies certified synthetic rubbers (SBR, PBR, NBR, EPDM), carbon blacks, zinc oxides, precipitated silicas, sulfur curatives, and processing aids to rubber processors and shoe sole molders across India.
+            AS Polychem supplies certified synthetic rubbers (SBR, PBR, NBR, EPDM), carbon blacks, zinc oxides, precipitated silicas, sulfur curatives, and processing aids to rubber processors and shoe sole moulders across India.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <button
@@ -125,7 +125,7 @@ export default function RubberManufacturingPage() {
               Key Polymer & Filler Offerings
             </span>
             <h2 className="text-[length:var(--text-h2)] [font-family:var(--font-heading)] font-bold tracking-[-0.04em] text-foreground">
-              Essential Polymers & Chemicals for Rubber Molders
+              Essential Polymers & Chemicals for Rubber Moulders
             </h2>
           </div>
 

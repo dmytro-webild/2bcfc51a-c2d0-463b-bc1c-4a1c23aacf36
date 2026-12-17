@@ -10,7 +10,7 @@ export default function IndustriesPage() {
       "name": "Industries Served by AS Polychem Raw Materials",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Footwear & Shoe Sole Manufacturing (TPR, EVA, Rubber, PU)" },
-        { "@type": "ListItem", "position": 2, "name": "Industrial Molded Rubber Goods & Seals" },
+        { "@type": "ListItem", "position": 2, "name": "Industrial Moulded Rubber Goods & Seals" },
         { "@type": "ListItem", "position": 3, "name": "Automotive Rubber Components & Bushings" },
         { "@type": "ListItem", "position": 4, "name": "Plastics, Masterbatches & Polymer Compounding" },
         { "@type": "ListItem", "position": 5, "name": "Adhesives, Sealants & Footwear Cementing" },
@@ -42,12 +42,12 @@ export default function IndustriesPage() {
       icon: Footprints,
       title: "1. Footwear & Shoe Sole Manufacturing",
       tagline: "Core Focus Sector (TPR, EVA, Rubber, PU, PVC)",
-      description: "As our core specialization since 1998, we supply 78 core product categories covering 350+ material grades tailored specifically for footwear sole molders, compression sheet pressers, and unit sole manufacturers across Pan India.",
-      materials: ["Natural & Synthetic Rubbers (SBR, PBR, NBR)", "EVA 18% / 28% & POE 8150/8200", "Polyurethane (PU) Systems", "Pass Microns Anti-Moisture Powder", "Silicone Emulsions & Mold Release Sprays"]
+      description: "As our core specialization since 1998, we supply 78 core product categories covering 350+ material grades tailored specifically for footwear sole moulders, compression sheet pressers, and unit sole manufacturers across Pan India.",
+      materials: ["Natural & Synthetic Rubbers (SBR, PBR, NBR)", "EVA 18% / 28% & POE 8150/8200", "Polyurethane (PU) Systems", "Pass Microns Anti-Moisture Powder", "Silicone Emulsions & Mould Release Sprays"]
     },
     {
       icon: Factory,
-      title: "2. Industrial Molded Rubber Goods & Seals",
+      title: "2. Industrial Moulded Rubber Goods & Seals",
       tagline: "Gaskets, Hoses, Conveyor Belts & Anti-Vibration Pads",
       description: "Extensive chemical inventory supporting industrial rubber compounders formulating durable hydraulic seals, anti-vibration mounts, gasket sheets, and heavy-duty conveyor belting.",
       materials: ["SBR, PBR, NBR & EPDM Rubbers", "High-Structure Carbon Black (N330, N550)", "Precipitated Silica & Silane Agents", "Sulfur & Accelerator Vulcanizing Systems", "Naphthenic Rubber Processing Oils"]
@@ -86,7 +86,7 @@ export default function IndustriesPage() {
     <>
       <SEO
         title="Industries Served | Footwear, Rubber & Polymer Compounding | AS Polychem"
-        description="AS Polychem supplies raw materials to Footwear Sole Manufacturers, Rubber Goods Producers, Automotive Rubber Molders, Adhesives & Masterbatch Compounders across Pan India."
+        description="AS Polychem supplies raw materials to Footwear Sole Manufacturers, Rubber Goods Producers, Automotive Rubber Moulders, Adhesives & Masterbatch Compounders across Pan India."
         canonical="https://aspolychem.org/industries"
         keywords="footwear industry raw materials, rubber goods chemicals, automotive rubber supplier, plastic compounding additives, footwear adhesive chemicals, AS Polychem industries"
         schema={schema}

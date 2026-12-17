@@ -168,11 +168,11 @@ export default function HomePage() {
             },
             {
               label: "Silicone & Release",
-              title: "Silicone Emulsions & Mold Release",
+              title: "Silicone Emulsions & Mould Release",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-special-suit-holding-flasks-with-solutions-cream-wall-science-lab-experiment-chemistry-scientific_140725-37704.jpg?_wi=1",
-              imageAlt: "Silicone emulsions and mold release agents lab",
+              imageAlt: "Silicone emulsions and mould release agents lab",
               cta: {
-                text: "Explore Mold Release",
+                text: "Explore Mould Release",
                 href: "/raw-materials#silicone-release"
               }
             },
@@ -210,7 +210,7 @@ export default function HomePage() {
       <div id="testimonial-particle-road-1" data-webild-section="TestimonialParticleRoad" data-webild-section-id="TestimonialParticleRoad-1" data-section="testimonial-particle-road-1">
         <TestimonialParticleRoad
           label="Core Business Vision"
-          quote="At the heart of everything we do lies one core belief — Customer Gratification. Every decision, every innovation, and every solution is designed to create real value and long-term satisfaction for our footwear manufacturing partners."
+          quote="At the heart of everything we do lies one core belief — Customer Satisfaction. Every decision, every innovation, and every solution is designed to create real value and long-term satisfaction for our footwear manufacturing partners."
           name="A S POLYCHEM (INDIA) LLP"
           role="Agra Office & Kanpur Office • Pan India Supply"
           company="Architects of What's Possible"
@@ -289,7 +289,7 @@ export default function HomePage() {
           items={[
             {
               title: "What raw materials does AS Polychem supply for footwear manufacturing?",
-              description: "We supply over 350+ raw materials for footwear soles, including Natural & Synthetic Rubbers (SBR, PBR, NBR), EVA, POE, SBS, PU Systems, Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Blowing Agents, Silicone Emulsions, Mold Release Agents, Mold Cleaners, Zinc Stearates, Stearic Acid, Stabilizers, and Cork Powder/Granules."
+              description: "We supply over 350+ raw materials for footwear soles, including Natural & Synthetic Rubbers (SBR, PBR, NBR), EVA, POE, SBS, PU Systems, Calcium Carbonate, Pass Microns Anti-Moisture Powder, Carbon Black, Precipitated Silica, Pigments, Blowing Agents, Silicone Emulsions, Mould Release Agents, Mould Cleaners, Zinc Stearates, Stearic Acid, Stabilizers, and Cork Powder/Granules."
             },
             {
               title: "Which top brands and manufacturers do you represent?",
@@ -326,7 +326,7 @@ export default function HomePage() {
             "Polyurethane (PU) Systems & Specialty Chemicals",
             "Fillers (Calcium Carbonate, Carbon Black, Silica, Pigments)",
             "Blowing Agents & Cork Powder/Granules",
-            "Mold Release Agents, Silicone Emulsions & Waxes",
+            "Mould Release Agents, Silicone Emulsions & Waxes",
             "Curatives, Accelerators, Stearates & Stabilizers",
             "Bulk Quotation / General Inquiry"
           ]}

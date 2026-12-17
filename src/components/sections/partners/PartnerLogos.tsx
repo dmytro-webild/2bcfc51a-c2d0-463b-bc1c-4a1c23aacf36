@@ -150,7 +150,7 @@ const PARTNERS: Partner[] = [
   },
   {
     name: "Wacker",
-    category: "SILICON EMULSION",
+    category: "SILICONE EMULSION",
     website: "https://www.wacker.com/",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3NFAm83HGCuPlNZAUD8isx1r4ic/uploaded-1796847017726-zulyg4i1.png"
   },
